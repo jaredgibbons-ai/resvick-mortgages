@@ -13,7 +13,7 @@ ${short({
 <p>The lender has your signature, so it has no reason to call. And the broker who set it up has often moved on to the next file.</p>
 <p>That gap is where people lose options. A renewal offer that shows up with three weeks to go leaves almost no time to compare. A life change, like a new baby or a job move, goes unexamined until it becomes a problem. A prepayment privilege sits unused for five years.</p>
 <p>None of that is dramatic alone. Add it up, though, and it's the difference between a mortgage that's managed and one that just sits there.</p>
-<p>I built Resvick Aftercare, my aftercare program, to close that gap. I'm spent five years as an underwriter and ten as a broker, and funded more than 1,000 mortgages. My view is simple. Funding day is the start of the relationship, not the end.</p>
+<p>I built Resvick Aftercare, my aftercare program, to close that gap. I've spent five years as an underwriter and ten as a broker, and funded more than 1,000 mortgages. My view is simple. Funding day is the start of the relationship, not the end.</p>
 
 <h2>What the program includes</h2>
 <p>Think of the program as a handful of habits applied to every client's mortgage. Each one has a plain purpose.</p>
