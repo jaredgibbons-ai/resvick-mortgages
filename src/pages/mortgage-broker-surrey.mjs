@@ -92,7 +92,7 @@ ${cta({ title: "Close to the office? Come in, or call.", text: "Book a 15-minute
 
 export default {
   slug,
-  h1: "Mortgage broker in Surrey: South Surrey, White Rock, Cloverdale, Fleetwood, Newton and Guildford",
+  h1: "Surrey mortgage broker for every neighbourhood, from South Surrey to Guildford",
   lede: "Suite houses, townhouses, City Centre presales and South Surrey move-ups. I work from my Surrey office and handle files across every neighbourhood, online or in person.",
   crumbs: [["Home", "/"], ["Surrey", slug]],
   nav: "/about-joshua-resvick/",

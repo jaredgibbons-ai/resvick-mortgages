@@ -1,0 +1,920 @@
+[
+ {
+  "key": "p-home",
+  "kicker": "Joshua Resvick",
+  "name": "Your BC mortgage broker",
+  "url": "/"
+ },
+ {
+  "key": "p-3-year-fixed-mortgage-rate",
+  "kicker": "Mortgage rates, explained",
+  "name": "3-year fixed",
+  "url": "/3-year-fixed-mortgage-rate/"
+ },
+ {
+  "key": "p-5-year-fixed-mortgage-rate",
+  "kicker": "Mortgage rates, explained",
+  "name": "5-year fixed",
+  "url": "/5-year-fixed-mortgage-rate/"
+ },
+ {
+  "key": "p-about-joshua-resvick",
+  "kicker": "Resvick Mortgages",
+  "name": "About Joshua Resvick",
+  "url": "/about-joshua-resvick/"
+ },
+ {
+  "key": "p-accepted-offer",
+  "kicker": "Buying a home in BC",
+  "name": "Accepted offer",
+  "url": "/accepted-offer/"
+ },
+ {
+  "key": "p-airbnb-and-short-term-rental-mortgages",
+  "kicker": "BC mortgage guide",
+  "name": "Short-term rentals",
+  "url": "/airbnb-and-short-term-rental-mortgages/"
+ },
+ {
+  "key": "p-apply",
+  "kicker": "Resvick Mortgages",
+  "name": "Apply",
+  "url": "/apply/"
+ },
+ {
+  "key": "p-b-lender-mortgage-bc",
+  "kicker": "BC mortgage guide",
+  "name": "B lenders",
+  "url": "/b-lender-mortgage-bc/"
+ },
+ {
+  "key": "p-bad-credit-mortgage-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Bad credit",
+  "url": "/bad-credit-mortgage-bc/"
+ },
+ {
+  "key": "p-bc-property-transfer-tax-calculator",
+  "kicker": "Free BC mortgage calculator",
+  "name": "BC property transfer tax calculator",
+  "url": "/bc-property-transfer-tax-calculator/"
+ },
+ {
+  "key": "p-behind-on-mortgage-payments",
+  "kicker": "BC mortgage guide",
+  "name": "Behind on mortgage payments",
+  "url": "/behind-on-mortgage-payments/"
+ },
+ {
+  "key": "p-blend-and-extend-mortgage",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Blend and extend",
+  "url": "/blend-and-extend-mortgage/"
+ },
+ {
+  "key": "p-bridge-financing",
+  "kicker": "Buying a home in BC",
+  "name": "Bridge financing",
+  "url": "/bridge-financing/"
+ },
+ {
+  "key": "p-brrrr-strategy-canada",
+  "kicker": "BC mortgage guide",
+  "name": "BRRRR strategy",
+  "url": "/brrrr-strategy-canada/"
+ },
+ {
+  "key": "p-build-credit-for-a-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "Build credit",
+  "url": "/build-credit-for-a-mortgage/"
+ },
+ {
+  "key": "p-buying-with-5-percent-down",
+  "kicker": "Buying a home in BC",
+  "name": "Buying with 5% down",
+  "url": "/buying-with-5-percent-down/"
+ },
+ {
+  "key": "p-car-loan-affecting-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "Car loan and your mortgage",
+  "url": "/car-loan-affecting-mortgage/"
+ },
+ {
+  "key": "p-cash-out-refinance-bc",
+  "kicker": "Refinancing in BC",
+  "name": "Cash-out refinance",
+  "url": "/cash-out-refinance-bc/"
+ },
+ {
+  "key": "p-closing-costs-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Closing costs",
+  "url": "/closing-costs-bc/"
+ },
+ {
+  "key": "p-cmhc-insurance-bc",
+  "kicker": "BC mortgage guide",
+  "name": "CMHC insurance",
+  "url": "/cmhc-insurance-bc/"
+ },
+ {
+  "key": "p-co-buying-a-home",
+  "kicker": "Buying a home in BC",
+  "name": "Co-buying a home",
+  "url": "/co-buying-a-home/"
+ },
+ {
+  "key": "p-collateral-charge-mortgage",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Collateral charge",
+  "url": "/collateral-charge-mortgage/"
+ },
+ {
+  "key": "p-commercial-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Commercial mortgages",
+  "url": "/commercial-mortgages-bc/"
+ },
+ {
+  "key": "p-condo-and-townhouse-mortgages",
+  "kicker": "Buying a home in BC",
+  "name": "Condo and townhouse mortgages",
+  "url": "/condo-and-townhouse-mortgages/"
+ },
+ {
+  "key": "p-construction-and-self-build-mortgages-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Construction and self-build mortgages",
+  "url": "/construction-and-self-build-mortgages-bc/"
+ },
+ {
+  "key": "p-contact",
+  "kicker": "Resvick Mortgages",
+  "name": "Contact",
+  "url": "/contact/"
+ },
+ {
+  "key": "p-converting-your-home-to-a-rental",
+  "kicker": "BC mortgage guide",
+  "name": "Convert to rental",
+  "url": "/converting-your-home-to-a-rental/"
+ },
+ {
+  "key": "p-deposit-loan-and-borrowed-down-payment",
+  "kicker": "Buying a home in BC",
+  "name": "Borrowed down payments",
+  "url": "/deposit-loan-and-borrowed-down-payment/"
+ },
+ {
+  "key": "p-down-payment-guide-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Down payment guide",
+  "url": "/down-payment-guide-bc/"
+ },
+ {
+  "key": "p-downsizing-and-your-mortgage",
+  "kicker": "Buying a home in BC",
+  "name": "Downsizing and your mortgage",
+  "url": "/downsizing-and-your-mortgage/"
+ },
+ {
+  "key": "p-dscr-loans-canada",
+  "kicker": "BC mortgage guide",
+  "name": "DSCR loans",
+  "url": "/dscr-loans-canada/"
+ },
+ {
+  "key": "p-early-mortgage-renewal",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Early renewal",
+  "url": "/early-mortgage-renewal/"
+ },
+ {
+  "key": "p-equity-check",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Equity check",
+  "url": "/equity-check/"
+ },
+ {
+  "key": "p-farm-and-alr-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Farm and ALR land mortgages",
+  "url": "/farm-and-alr-mortgages-bc/"
+ },
+ {
+  "key": "p-fhsa-bc",
+  "kicker": "Buying a home in BC",
+  "name": "FHSA",
+  "url": "/fhsa-bc/"
+ },
+ {
+  "key": "p-first-nations-land-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "First Nations land mortgages",
+  "url": "/first-nations-land-mortgages-bc/"
+ },
+ {
+  "key": "p-first-time-buyer-programs-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Programs and stacking",
+  "url": "/first-time-buyer-programs-bc/"
+ },
+ {
+  "key": "p-first-time-home-buyer-bc",
+  "kicker": "Buying a home in BC",
+  "name": "First-time home buyers",
+  "url": "/first-time-home-buyer-bc/"
+ },
+ {
+  "key": "p-fixed-vs-variable-mortgage",
+  "kicker": "Mortgage rates, explained",
+  "name": "Fixed vs variable",
+  "url": "/fixed-vs-variable-mortgage/"
+ },
+ {
+  "key": "p-foreign-buyers-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Foreign buyers",
+  "url": "/foreign-buyers-bc/"
+ },
+ {
+  "key": "p-gifted-down-payment",
+  "kicker": "Buying a home in BC",
+  "name": "Gifted down payment",
+  "url": "/gifted-down-payment/"
+ },
+ {
+  "key": "p-guides",
+  "kicker": "BC mortgage guide",
+  "name": "Guides",
+  "url": "/guides/"
+ },
+ {
+  "key": "p-guides-bank-of-canada-december-2026-preview",
+  "kicker": "Mortgage news and guides",
+  "name": "Bank of Canada, December 2026 preview",
+  "url": "/guides/bank-of-canada-december-2026-preview/"
+ },
+ {
+  "key": "p-guides-bank-of-canada-october-2026",
+  "kicker": "Mortgage news and guides",
+  "name": "Bank of Canada, October 2026",
+  "url": "/guides/bank-of-canada-october-2026/"
+ },
+ {
+  "key": "p-guides-car-loan-100k-of-mortgage",
+  "kicker": "Mortgage news and guides",
+  "name": "Does a car loan cost $100,000",
+  "url": "/guides/car-loan-100k-of-mortgage/"
+ },
+ {
+  "key": "p-guides-early-renewal-offer-questions-to-ask",
+  "kicker": "Mortgage news and guides",
+  "name": "Early renewal offer: questions to ask",
+  "url": "/guides/early-renewal-offer-questions-to-ask/"
+ },
+ {
+  "key": "p-guides-fhsa-and-home-buyers-plan-together",
+  "kicker": "Mortgage news and guides",
+  "name": "FHSA and Home Buyers' Plan together",
+  "url": "/guides/fhsa-and-home-buyers-plan-together/"
+ },
+ {
+  "key": "p-guides-first-time-home-buyer-gst-rebate-2026",
+  "kicker": "Mortgage news and guides",
+  "name": "GST rebate, 2026",
+  "url": "/guides/first-time-home-buyer-gst-rebate-2026/"
+ },
+ {
+  "key": "p-guides-fixed-or-variable-right-now",
+  "kicker": "Mortgage news and guides",
+  "name": "Fixed or variable right now",
+  "url": "/guides/fixed-or-variable-right-now/"
+ },
+ {
+  "key": "p-guides-from-pre-approval-to-keys-the-real-timeline",
+  "kicker": "Mortgage news and guides",
+  "name": "From pre-approval to keys",
+  "url": "/guides/from-pre-approval-to-keys-the-real-timeline/"
+ },
+ {
+  "key": "p-guides-mortgage-with-a-new-job-or-probation",
+  "kicker": "Mortgage news and guides",
+  "name": "Mortgage on a new job or probation",
+  "url": "/guides/mortgage-with-a-new-job-or-probation/"
+ },
+ {
+  "key": "p-guides-pay-off-car-or-save-for-down-payment",
+  "kicker": "Mortgage news and guides",
+  "name": "Pay off the car or save the cash",
+  "url": "/guides/pay-off-car-or-save-for-down-payment/"
+ },
+ {
+  "key": "p-guides-should-my-parents-co-sign",
+  "kicker": "Mortgage news and guides",
+  "name": "Should my parents co-sign",
+  "url": "/guides/should-my-parents-co-sign/"
+ },
+ {
+  "key": "p-guides-thirty-year-amortization-and-the-1-5-million-cap",
+  "kicker": "Mortgage news and guides",
+  "name": "30-year amortization and the $1.5M cap",
+  "url": "/guides/thirty-year-amortization-and-the-1-5-million-cap/"
+ },
+ {
+  "key": "p-guides-what-a-mortgage-broker-costs",
+  "kicker": "Mortgage news and guides",
+  "name": "What a broker costs",
+  "url": "/guides/what-a-mortgage-broker-costs/"
+ },
+ {
+  "key": "p-guides-what-happens-if-the-appraisal-comes-in-low",
+  "kicker": "Mortgage news and guides",
+  "name": "What if the appraisal comes in low",
+  "url": "/guides/what-happens-if-the-appraisal-comes-in-low/"
+ },
+ {
+  "key": "p-guides-where-can-my-down-payment-come-from",
+  "kicker": "Mortgage news and guides",
+  "name": "Where your down payment can come from",
+  "url": "/guides/where-can-my-down-payment-come-from/"
+ },
+ {
+  "key": "p-heloc-bc",
+  "kicker": "Refinancing in BC",
+  "name": "HELOC in BC",
+  "url": "/heloc-bc/"
+ },
+ {
+  "key": "p-home-equity-estimator",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Home equity estimator",
+  "url": "/home-equity-estimator/"
+ },
+ {
+  "key": "p-home-equity-loan-bc",
+  "kicker": "Refinancing in BC",
+  "name": "Home equity loans",
+  "url": "/home-equity-loan-bc/"
+ },
+ {
+  "key": "p-how-mortgage-brokers-get-paid",
+  "kicker": "Resvick Mortgages",
+  "name": "How brokers get paid",
+  "url": "/how-mortgage-brokers-get-paid/"
+ },
+ {
+  "key": "p-how-much-mortgage-can-i-afford",
+  "kicker": "Buying a home in BC",
+  "name": "How much mortgage can I afford?",
+  "url": "/how-much-mortgage-can-i-afford/"
+ },
+ {
+  "key": "p-how-much-suite-income-will-a-lender-count",
+  "kicker": "Buying a home in BC",
+  "name": "Suite income",
+  "url": "/how-much-suite-income-will-a-lender-count/"
+ },
+ {
+  "key": "p-interest-rate-differential",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Interest rate differential",
+  "url": "/interest-rate-differential/"
+ },
+ {
+  "key": "p-investment-property-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Investors",
+  "url": "/investment-property-mortgages-bc/"
+ },
+ {
+  "key": "p-investor-check",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Investor check",
+  "url": "/investor-check/"
+ },
+ {
+  "key": "p-is-it-worth-refinancing",
+  "kicker": "Refinancing in BC",
+  "name": "Is it worth refinancing?",
+  "url": "/is-it-worth-refinancing/"
+ },
+ {
+  "key": "p-leasehold-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Leasehold mortgages",
+  "url": "/leasehold-mortgages-bc/"
+ },
+ {
+  "key": "p-lender-comparison-report",
+  "kicker": "Resvick Mortgages",
+  "name": "Lender Comparison Report",
+  "url": "/lender-comparison-report/"
+ },
+ {
+  "key": "p-lender-match",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Lender match",
+  "url": "/lender-match/"
+ },
+ {
+  "key": "p-missed-a-mortgage-payment",
+  "kicker": "BC mortgage guide",
+  "name": "Missed a payment",
+  "url": "/missed-a-mortgage-payment/"
+ },
+ {
+  "key": "p-mobile-home-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Mobile and manufactured home mortgages",
+  "url": "/mobile-home-mortgages-bc/"
+ },
+ {
+  "key": "p-mortgage-after-bankruptcy",
+  "kicker": "BC mortgage guide",
+  "name": "After bankruptcy",
+  "url": "/mortgage-after-bankruptcy/"
+ },
+ {
+  "key": "p-mortgage-after-consumer-proposal",
+  "kicker": "BC mortgage guide",
+  "name": "After a consumer proposal",
+  "url": "/mortgage-after-consumer-proposal/"
+ },
+ {
+  "key": "p-mortgage-aftercare-program",
+  "kicker": "Resvick Mortgages",
+  "name": "Resvick Aftercare",
+  "url": "/mortgage-aftercare-program/"
+ },
+ {
+  "key": "p-mortgage-application-checklist",
+  "kicker": "BC mortgage guide",
+  "name": "Application checklist",
+  "url": "/mortgage-application-checklist/"
+ },
+ {
+  "key": "p-mortgage-broker-vs-bank",
+  "kicker": "Resvick Mortgages",
+  "name": "Broker vs bank",
+  "url": "/mortgage-broker-vs-bank/"
+ },
+ {
+  "key": "p-mortgage-calculators",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Mortgage calculators",
+  "url": "/mortgage-calculators/"
+ },
+ {
+  "key": "p-mortgage-check-up",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Mortgage check-up",
+  "url": "/mortgage-check-up/"
+ },
+ {
+  "key": "p-mortgage-check",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Mortgage check",
+  "url": "/mortgage-check/"
+ },
+ {
+  "key": "p-mortgage-default-and-foreclosure-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Default and foreclosure",
+  "url": "/mortgage-default-and-foreclosure-bc/"
+ },
+ {
+  "key": "p-mortgage-document-checklist",
+  "kicker": "BC mortgage guide",
+  "name": "Document checklist",
+  "url": "/mortgage-document-checklist/"
+ },
+ {
+  "key": "p-mortgage-faq",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgage FAQ",
+  "url": "/mortgage-faq/"
+ },
+ {
+  "key": "p-mortgage-for-contractors",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for contractors and tradespeople",
+  "url": "/mortgage-for-contractors/"
+ },
+ {
+  "key": "p-mortgage-glossary",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgage glossary",
+  "url": "/mortgage-glossary/"
+ },
+ {
+  "key": "p-mortgage-payment-deferral",
+  "kicker": "BC mortgage guide",
+  "name": "Deferral and skip-a-payment",
+  "url": "/mortgage-payment-deferral/"
+ },
+ {
+  "key": "p-mortgage-penalty-calculator",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Mortgage penalty calculator",
+  "url": "/mortgage-penalty-calculator/"
+ },
+ {
+  "key": "p-mortgage-pre-approval-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Mortgage pre-approval",
+  "url": "/mortgage-pre-approval-bc/"
+ },
+ {
+  "key": "p-mortgage-rate-hold",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Rate holds",
+  "url": "/mortgage-rate-hold/"
+ },
+ {
+  "key": "p-mortgage-rates-bc",
+  "kicker": "Mortgage rates, explained",
+  "name": "Rates",
+  "url": "/mortgage-rates-bc/"
+ },
+ {
+  "key": "p-mortgage-rates-surrey",
+  "kicker": "Mortgage rates, explained",
+  "name": "Surrey rates",
+  "url": "/mortgage-rates-surrey/"
+ },
+ {
+  "key": "p-mortgage-rates-vancouver",
+  "kicker": "Mortgage rates, explained",
+  "name": "Vancouver rates",
+  "url": "/mortgage-rates-vancouver/"
+ },
+ {
+  "key": "p-mortgage-renewal-bc",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Mortgage renewal",
+  "url": "/mortgage-renewal-bc/"
+ },
+ {
+  "key": "p-mortgage-renewal-denied",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Renewal denied",
+  "url": "/mortgage-renewal-denied/"
+ },
+ {
+  "key": "p-mortgage-renewal-letter-explained",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Mortgage renewal letter explained",
+  "url": "/mortgage-renewal-letter-explained/"
+ },
+ {
+  "key": "p-mortgage-renewal-rates-bc",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Renewal rates",
+  "url": "/mortgage-renewal-rates-bc/"
+ },
+ {
+  "key": "p-mortgage-renewal-reminder",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Mortgage renewal reminder",
+  "url": "/mortgage-renewal-reminder/"
+ },
+ {
+  "key": "p-mortgage-stress-test-canada",
+  "kicker": "Mortgage rates, explained",
+  "name": "The mortgage stress test",
+  "url": "/mortgage-stress-test-canada/"
+ },
+ {
+  "key": "p-mortgage-with-a-cosigner",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgage with a co-signer",
+  "url": "/mortgage-with-a-cosigner/"
+ },
+ {
+  "key": "p-mortgages-during-separation-and-divorce",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages during separation and divorce",
+  "url": "/mortgages-during-separation-and-divorce/"
+ },
+ {
+  "key": "p-mortgages-for-camp-mine-and-shift-workers",
+  "kicker": "BC mortgage guide",
+  "name": "Camp, mine and shift workers",
+  "url": "/mortgages-for-camp-mine-and-shift-workers/"
+ },
+ {
+  "key": "p-mortgages-for-doctors-and-dentists",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for doctors and dentists",
+  "url": "/mortgages-for-doctors-and-dentists/"
+ },
+ {
+  "key": "p-mortgages-for-first-responders",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for first responders",
+  "url": "/mortgages-for-first-responders/"
+ },
+ {
+  "key": "p-mortgages-for-government-and-city-employees",
+  "kicker": "BC mortgage guide",
+  "name": "Government and city employees",
+  "url": "/mortgages-for-government-and-city-employees/"
+ },
+ {
+  "key": "p-mortgages-for-lawyers-accountants-and-engineers",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for lawyers, accountants and engineers",
+  "url": "/mortgages-for-lawyers-accountants-and-engineers/"
+ },
+ {
+  "key": "p-mortgages-for-military-and-veterans",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for military and veterans",
+  "url": "/mortgages-for-military-and-veterans/"
+ },
+ {
+  "key": "p-mortgages-for-nurses-and-healthcare-workers",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for nurses and healthcare workers",
+  "url": "/mortgages-for-nurses-and-healthcare-workers/"
+ },
+ {
+  "key": "p-mortgages-for-real-estate-agents",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgage for real estate agents",
+  "url": "/mortgages-for-real-estate-agents/"
+ },
+ {
+  "key": "p-mortgages-for-retirees-and-seniors",
+  "kicker": "BC mortgage guide",
+  "name": "Retirees and seniors",
+  "url": "/mortgages-for-retirees-and-seniors/"
+ },
+ {
+  "key": "p-mortgages-for-single-parents",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for single parents",
+  "url": "/mortgages-for-single-parents/"
+ },
+ {
+  "key": "p-mortgages-for-teachers-and-school-staff",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for teachers and school staff",
+  "url": "/mortgages-for-teachers-and-school-staff/"
+ },
+ {
+  "key": "p-mortgages-for-tech-workers",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for tech workers",
+  "url": "/mortgages-for-tech-workers/"
+ },
+ {
+  "key": "p-mortgages-for-truckers-and-owner-operators",
+  "kicker": "BC mortgage guide",
+  "name": "Mortgages for truckers and owner-operators",
+  "url": "/mortgages-for-truckers-and-owner-operators/"
+ },
+ {
+  "key": "p-new-to-canada-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "New to Canada mortgage",
+  "url": "/new-to-canada-mortgage/"
+ },
+ {
+  "key": "p-newly-self-employed-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "Newly self-employed",
+  "url": "/newly-self-employed-mortgage/"
+ },
+ {
+  "key": "p-no-income-verification-mortgage-bc",
+  "kicker": "BC mortgage guide",
+  "name": "No income verification",
+  "url": "/no-income-verification-mortgage-bc/"
+ },
+ {
+  "key": "p-open-vs-closed-mortgage",
+  "kicker": "Mortgage rates, explained",
+  "name": "Open vs closed",
+  "url": "/open-vs-closed-mortgage/"
+ },
+ {
+  "key": "p-partners",
+  "kicker": "Resvick Mortgages",
+  "name": "Partners",
+  "url": "/partners/"
+ },
+ {
+  "key": "p-porting-your-mortgage",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Porting your mortgage",
+  "url": "/porting-your-mortgage/"
+ },
+ {
+  "key": "p-prepayment-privileges-and-penalties",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Prepayment & penalties",
+  "url": "/prepayment-privileges-and-penalties/"
+ },
+ {
+  "key": "p-presale-mortgages-bc",
+  "kicker": "Buying a home in BC",
+  "name": "Presale mortgages",
+  "url": "/presale-mortgages-bc/"
+ },
+ {
+  "key": "p-privacy",
+  "kicker": "Resvick Mortgages",
+  "name": "Privacy policy",
+  "url": "/privacy/"
+ },
+ {
+  "key": "p-private-mortgage-lending-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Private lending",
+  "url": "/private-mortgage-lending-bc/"
+ },
+ {
+  "key": "p-purchase-plus-improvements",
+  "kicker": "Buying a home in BC",
+  "name": "Purchase Plus Improvements",
+  "url": "/purchase-plus-improvements/"
+ },
+ {
+  "key": "p-purchase-readiness-check",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Purchase readiness check",
+  "url": "/purchase-readiness-check/"
+ },
+ {
+  "key": "p-readvanceable-mortgage",
+  "kicker": "Refinancing in BC",
+  "name": "Readvanceable mortgages",
+  "url": "/readvanceable-mortgage/"
+ },
+ {
+  "key": "p-refer",
+  "kicker": "Resvick Mortgages",
+  "name": "Refer a friend",
+  "url": "/refer/"
+ },
+ {
+  "key": "p-refinance-break-even",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Refinance break-even calculator",
+  "url": "/refinance-break-even/"
+ },
+ {
+  "key": "p-refinance-mortgage-bc",
+  "kicker": "Refinancing in BC",
+  "name": "Refinancing",
+  "url": "/refinance-mortgage-bc/"
+ },
+ {
+  "key": "p-refinance-rental-property",
+  "kicker": "Refinancing in BC",
+  "name": "Refinance a rental",
+  "url": "/refinance-rental-property/"
+ },
+ {
+  "key": "p-refinance-to-pay-off-debt",
+  "kicker": "Refinancing in BC",
+  "name": "Pay off debt",
+  "url": "/refinance-to-pay-off-debt/"
+ },
+ {
+  "key": "p-renewal-check",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Renewal check",
+  "url": "/renewal-check/"
+ },
+ {
+  "key": "p-renewing-mortgage-without-a-job",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Renewing without a job",
+  "url": "/renewing-mortgage-without-a-job/"
+ },
+ {
+  "key": "p-rent-to-own-homes-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Rent-to-own",
+  "url": "/rent-to-own-homes-bc/"
+ },
+ {
+  "key": "p-rental-property-mortgage-renewal",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Rental property renewal",
+  "url": "/rental-property-mortgage-renewal/"
+ },
+ {
+  "key": "p-resources",
+  "kicker": "BC mortgage guide",
+  "name": "Resources",
+  "url": "/resources/"
+ },
+ {
+  "key": "p-reverse-mortgage-bc",
+  "kicker": "Refinancing in BC",
+  "name": "Reverse mortgages",
+  "url": "/reverse-mortgage-bc/"
+ },
+ {
+  "key": "p-reverse-mortgage-calculator-bc",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Reverse mortgage calculator",
+  "url": "/reverse-mortgage-calculator-bc/"
+ },
+ {
+  "key": "p-second-home-and-vacation-property-mortgages-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Second homes and vacation property",
+  "url": "/second-home-and-vacation-property-mortgages-bc/"
+ },
+ {
+  "key": "p-second-mortgage-bc",
+  "kicker": "Refinancing in BC",
+  "name": "Second mortgages",
+  "url": "/second-mortgage-bc/"
+ },
+ {
+  "key": "p-secondary-suite-refinance",
+  "kicker": "Refinancing in BC",
+  "name": "Secondary suite refinance",
+  "url": "/secondary-suite-refinance/"
+ },
+ {
+  "key": "p-self-employed-check",
+  "kicker": "Free BC mortgage calculator",
+  "name": "Self-employed check",
+  "url": "/self-employed-check/"
+ },
+ {
+  "key": "p-self-employed-mortgage-bc",
+  "kicker": "BC mortgage guide",
+  "name": "Self-employed",
+  "url": "/self-employed-mortgage-bc/"
+ },
+ {
+  "key": "p-smith-manoeuvre",
+  "kicker": "Refinancing in BC",
+  "name": "Smith Manoeuvre",
+  "url": "/smith-manoeuvre/"
+ },
+ {
+  "key": "p-spousal-buyout-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "Spousal buyout",
+  "url": "/spousal-buyout-mortgage/"
+ },
+ {
+  "key": "p-stated-income-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "Stated income",
+  "url": "/stated-income-mortgage/"
+ },
+ {
+  "key": "p-stress-test-exemption-switching-lenders",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Stress-test exemption for switching lenders",
+  "url": "/stress-test-exemption-switching-lenders/"
+ },
+ {
+  "key": "p-student-loans-and-your-mortgage",
+  "kicker": "BC mortgage guide",
+  "name": "Student loans and your mortgage",
+  "url": "/student-loans-and-your-mortgage/"
+ },
+ {
+  "key": "p-switch-mortgage-lenders-at-renewal",
+  "kicker": "Mortgage renewal in BC",
+  "name": "Switch lenders at renewal",
+  "url": "/switch-mortgage-lenders-at-renewal/"
+ },
+ {
+  "key": "p-terms-of-use",
+  "kicker": "Resvick Mortgages",
+  "name": "Terms of use",
+  "url": "/terms-of-use/"
+ },
+ {
+  "key": "p-thank-you",
+  "kicker": "BC mortgage guide",
+  "name": "Thank you",
+  "url": "/thank-you/"
+ },
+ {
+  "key": "p-variable-rate-mortgage",
+  "kicker": "Mortgage rates, explained",
+  "name": "Variable rate",
+  "url": "/variable-rate-mortgage/"
+ },
+ {
+  "key": "p-what-happens-after-you-apply",
+  "kicker": "BC mortgage guide",
+  "name": "After you apply",
+  "url": "/what-happens-after-you-apply/"
+ }
+]

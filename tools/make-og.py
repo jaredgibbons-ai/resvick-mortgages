@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Share images (og:image) for city pages and the cities hub, drawn on the default card's empty navy panel.
+"""Share images (og:image) for city pages, the cities hub and (with --pages) every topic page, drawn on the default card's empty navy panel.
 
 Usage: node -e 'import("./src/lib/nearby.mjs").then(m=>console.log(JSON.stringify(m.CITY_NAME)))' > /tmp/cities.json
        python3 tools/make-og.py /tmp/cities.json /path/to/fonts
@@ -62,7 +62,54 @@ def card(kicker, name, foot, fonts, out):
     img.save(out, "JPEG", quality=84, optimize=True, progressive=True)
 
 
+def wrap_greedy(text, draw, font_path, width):
+    """Pages mode: largest size from 92 down to 56 at which the label fits in three lines or fewer."""
+    for size in range(92, 55, -4):
+        f = ImageFont.truetype(font_path, size)
+        lines, cur = [], ""
+        for w in text.split():
+            t = (cur + " " + w).strip()
+            if draw.textlength(t, font=f) <= width:
+                cur = t
+            else:
+                lines.append(cur)
+                cur = w
+        lines.append(cur)
+        if len(lines) <= 3 and all(draw.textlength(l, font=f) <= width for l in lines):
+            return lines, f
+    return lines, f
+
+
+def page_card(kicker, name, foot, fonts, out):
+    """Same layout as card(), for topic pages: kicker, a label of up to three lines, the marker rule and the footer."""
+    img = Image.open(BASE).convert("RGB")
+    d = ImageDraw.Draw(img)
+    reg, bold = os.path.join(fonts, "pjs-500.ttf"), os.path.join(fonts, "pjs-800.ttf")
+    k = ImageFont.truetype(reg, 34)
+    lines, big = wrap_greedy(name, d, bold, PANEL_W)
+    line_h = int(big.size * 1.1)
+    block = 34 + 28 + line_h * len(lines) + 30 + 8
+    y = (630 - block - 70) // 2 + 10
+    d.text((PANEL_X, y), kicker, font=k, fill=SOFT)
+    y += 34 + 28
+    for line in lines:
+        d.text((PANEL_X, y), line, font=big, fill=WHITE)
+        y += line_h
+    y += 30
+    d.rectangle([PANEL_X, y, PANEL_X + 96, y + 8], fill=MARKER)
+    f = ImageFont.truetype(reg, 28)
+    d.text((PANEL_X, 630 - 72), foot, font=f, fill=SOFT)
+    img.save(out, "JPEG", quality=84, optimize=True, progressive=True)
+
+
 def main():
+    if sys.argv[1] == "--pages":
+        # python3 tools/make-og.py --pages labels.json /path/to/fonts  (labels: [{key, kicker, name}]) -> og/<key>.jpg
+        items, fonts = json.load(open(sys.argv[2])), sys.argv[3]
+        for it in items:
+            page_card(it["kicker"], it["name"], "Joshua Resvick  ·  Xeva Mortgage", fonts, os.path.join(OUT, it["key"] + ".jpg"))
+        print(f"wrote {len(items)} page images to {OUT}")
+        return
     cities = json.load(open(sys.argv[1]))
     fonts = sys.argv[2]
     os.makedirs(OUT, exist_ok=True)

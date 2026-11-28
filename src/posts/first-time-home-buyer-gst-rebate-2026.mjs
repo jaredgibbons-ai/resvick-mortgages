@@ -67,7 +67,7 @@ export default {
   series: "rules",
   title: "First-Time Home Buyer GST Rebate 2026 | What Changed",
   meta: "Bill C-4 became law in March 2026: 100% of GST back on a new home up to $1M, phasing out to $1.5M, for agreements from March 20, 2025. How it stacks.",
-  h1: "The first-time home buyer GST rebate: what Bill C-4 changed in 2026, and how it stacks with the FHSA, HBP and the BC transfer tax exemption",
+  h1: "The first-time buyer GST rebate in 2026: what Bill C-4 changed and how it stacks",
   crumb: "GST rebate, 2026",
   lede: "The old new-housing rebate stopped at $450,000 and was worth nothing in most of BC. The new one covers homes to $1 million in full. The record of the change, the dates and the four separate first-time buyer tests.",
   body,

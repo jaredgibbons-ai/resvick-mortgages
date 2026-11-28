@@ -71,7 +71,7 @@ export default {
   series: "boc",
   title: "Bank of Canada October 2026 Rate Decision | What It Means",
   meta: "The Bank of Canada raised its policy rate to 2.50% on October 28, 2026. What it means for variable-rate holders, renewals in the next year and fixed rates.",
-  h1: "Bank of Canada raises the policy rate to 2.50 percent: what the October 28, 2026 decision means for your mortgage",
+  h1: "Bank of Canada raises its rate to 2.50 percent: what it means for your mortgage",
   crumb: "Bank of Canada, October 2026",
   lede: "The first increase since 2023. What the Bank said, why, what prime did the next day, and what it changes for variable-rate holders, upcoming renewals and anyone shopping for a fixed rate.",
   body,

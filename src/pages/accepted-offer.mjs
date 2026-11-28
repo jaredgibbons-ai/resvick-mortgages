@@ -100,7 +100,7 @@ ${cta({ title: "Deadline in the next few days?", text: "Phone first, form second
 export default {
   slug: "/accepted-offer/",
   h1: "I have an accepted offer. What now?",
-  lede: "You've got a subject-removal deadline. Here's what to send today, how the next week usually runs, and a 45-minute call to get the file moving.",
+  lede: "You've got a subject-removal deadline. Here's what to send today, how the next week usually runs, and a 45-minute call to get the file moving. Deadline in the next few days? Call me now at <a href=\"tel:+17788825674\" data-evt=\"phone_click\">778.882.5674</a>.",
   crumb: "Accepted offer", nav: "/first-time-home-buyer-bc/", forms: true, body,
   faqs: [
     { q: "How long does financing approval take after an accepted offer?", a: "Commonly a few business days from a complete application to a lender's approval, then a few more to clear conditions such as income verification and an appraisal. Lenders and weeks vary. The file moves fastest when the contract, the listing and your documents arrive on day one, which is why this page asks for them first." },

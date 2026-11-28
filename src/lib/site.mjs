@@ -157,7 +157,7 @@ function closeCopy(page) {
 const ctaClose = (o = {}, page = { slug: "" }) => { const [dt, dx] = closeCopy(page); return `<aside class="cta-block" data-cta>
 <p class="close-who" data-nocount><img src="/assets/img/josh-face-360.webp" width="76" height="76" alt="Joshua Resvick, mortgage broker" loading="lazy"><span><b>Joshua Resvick</b>Mortgage broker, Surrey, BC</span></p>
 <h2>${esc(o.title || dt)}</h2><p>${o.text || dx}</p>
-<a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a><a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a></aside>`; };
+<a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a>${(() => { const c = ctaFor(page.slug); return ctaLink(c.alt, "btn btn-ghost", c.key); })()}</aside>`; };
 
 export const faq = (items) => `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>${items.map((f) => `<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p></div></details>`).join("")}</section>`;
 
@@ -241,16 +241,68 @@ export const actionCards = () => `<div class="acts" data-nocount>
 <a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a>
 </div>`;
 const NO_QUICK = new Set(["/apply/", "/accepted-offer/", "/refer/", "/privacy/", "/terms-of-use/", "/mortgage-check/", "/purchase-readiness-check/", "/renewal-check/", "/equity-check/", "/investor-check/", "/self-employed-check/", "/lender-match/", "/thank-you/", "/404.html"]);
-const heroSide = (slug) => NO_QUICK.has(slug) ? "" : `<aside class="hero-side" data-nocount aria-label="Next steps"><a class="btn" href="${SITE.book}" data-evt="book_call_click">Book a 15-minute call</a><a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a><p class="side-alt">Not sure yet? <a href="/mortgage-check/" data-evt="checkup_click">Take the two-minute quiz</a>, or call <a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a>.</p></aside>`;
+/**
+ * Decision-matched buttons (audit, Nov 28, 2026). The same "Book a 15-minute call / Start my application" pair ran on 188 pages,
+ * so a renewal reader or a declined borrower was offered an application. Each label says what the 15-minute call is for;
+ * the destination is unchanged (Josh's booking page, the apply form, the reminder form or his phone), and data-cta records the variant.
+ * Returns { key, main: [label, href, evt, stickyLabel], alt: [label, href, evt, stickyLabel] }.
+ */
+const RENEW_CORE = /renew|switch-mortgage|stress-test-exemption|early-renewal-offer/;
+const DECLINED = /bad-credit|mortgage-after-|b-lender|private-mortgage|build-credit|renewal-denied/;
+const DISTRESS = /behind-on|missed-a-mortgage|default-and-foreclosure|payment-deferral/;
+const SELF_EMP = /self-employed|stated-income|no-income|for-contractors|truckers/;
+const REVERSE = /reverse-mortgage/;
+export function ctaFor(slug) {
+  const book = (label, sticky) => [label, SITE.book, "book_call_click", sticky];
+  const apply = ["Start my application", "/apply/", "apply_click", "Start my application"];
+  const call = [`Call ${SITE.phone}`, SITE.phoneHref, "phone_click", "Call me now"];
+  const t = closeType(slug);
+  if (t === "city" || t === "legal") return { key: "default", main: book("Book a 15-minute call", "Book a call"), alt: apply };
+  if (DISTRESS.test(slug)) return { key: "distress", main: book("Get a second opinion this week", "Get a second opinion"), alt: call };
+  if (DECLINED.test(slug)) return { key: "declined", main: book("Talk through why my bank said no", "Why did my bank say no?"), alt: call };
+  if (t === "home" || t === "learn" || t === "trust" || t === "other") return { key: "default", main: book("Book a 15-minute call", "Book a call"), alt: apply };
+  if (t === "renew" && RENEW_CORE.test(slug)) return slug === "/mortgage-renewal-reminder/"
+    ? { key: "renew", main: book("Review my renewal offer", "Review my renewal"), alt: apply }
+    : { key: "renew", main: book("Review my renewal offer", "Review my renewal"), alt: ["Set a renewal reminder", "/mortgage-renewal-reminder/", "reminder_click", "Remind me later"] };
+  if (REVERSE.test(slug)) return { key: "reverse", main: book("Talk through a reverse mortgage", "Book a call"), alt: apply };
+  if (t === "refi") return { key: "refi", main: book("Review my refinance numbers", "Review my numbers"), alt: apply };
+  if (SELF_EMP.test(slug)) return { key: "self-employed", main: book("Check how lenders read my income", "Check my income"), alt: apply };
+  if (t === "buy") return { key: "buy", main: book("Book a 15-minute call", "Book a call"), alt: ["Get pre-approved", "/apply/", "apply_click", "Get pre-approved"] };
+  if (t === "rates" && /rate|fixed|variable|open-vs-closed|bank-of-canada/.test(slug)) return { key: "rates", main: book("Ask about a rate for my file", "Ask about my rate"), alt: apply };
+  if (t === "tool") return { key: "tool", main: book("Go over my result with me", "Go over my result"), alt: apply };
+  if (t === "situation") return { key: "situation", main: book("Talk through my situation", "Book a call"), alt: apply };
+  return { key: "default", main: book("Book a 15-minute call", "Book a call"), alt: apply };
+}
+const ctaLink = (c, cls, i, sticky) => `<a${cls ? ` class="${cls}"` : ""} href="${c[1]}" data-evt="${c[2]}" data-cta="${i}">${esc(sticky ? c[3] : c[0])}</a>`;
+const heroSide = (slug) => { if (NO_QUICK.has(slug)) return ""; const c = ctaFor(slug); return `<aside class="hero-side" data-nocount aria-label="Next steps">${ctaLink(c.main, "btn", c.key)}${ctaLink(c.alt, "btn btn-ghost", c.key)}<p class="side-alt">Not sure yet? <a href="/mortgage-check/" data-evt="checkup_click">Take the two-minute quiz</a>, or call <a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a>.</p></aside>`; };
 
 /** Add ids to h2s and build a "jump to" list for long pages. Returns the new body. */
 // Mid-page "Want to know what you could qualify for?" nudge removed Nov 2026: it repeated word for word on 161 pages.
 function withNudge(page, html) { return html; }
 /** Source notes like "(Statistics Canada, 2021 Census Profile, read October 2026)" read as a smaller, quieter aside so the sentence skims. */
 const wrapCites = (h) => h.replace(/\(([^()<>]{3,200}?, read [A-Z][a-z]+ \d{4})\)/g, '<span class="cite">($1)</span>');
+/**
+ * Calculator-first (audit, Nov 28, 2026): on pages whose purpose is the tool, "The short version" box sat between the hero and the
+ * calculator, so on a phone the form started about 2,000px down. Here the box moves to just after the first calculator, as long as
+ * that calculator is in the first section. Reading order becomes: heading, one intro paragraph, the tool, then the short version.
+ */
+const CALC_FIRST = new Set(["/bc-property-transfer-tax-calculator/", "/how-much-mortgage-can-i-afford/", "/refinance-break-even/", "/mortgage-penalty-calculator/", "/reverse-mortgage-calculator-bc/", "/home-equity-estimator/", "/closing-costs-bc/", "/mortgage-check-up/"]);
+function calcFirst(slug, html) {
+  if (!CALC_FIRST.has(slug)) return html;
+  const s0 = html.indexOf('<aside class="short"'), s1 = html.indexOf("</aside>", s0);
+  const t0 = html.indexOf('<div class="tools">');
+  if (s0 < 0 || s1 < 0 || t0 < 0 || t0 < s1) return html;
+  const h2s = [...html.matchAll(/<h2[\s>]/g)].map((m) => m.index);
+  if (h2s.length > 1 && t0 > h2s[1]) return html; // tool is not in the first section: leave the page alone
+  const re = /<\/?div\b/g; re.lastIndex = t0; let depth = 0, m, t1 = -1;
+  while ((m = re.exec(html))) { depth += m[0] === "<div" ? 1 : -1; if (depth === 0) { t1 = html.indexOf(">", m.index) + 1; break; } }
+  if (t1 < 0) return html;
+  const box = html.slice(s0, s1 + 8);
+  return html.slice(0, s0) + html.slice(s1 + 8, t1) + "\n" + box + html.slice(t1);
+}
 function withTop(page) {
   const t = withToc(page);
-  let html = withNudge(page, wrapCites(t.body));
+  let html = calcFirst(page.slug, withNudge(page, wrapCites(t.body)));
   if (BENCH_PAGES.has(page.slug)) { const box = benchmarksBox(); const i = html.indexOf("</aside>"); if (box) html = i >= 0 ? html.slice(0, i + 8) + "\n" + box + html.slice(i + 8) : box + html; }
   if (page.slug !== "/resources/") return { html, toc: t.toc };
   const blk = latestGuides(4, "Latest guides");
@@ -347,7 +399,7 @@ export function benchmarksBox(file = "src/data/benchmarks.json") {
 }
 
 /** Sticky bottom bar on phones. */
-const stickyBar = (slug) => NO_QUICK.has(slug) ? "" : `<div class="sticky-cta" data-nocount><a class="sc-main" href="${SITE.book}" data-evt="book_call_click">Book a call</a><a href="/apply/" data-evt="apply_click">${closeType(slug) === "buy" || slug === "/" ? "Get pre-approved" : "Start my application"}</a></div>`;
+const stickyBar = (slug) => { if (NO_QUICK.has(slug)) return ""; const c = ctaFor(slug); const alt = slug === "/" ? ["Get pre-approved", "/apply/", "apply_click", "Get pre-approved"] : c.alt; return `<div class="sticky-cta" data-nocount>${ctaLink(c.main, "sc-main", c.key, true)}${ctaLink(alt, "", c.key, true)}</div>`; };
 
 
 // ---- Internal linking: related guides, page clusters, latest guides (data comes from build.mjs via setLinkData) ----
@@ -434,7 +486,10 @@ function latestGuides(n, heading) {
 const OG_DIR = new URL("../assets/img/og/", import.meta.url);
 function ogImage(slug) {
   const key = slug === CITIES_HUB ? "cities" : T_CITY.test(slug) ? cityKey(slug) : "";
-  return key && fs.existsSync(new URL(key + ".jpg", OG_DIR)) ? `/assets/img/og/${key}.jpg` : "/assets/img/og-default.jpg";
+  if (key && fs.existsSync(new URL(key + ".jpg", OG_DIR))) return `/assets/img/og/${key}.jpg`;
+  // Topic pages (audit, Nov 28, 2026): a card per page from tools/make-og.py --pages docs/og-page-labels.json, so a shared link names the resource.
+  const pkey = "p-" + (slug === "/" ? "home" : slug.replace(/^\/|\/$/g, "").replace(/\//g, "-"));
+  return fs.existsSync(new URL(pkey + ".jpg", OG_DIR)) ? `/assets/img/og/${pkey}.jpg` : "/assets/img/og-default.jpg";
 }
 /** page: {slug,title,meta,h1,lede,body,faqs,crumbs,schema:[...],home,closing,assets:{calc:bool}} */
 export function render(page) {
@@ -466,7 +521,7 @@ export function render(page) {
 <link rel="canonical" href="${url}">
 ${page.noindex ? '<meta name="robots" content="noindex,follow">' : ""}
 ${page.alternate ? `<link rel="alternate" hreflang="en-CA" href="${SITE.origin}${page.alternate}"><link rel="alternate" hreflang="${page.lang || "en-CA"}" href="${url}">` : ""}
-<meta property="og:locale" content="en_CA"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(page.title)}"><meta name="twitter:description" content="${esc(page.meta)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Resvick Mortgages"><meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.meta)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE.origin}${ogImage(page.slug)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="en_CA"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(page.title)}"><meta name="twitter:description" content="${esc(page.meta)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Resvick Mortgages"><meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.meta)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE.origin}${ogImage(page.slug)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="theme-color" content="#253551">
 
 ${process.env.STAGING ? '<meta name="robots" content="noindex,nofollow">' : ""}

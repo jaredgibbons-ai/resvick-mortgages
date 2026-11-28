@@ -3,7 +3,7 @@ import { TOOLS } from "../lib/tools.mjs";
 import { cta, callout } from "../lib/site.mjs";
 
 const body = `
-${short({ answer: "Your renewal letter is your lender's first offer, not your only one. At maturity you can sign, negotiate, switch lenders with no penalty, or refinance. Start comparing about 120 days before your term ends.", who: "BC homeowners whose renewal letter has arrived, or whose maturity date is within the next year.", next: "Run the renewal calculator below, or set a <a href=\"/mortgage-renewal-reminder/\">free renewal reminder</a> if you're still months away." })}
+${short({ answer: "Your renewal letter is your lender's first offer, not your only one. At maturity you can sign, negotiate, switch lenders with no penalty, or refinance. Start comparing about 120 days before your term ends.", who: "BC homeowners whose renewal letter has arrived, or whose maturity date is within the next year.", next: "Run the <a href=\"#renewal\">renewal calculator</a> below, or set a <a href=\"/mortgage-renewal-reminder/\">free renewal reminder</a> if you're still months away." })}
 <h2>Your renewal letter is one offer, not the only offer</h2>
 <p>Has a letter from your lender landed on the counter? Is your maturity date coming into view? Then this page is for you.</p>
 
