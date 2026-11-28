@@ -189,7 +189,7 @@ ${sel("timeline", "When does it matter?", [["now", "Within the next month"], ["s
 <div class="row2">${num("rate", "Your current rate (%)", { req: 1 })}${num("curpay", "Your current payment ($/month)", { ph: "optional; otherwise calculated" })}</div>
 <div class="row2">${num("nrate", "New rate (%)", { req: 1 })}${num("nyears", "New amortization (years)", { ph: "defaults to years left" })}</div>
 <div class="row2">${num("pen", "Prepayment penalty ($)", { value: 0, hint: "Get this from your lender in writing" })}${num("costs", "Legal, appraisal and other costs ($)", { value: 0 })}</div>
-<div class="row2">${sel("roll", "How the penalty and costs are paid", [["roll", "Added to the new mortgage"], ["cash", "Paid in cash"]], "roll")}${sel("horizon", "Months to compare", [["24", "24 months"], ["36", "36 months"], ["60", "60 months"], ["120", "120 months"]], "60")}</div>`,
+<div class="row2">${sel("roll", "How the penalty and costs are paid", [["roll", "Added to the new mortgage"], ["cash", "Paid in cash"]], "roll")}${num("horizon", "Months to compare", { value: 60, min: 1, step: 1, hint: "Use the months left in your current term, or how long you expect to keep the mortgage" })}</div>`,
     "Compares your position at each month: payments made, plus cash costs, plus the balance still owing. It assumes both rates hold for the period shown, which is the main uncertainty in any refinance decision. It does not model a change in the amount you borrow, the value of a different lender's prepayment terms, or taxes. A break-even later than the time you expect to keep the mortgage means the refinance does not pay.",
     "Find my break-even"),
 

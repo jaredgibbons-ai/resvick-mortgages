@@ -54,6 +54,8 @@ ${short({
 <p>If you're renewing rather than buying, the lender can see your remaining amortization and payment history. Someone coming off a low fixed rate into a higher one may feel the payment jump either way.</p>
 <p>Then the question becomes which helps more. A variable gives room for the payment to fall during the term. A fixed gives a number you can plan around. Many people in that spot split the difference with a shorter fixed term and a plan to check again later. The renewal pages on this site cover the timing.</p>
 
+<div class="table-wrap"><table><caption>Fixed and variable on the same questions</caption><thead><tr><th scope="col"></th><th scope="col">Fixed</th><th scope="col">Variable</th></tr></thead><tbody><tr><th scope="row">Payment during the term</th><td>Steady</td><td>Can change, or the payment stays and the interest share changes</td></tr><tr><th scope="row">Penalty to leave early</th><td>Three months' interest or the interest rate differential, whichever is higher</td><td>Usually three months' interest</td></tr><tr><th scope="row">The risk you carry</th><td>Breaking the mortgage early</td><td>A higher cost of borrowing during the term</td></tr><tr><th scope="row">Suits a household that</th><td>Needs a steady payment and will likely stay put</td><td>Can absorb a higher payment and might leave early</td></tr></tbody></table></div>
+
 <h2>Putting it together</h2>
 <p>Lean variable if your household might move, can absorb a higher payment, and would rather pay a simple penalty than a large one.</p>
 <p>Lean fixed if you'll stay put, need a predictable payment, and would lose sleep over the monthly number.</p>
@@ -61,6 +63,7 @@ ${short({
 <p>None of those answers depends on a forecast. That's the point. You can come back to them at renewal, with the same framework and a different market.</p>
 ${bocDates()}
 <p>Want the framework run on your own numbers, with your real quotes and your real plans? That's a 15-minute conversation, and it doesn't come with a prediction either. The <a href="/contact/">contact page</a> has the link.</p>
+<p>I don't pick fixed or variable for you. I lay out both, with each lender's penalty rules, in your written <a href="/lender-comparison-report/">Lender Comparison Report</a>. After you close, I keep an eye on rates for you as part of <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>.</p>
 `,
   faqs: [
     { q: "Is variable always cheaper over the long run?", a: "It has often been, historically, but not always and not for every term, and it is not a rule. The gap can close or reverse, and the outcome depends on what rates do during your particular term, which nobody knows in advance. Decide on your tolerance for payment changes and your chance of breaking the mortgage, not on an average." },

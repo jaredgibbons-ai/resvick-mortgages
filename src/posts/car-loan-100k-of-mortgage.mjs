@@ -57,6 +57,8 @@ ${short({
 <li>Run the affordability calculator with and without the car to see the exact figure for your income and costs.</li>
 </ul>
 <p>Is there a gap between the home you want and the home you qualify for? A 15-minute call is the quickest way to find the fix. Some fixes cost less than people expect. The <a href="/contact/">contact page</a> has the booking link.</p>
+<p>This is the math I run on any file with a car loan. I check whether the payment sits inside the gap or eats mortgage room, then match you with lenders that count it the way that helps you. Every client gets the comparison in a written <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
+<p class="small">Sources: OSFI, Minimum qualifying rate for uninsured mortgages, read November 2026. CMHC, debt service ratio limits for insured mortgages (39 percent GDS, 44 percent TDS), read November 2026. Lenders can set lower limits. The 5 percent gap and the "multiply by 150" shortcut are my rules of thumb, not lender rules.</p>
 `,
   faqs: [
     { q: "Does the $100,000 figure apply to everyone with a $600 car payment?", a: "No. It applies when your total debts are the ratio limiting your approval. The first roughly 5 percent of your gross income in debt payments often sits inside the gap between the two ratio limits and changes little. Beyond that, each dollar of payment removes mortgage room at the full rate, which is where the figure comes from." },

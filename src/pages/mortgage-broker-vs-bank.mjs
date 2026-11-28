@@ -32,6 +32,9 @@ ${short({ answer: "A bank can only offer its own mortgages. A broker can compare
 <p>Still weighing it up? The <a href="/mortgage-faq/">mortgage FAQ</a> covers the other questions people ask before they choose.</p>
 ${cta({ title: "See what the market would offer you", text: "A 15-minute call is enough to tell whether a broker's comparison could change your decision, whatever you decide afterwards." })}
 
+<h2>Side by side</h2>
+<p>The same points from above, in one table.</p>
+<div class="table-wrap"><table><caption>Your bank compared with a mortgage broker</caption><thead><tr><th scope="col"></th><th scope="col">Your bank</th><th scope="col">A broker</th></tr></thead><tbody><tr><th scope="row">Lenders you can see</th><td>One: the bank's own products</td><td>Any lender the brokerage works with</td></tr><tr><th scope="row">Who sets the terms</th><td>The bank</td><td>Each lender; the broker compares them</td></tr><tr><th scope="row">Fine print in the comparison</th><td>Only the bank's own</td><td>Penalty method, prepayment, portability and charge type for each lender</td></tr><tr><th scope="row">Cost to you on an A-lender mortgage</th><td>Nothing</td><td>Nothing; the lender pays the broker</td></tr><tr><th scope="row">How the adviser is paid</th><td>Paid by the bank</td><td>Paid when the mortgage funds, disclosed in writing</td></tr><tr><th scope="row">When it's the better choice</th><td>A simple file and a competitive offer, or a product only that bank has</td><td>When the file is unusual, or you want to see more than one offer</td></tr></tbody></table></div>
 <h2>When a bank is a perfectly good answer</h2>
 <p>Sometimes the bank really is the right place to borrow.</p>
 <ul>

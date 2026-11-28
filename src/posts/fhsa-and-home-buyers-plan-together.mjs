@@ -77,6 +77,7 @@ ${short({
 
 <h2>Sources and dates</h2>
 <p>The figures above come from the Canada Revenue Agency's published pages on the FHSA and the Home Buyers' Plan. That includes the HBP limit change of April 16, 2024. Government programs can change, and the CRA's own page is the final word. I am a mortgage broker, not a tax adviser, so check tax questions with the CRA or an accountant.</p>
+<p>When your down payment includes FHSA or Home Buyers' Plan money, I check how each lender wants it shown before we pick one, so the paperwork doesn't hold up your subject removal. Every client gets the options in a written <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
 `,
   faqs: [
     { q: "Can I use the FHSA and the HBP for the same home?", a: "Yes. The CRA allows a person to make a qualifying FHSA withdrawal and an HBP withdrawal for the same home. The programs are separate, so using one does not use up the other." },

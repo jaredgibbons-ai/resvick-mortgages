@@ -71,6 +71,7 @@ ${short({
 
 <h2>A note on sources</h2>
 <p>This post describes how lenders commonly handle value. Each lender and insurer has its own rules for appraisals and reviews, and they change. Your contract of purchase and sale sets your rights, so ask your realtor and lawyer about your own conditions.</p>
+<p>When an appraisal comes in low on one of my files, I start with the steps above: check the comparable sales, ask about a second look, and size the cash gap before your deadline. Call me as soon as the number comes in.</p>
 `,
   faqs: [
     { q: "Who pays for the appraisal?", a: "It depends on the lender. Some lenders pay for it as part of the mortgage, and some pass the cost to the buyer. Ask your broker before you apply, so the cost is not a surprise." },

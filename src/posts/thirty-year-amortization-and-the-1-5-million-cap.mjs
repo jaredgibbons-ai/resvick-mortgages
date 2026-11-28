@@ -78,6 +78,7 @@ ${short({
 
 <h2>Sources and dates</h2>
 <p>The December 15, 2024 changes were announced by the federal Department of Finance in 2024. The stress test floor and the minimum qualifying rate come from OSFI's Guideline B-20. The insurance premium schedule comes from CMHC. Rules and prices can change. Before you act, confirm the current figures with your broker or the source.</p>
+<p>On a call, I can show you your own numbers at 25 and 30 years side by side, with the insurance premium for each. Then you can see what the extra five years cost before you choose.</p>
 `,
   faqs: [
     { q: "Can anyone get a 30-year amortization on an insured mortgage?", a: "No. As of December 15, 2024, the longer amortization is open to first-time buyers and to buyers of new builds. Other insured buyers are still limited to 25 years. If you put down 20 percent or more, the mortgage is uninsured and the lender sets the options." },

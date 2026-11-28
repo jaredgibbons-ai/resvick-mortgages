@@ -29,7 +29,7 @@ ${ratesStrip()}
 <p>Many Surrey mortgages started as five-year fixed terms. The renewal letter is when Surrey homeowners most often lose money by default. That letter is one lender's opening offer.</p>
 <p>Renewal pricing for people who switch is often better than the letter. Lenders compete harder for new business than for customers they already have.</p>
 <p>Since late 2024, a straight switch to another lender at maturity usually doesn't need a new stress test. The balance and amortization have to stay the same. The new lender often covers the costs of the switch.</p>
-<p>The <a href="/mortgage-renewal-rates-bc/">renewal rates page</a> explains how switch pricing works and what a switch involves. Credit unions hold many Surrey mortgages. They're provincially regulated and may apply their own rules.</p>
+<p>The <a href="/mortgage-renewal-rates-bc/">renewal rates page</a> explains how switch pricing works and what a switch involves. If your mortgage is with a credit union, note that BC credit unions are provincially regulated and may apply their own rules.</p>
 
 <h2>Compare the whole mortgage, not the rate</h2>
 <p>Once the rate is settled, four things decide what a Surrey mortgage really costs.</p>

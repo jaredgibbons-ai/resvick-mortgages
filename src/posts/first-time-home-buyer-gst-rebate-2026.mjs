@@ -59,6 +59,7 @@ ${short({
 ${callout("Sources for this post", "<p>Canada Revenue Agency, First-time home buyers' GST/HST rebate page, last modified June 16, 2026, and the tax tip of March 13, 2026. Canada Revenue Agency, Guide RC4028 on the GST/HST new housing rebate. Bill C-4, Royal Assent March 2026, with eligibility details from professional tax summaries read October 30, 2026. The programs guide carries the current checklist and links to the CRA's eligibility page.</p>")}
 
 ${cta({ title: "Buying new for the first time?", text: "A 15-minute call will sort out which of the four programs you really qualify for and what each is worth on your purchase. It will also cover how the GST rebate is handled in a presale contract." })}
+<p>Buying new for the first time? Send me the purchase contract early. I read how the rebate is set up before we choose a lender, and every client gets the options in a written <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
 `;
 
 export default {

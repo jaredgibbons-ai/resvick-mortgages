@@ -41,6 +41,8 @@ ${short({
 <p>The two households earn the same and owe the same on the car. Their best moves are opposite. That is why a general rule can mislead you.</p>
 <p>These are rough figures to show the idea. Lenders vary in how they count debts, and the exact answer comes from running your file. The <a href="/mortgage-calculators/#affordability">affordability calculator</a> does it for you.</p>
 
+<div class="table-wrap"><table><caption>Two households, same income, same car payment (rough illustrative figures)</caption><thead><tr><th scope="col"></th><th scope="col">Household A</th><th scope="col">Household B</th></tr></thead><tbody><tr><th scope="row">Gross income</th><td>$10,000 a month</td><td>$10,000 a month</td></tr><tr><th scope="row">Car payment</th><td>$480</td><td>$480</td></tr><tr><th scope="row">Other debt payments</th><td>$300</td><td>None</td></tr><tr><th scope="row">Total debt payments</th><td>$780</td><td>$480</td></tr><tr><th scope="row">Above the roughly $500 gap</th><td>About $280</td><td>None</td></tr><tr><th scope="row">Mortgage room freed by paying off the car</th><td>About $42,000</td><td>Almost none</td></tr><tr><th scope="row">Better use of the $22,000</th><td>Pay off the car</td><td>Keep it for the down payment and closing</td></tr></tbody></table></div>
+
 <h2>A quick test for your own loan</h2>
 <p>Divide your monthly car payment by the loan balance. If the result is above about 0.7 percent, the payment is large for its size. Clearing it tends to beat the down payment, as long as the payment sits above your gap.</p>
 <p>A $480 payment on a $22,000 balance is about 2.2 percent. That is well above the line. A $200 payment on a $30,000 balance is about 0.7 percent. That is borderline, so the down payment usually wins.</p>
@@ -71,6 +73,8 @@ ${short({
 </ol>
 <p>If the two answers are close, keep the cash. It is flexible, and you can always use it later. If paying off the car lifts your price by far more than the cash it costs, that is a strong sign.</p>
 <p>Want a second pair of eyes on the numbers? A short call is enough. The <a href="/contact/">contact page</a> has the booking link, and the <a href="/car-loan-affecting-mortgage/">car loan guide</a> covers how lenders count vehicle debt in more detail.</p>
+<p>Not sure which way to go? I run both versions, paying the car off and keeping the cash, against real lender rules before you decide. Every client gets the result in a written <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
+<p class="small">Sources: CMHC, debt service ratio limits for insured mortgages (39 percent GDS, 44 percent TDS), read November 2026. The 5 percent gap and the 0.7 percent payment-to-balance check are my rules of thumb, not lender rules.</p>
 `,
   faqs: [
     { q: "Is it better to pay off my car or save for a down payment?", a: "It depends on what limits your approval. If your total debt payments are the limit, clearing a car loan can add more buying power than the same cash in the down payment. If you are short of the down payment or closing costs, keep the cash. Run both cases in the affordability calculator." },

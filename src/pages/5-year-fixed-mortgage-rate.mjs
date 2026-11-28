@@ -52,6 +52,7 @@ ${callout("What the rate table doesn't tell you", "<p>A 5-year fixed rate is eas
 <p>Every client gets the results as a written <a href="/lender-comparison-report/">Lender Comparison Report</a>. On a mortgage with a mainstream (A) lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender and private files, with written disclosure first.</p>
 <p>Want to see how a 5-year fixed stacks up against your other options? The rates hub at <a href="/mortgage-rates-bc/">mortgage rates in BC</a> lays out the whole picture. The best next step is a short chat about your own plans.</p>
 
+<p class="small">Sources: Office of the Superintendent of Financial Institutions (OSFI), Minimum qualifying rate for uninsured mortgages, read November 2026. Rates on this page are illustrative, not quotes.</p>
 ${cta({ title: "Is the 5-year fixed right for you?", text: "Tell me how long you expect to stay and what changes you see coming. I'll show you the options and the exit costs side by side.", href: "/contact/", label: "Contact me" })}
 `;
 
