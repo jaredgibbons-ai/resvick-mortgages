@@ -157,7 +157,7 @@ function closeCopy(page) {
 const ctaClose = (o = {}, page = { slug: "" }) => { const [dt, dx] = closeCopy(page); return `<aside class="cta-block" data-cta>
 <p class="close-who" data-nocount><img src="/assets/img/josh-face-360.webp" width="76" height="76" alt="Joshua Resvick, mortgage broker" loading="lazy"><span><b>Joshua Resvick</b>Mortgage broker, Surrey, BC</span></p>
 <h2>${esc(o.title || dt)}</h2><p>${o.text || dx}</p>
-<a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a>${(() => { const c = ctaFor(page.slug); return ctaLink(c.alt, "btn btn-ghost", c.key); })()}</aside>`; };
+<div class="close-btns"><a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a>${(() => { const c = ctaFor(page.slug); return ctaLink(c.alt, "btn btn-ghost", c.key); })()}</div></aside>`; };
 
 export const faq = (items) => `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>${items.map((f) => `<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p></div></details>`).join("")}</section>`;
 
