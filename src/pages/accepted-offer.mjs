@@ -25,7 +25,7 @@ const form = `
 <label><input type="radio" name="x_preapproval" value="no" id="pa-2" required><span>No, not yet</span></label>
 </div>
 <div class="fld"><label for="o-address">Property address</label><input id="o-address" name="x_property_area" type="text" required></div>
-<div class="fld"><label for="o-msg">Anything else (optional)</label><textarea id="o-msg" name="message" rows="3" placeholder="Realtor's name, property type, anything unusual about the deal"></textarea></div>
+<div class="fld"><label for="o-msg">Anything else (optional)</label><textarea id="o-msg" name="message" rows="3" placeholder="REALTOR®'s name, property type, anything unusual about the deal"></textarea></div>
 <input type="hidden" name="intent" value="buyer">
 <div class="hp" aria-hidden="true"><label for="o-web">Leave this field empty</label><input id="o-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
 <p class="small">By sending this you agree that Joshua Resvick may contact you about your file. No credit check is run from this form. See the <a href="/privacy/">privacy policy</a>.</p>
@@ -48,7 +48,7 @@ ${short({ answer: "Send me three things today: the contract, the listing and you
 <h2>First, breathe. Then send me three things.</h2>
 <p>An accepted offer with a financing condition gives you a deadline. It is usually a week or so to get a lender's approval, and sometimes less. That's enough time if the file moves in the right order. That order starts today. Here's what I need first:</p>
 <ol>
-<li><strong>The contract.</strong> The accepted offer, with the subject removal date and the completion date on it. Your realtor can send it straight to me.</li>
+<li><strong>The contract.</strong> The accepted offer, with the subject removal date and the completion date on it. Your REALTOR® can send it straight to me.</li>
 <li><strong>The listing.</strong> The MLS sheet, or just the address. The lender needs to know what it's lending against, and so do I.</li>
 <li><strong>Your dates.</strong> Use the form at the top of this page, or phone. Subject removal is the date that matters most. Completion is the second.</li>
 </ol>
@@ -60,9 +60,9 @@ ${short({ answer: "Send me three things today: the contract, the listing and you
 <li><strong>Day one</strong>Contract, listing and dates come in. I confirm the plan and match the deal to the right lender. Then I send you a secure document link with a short, specific list. If you don't have a pre-approval, the credit-check authorization and the BCFSA Form 1A disclosure happen here too, in writing.</li>
 <li><strong>Days two to three</strong>The application goes to the lender. Commonly, the lender comes back within a couple of business days with an approval and a list of conditions. Sometimes that happens the same day. A complicated file or a busy week can take longer.</li>
 <li><strong>Days three to five</strong>Conditions get cleared. The lender confirms income, down payment and the property, and may order an appraisal. Appraisals are the step most likely to need extra days, especially outside the Lower Mainland.</li>
-<li><strong>Before subject removal</strong>You remove the financing condition only once the lender's approval is in hand. The conditions that matter must be satisfied too. If they aren't, we talk to your realtor about an extension before the deadline, not after.</li>
+<li><strong>Before subject removal</strong>You remove the financing condition only once the lender's approval is in hand. The conditions that matter must be satisfied too. If they aren't, we talk to your REALTOR® about an extension before the deadline, not after.</li>
 </ol>
-<p>Between approval and completion, your lawyer or notary takes over the paperwork. The lender sends them instructions. You bring the rest of the down payment and closing costs to that appointment. The <a href="/closing-costs-bc/">closing costs page</a> has the full list. The <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a> gives you the biggest single number on it, including the first-time buyer exemption if you qualify. Need a name? The <a href="/partners/">partners page</a> lists a realtor, two notaries and a law firm.</p>
+<p>Between approval and completion, your lawyer or notary takes over the paperwork. The lender sends them instructions. You bring the rest of the down payment and closing costs to that appointment. The <a href="/closing-costs-bc/">closing costs page</a> has the full list. The <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a> gives you the biggest single number on it, including the first-time buyer exemption if you qualify. Need a name? The <a href="/partners/">partners page</a> lists a REALTOR®, two notaries and a law firm.</p>
 
 <h2>The things that slow a file down</h2>
 <p>After ten years as a broker and five as an underwriter, I can tell you where the days get lost. It's rarely the rate. It's almost always the paperwork.</p>
@@ -77,7 +77,7 @@ ${short({ answer: "Send me three things today: the contract, the listing and you
 <h2>What a rate hold does and doesn't do here</h2>
 <p>If you have a pre-approval, you probably have a rate held for a period, commonly 90 to 120 days. That's useful. If rates have gone up since, you keep the lower one. At many lenders you also get the lower rate if rates have fallen before closing. The float-down terms vary, so confirm them. What a rate hold doesn't do is approve the property. The lender still reviews the home, the price and the paperwork before it commits. The <a href="/mortgage-rate-hold/">rate hold page</a> explains the fine print. The <a href="/mortgage-application-checklist/">application checklist</a> covers the six things that most often trip a file.</p>
 
-${callout("Already an accepted offer and no pre-approval?", "<p>It happens, and it's workable. Phone me rather than filling in the form, because the order of the next two days matters. The credit check and documents go first. The lender application goes in the same day where possible. If the subject period is tight, we'll talk to your realtor about it together.</p>")}
+${callout("Already an accepted offer and no pre-approval?", "<p>It happens, and it's workable. Phone me rather than filling in the form, because the order of the next two days matters. The credit check and documents go first. The lender application goes in the same day where possible. If the subject period is tight, we'll talk to your REALTOR® about it together.</p>")}
 
 <h2>Book the longer call</h2>
 <p>A subject period deserves more than a 15-minute chat. This is the 45-minute first-client meeting. We go through the deal, your documents and the lender choice. You leave knowing exactly what happens each day until subject removal. The calendar only loads when you ask for it, so this page stays quick on a phone.</p>
@@ -90,7 +90,7 @@ ${callout("Already an accepted offer and no pre-approval?", "<p>It happens, and 
 </div>
 
 <h2>On fees, since you're about to spend a lot of money</h2>
-<p>On a mortgage placed with a mainstream (A) lender, the lender pays me. You pay nothing for the service, including everything above. Fees only come up on some B-lender and private files. If that's ever the route, BC rules require me to disclose it in writing before you commit. The full explanation is on the page about <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
+<p>On a mortgage placed with a mainstream (A) lender, the lender pays me. You pay nothing for the service, including everything above. Fees only come up on some B-lender, private and commercial files. If that's ever the route, BC rules require me to disclose it in writing before you commit. The full explanation is on the page about <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
 <p>Prefer the general form to the deadline one? The <a href="/apply/">application page</a> is the same six steps without the urgency. The <a href="/contact/">contact page</a> has every other way to reach me.</p>
 
 <p>Gathering your paperwork? The <a href="/mortgage-document-checklist/">mortgage document checklist</a> lists what lenders usually ask for.</p>
@@ -104,7 +104,7 @@ export default {
   crumb: "Accepted offer", nav: "/first-time-home-buyer-bc/", forms: true, body,
   faqs: [
     { q: "How long does financing approval take after an accepted offer?", a: "Commonly a few business days from a complete application to a lender's approval, then a few more to clear conditions such as income verification and an appraisal. Lenders and weeks vary. The file moves fastest when the contract, the listing and your documents arrive on day one, which is why this page asks for them first." },
-    { q: "My subject removal is in three days. Is that enough?", a: "Often, yes, if everything is ready and the property is straightforward, and it is tighter if an appraisal is needed. Phone rather than using the form. If the lender cannot commit in time, the right move is to ask your realtor about an extension before the deadline, not to remove the condition on hope." },
+    { q: "My subject removal is in three days. Is that enough?", a: "Often, yes, if everything is ready and the property is straightforward, and it is tighter if an appraisal is needed. Phone rather than using the form. If the lender cannot commit in time, the right move is to ask your REALTOR® about an extension before the deadline, not to remove the condition on hope." },
     { q: "I was pre-approved by my bank. Do I still need you?", a: "A bank pre-approval is that bank's view of you, not an approval of this property, and it is one lender's pricing. Send it along. I will compare it with other lenders on the actual deal, and if the bank is the best fit, I will say so. On A-lender files the lender pays the broker, so the comparison costs you nothing." },
     { q: "What do I bring to the lawyer or notary?", a: "Government ID, the balance of your down payment and closing costs as a bank draft or wire, and proof of home insurance in place for the completion date. Your lawyer sends you the exact figure a few days before. The closing costs page lists what makes up that number, including property transfer tax." },
     { q: "Does using the form run a credit check?", a: "No. The form only sends me your dates and the deal basics. The credit-check authorization and the Form 1A disclosure happen in a secure step, in writing, once we have spoken and agreed to proceed. Nothing is pulled on your credit from a web form." }

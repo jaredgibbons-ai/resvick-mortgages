@@ -117,7 +117,7 @@ ${short({ answer: "A trucker mortgage comes down to how you're paid. Company dri
 <li><strong>An underwriter's read.</strong> I work out what each type of lender might count from your T4s or returns. I say plainly where the file is strong and where it is thin.</li>
 <li><strong>The right lender.</strong> I compare options for your setup and show them to you in a written Lender Comparison Report.</li>
 <li><strong>A clean file.</strong> Your documents are organized and explained, so the underwriter has fewer reasons to pause.</li>
-<li><strong>Fee honesty.</strong> On an A-lender mortgage, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender or private files. They are disclosed in writing on BCFSA's Form 1A before you commit.</li>
+<li><strong>Fee honesty.</strong> On an A-lender mortgage, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender, private or commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</li>
 </ol>
 
 <h2>The traps</h2>

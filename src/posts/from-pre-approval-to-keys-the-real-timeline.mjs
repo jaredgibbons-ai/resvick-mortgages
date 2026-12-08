@@ -17,7 +17,7 @@ ${short({
   next: "If you have an accepted offer, use the <a href=\"/accepted-offer/\">accepted offer checklist</a> today. If you are still looking, <a href=\"/contact/\">start with a pre-approval call</a>."
 })}
 <h2>The big picture</h2>
-<p>A home purchase is a chain of steps. You, your realtor, your broker, the lender and your lawyer or notary each own a piece. The chain only works if each piece arrives on time.</p>
+<p>A home purchase is a chain of steps. You, your REALTOR®, your broker, the lender and your lawyer or notary each own a piece. The chain only works if each piece arrives on time.</p>
 <p>The dates come from the contract of purchase and sale. That contract sets a deadline for each condition, a completion date, a possession date and an adjustment date. These dates can differ. Read them closely.</p>
 
 <h2>Step 1: Pre-approval</h2>
@@ -26,8 +26,8 @@ ${short({
 <p>Give yourself a few days to gather documents. The <a href="/mortgage-application-checklist/">application checklist</a> lists them. Having them ready early speeds everything that follows.</p>
 
 <h2>Step 2: The search and the offer</h2>
-<p>Your realtor helps you find homes and write an offer. The offer lists the price, the deposit, the conditions and the dates.</p>
-<p>The most common conditions for a buyer are financing and a home inspection. Condos often add a review of the strata documents. Each has a deadline, and your realtor sets those with you.</p>
+<p>Your REALTOR® helps you find homes and write an offer. The offer lists the price, the deposit, the conditions and the dates.</p>
+<p>The most common conditions for a buyer are financing and a home inspection. Condos often add a review of the strata documents. Each has a deadline, and your REALTOR® sets those with you.</p>
 <p>Before you offer, talk to your broker about price and cash. Know what you can pay, and what the full cost will be. The <a href="/closing-costs-bc/">closing costs guide</a> helps with the second part.</p>
 
 <h2>Step 3: Offer accepted</h2>
@@ -52,7 +52,7 @@ ${short({
 
 <h2>Step 6: Removing conditions</h2>
 <p>Once the inspection, the financing and any other conditions are met, you sign to remove them. This makes the deal firm. After that, backing out usually costs you the deposit.</p>
-<p>Check each condition in writing. Make sure the lender's approval is in hand, not just expected. Your realtor handles the paperwork, and your broker confirms the financing.</p>
+<p>Check each condition in writing. Make sure the lender's approval is in hand, not just expected. Your REALTOR® handles the paperwork, and your broker confirms the financing.</p>
 
 <h2>Step 7: Legal work and signing</h2>
 <p>Your lawyer or notary takes over the legal side. They check the title, prepare the transfer and the mortgage, and collect the money. The lender sends its instructions to them.</p>
@@ -84,10 +84,10 @@ ${short({
 <p>If you are buying your first home, the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> adds the programs and tax rules around these steps.</p>
 
 <h2>A note on timing and sources</h2>
-<p>The timing here is a general guide based on how BC purchases commonly run. The contract of purchase and sale sets the real dates, and each lender has its own process. Ask your realtor and your lawyer or notary about your own deal.</p>
+<p>The timing here is a general guide based on how BC purchases commonly run. The contract of purchase and sale sets the real dates, and each lender has its own process. Ask your REALTOR® and your lawyer or notary about your own deal.</p>
 `,
   faqs: [
-    { q: "How long does it take to buy a home in BC once the offer is accepted?", a: "Many purchases take about one to three months from accepted offer to completion, but the contract sets the real dates. New builds and presales can take much longer. Your realtor and lawyer or notary can confirm your own timeline." },
+    { q: "How long does it take to buy a home in BC once the offer is accepted?", a: "Many purchases take about one to three months from accepted offer to completion, but the contract sets the real dates. New builds and presales can take much longer. Your REALTOR® and lawyer or notary can confirm your own timeline." },
     { q: "How long is a mortgage pre-approval good for?", a: "Lenders commonly hold a rate for about 90 to 120 days, but this varies. A pre-approval is not a final approval, and the lender will check your documents, the home and the appraisal again." },
     { q: "When should I book my lawyer or notary?", a: "As soon as your offer is accepted, or even before you offer. Offices book up near month end. An early booking gives time to review the documents and arrange your signing." },
     { q: "What is the difference between completion and possession?", a: "Completion is when the money moves and the sale is registered. Possession is when you get the keys. They can be the same day or a day or two apart, as set out in the contract." },

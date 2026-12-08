@@ -57,9 +57,9 @@ export default {
   },
   "/mortgage-rates-vancouver/": {
     title: "Mortgage Rates Vancouver | What Sets Your Rate, Explained",
-    meta: "How Vancouver mortgage rates are set: property type, price and down payment all change your rate. What to compare beyond it, and how to get your real number.",
+    meta: "How Vancouver mortgage rates are set: property type, price and down payment all change your rate. What else to compare, and how to get your real number.",
     specTitle: "Mortgage Rates Vancouver | What Sets Your Rate, Explained",
-    specMeta: "How Vancouver mortgage rates are set: property type, price and down payment all change your rate. What to compare beyond it, and how to get your real number.",
+    specMeta: "How Vancouver mortgage rates are set: property type, price and down payment all change your rate. What else to compare, and how to get your real number.",
     links: ratesLinks("/mortgage-broker-vancouver/")
   },
   "/mortgage-rates-surrey/": {

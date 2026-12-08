@@ -40,7 +40,7 @@ ${short({
 <p>BC Assessment publishes a typical value for each town every January. These are the 2026 figures, based on values as of July 1, 2025. (BC Assessment, Vancouver Island 2026 Property Assessments, January 2, 2026, read November 2026).</p>
 ${table}
 <p>Assessed values aren't sale prices. They lag the market by six months and more, and every home is different. But the pattern is clear. A typical house in Port Alberni is assessed at well under half the value of one in Saanich. Many buyers trade a longer drive for a lower price, and that trade is worth testing before you commit.</p>
-<p>Where the strata column says "Not published", BC Assessment's release didn't list a strata value for that town. Ask a local realtor for recent condo and townhouse sales.</p>
+<p>Where the strata column says "Not published", BC Assessment's release didn't list a strata value for that town. Ask a local REALTOR® for recent condo and townhouse sales.</p>
 
 <h2>Find your town</h2>
 <p>Each page covers local incomes, housing, suites, rental rules and what lenders ask for there.</p>

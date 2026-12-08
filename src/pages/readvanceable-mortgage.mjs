@@ -45,7 +45,7 @@ ${cta({ title: "Is a readvanceable mortgage the right structure for you?", text:
 
 <h2>Qualifying and cost</h2>
 <p>The package is approved like a mortgage and a line together. The lender qualifies you on the full overall limit, as if the line were fully drawn, at the stress-test rate. So a readvanceable setup reduces how much other debt you can carry on future applications. That's true even when the line is empty.</p>
-<p>On a package placed with a prime lender, the lender pays the broker and you pay nothing for the arrangement. Broker fees only come up on B-lender and private files, with written disclosure first. Appraisal and registration costs are set by the lender and vary.</p>
+<p>On a package placed with a prime lender, the lender pays the broker and you pay nothing for the arrangement. Broker fees only come up on B-lender, private and commercial files, with written disclosure first. Appraisal and registration costs are set by the lender and vary.</p>
 <p>If the structure still fits after reading this, the next step is a short talk about what you'll do with the room. That decides how the package should be sized. <a href="/contact/">Contact me</a> or book a call.</p>
 
 ${callout("Room is not wealth", "<p>Available credit on a readvanceable line is borrowing room, not money you have. The structure works when every draw has a purpose and a repayment plan. It fails quietly when the room gets spent and the total debt stops falling.</p>")}

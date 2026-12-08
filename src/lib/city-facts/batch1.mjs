@@ -223,7 +223,7 @@ export default {
 
   "port-coquitlam": {
     str: "Port Coquitlam requires a Short-Term Rental Accommodation business licence application. The bylaw is Business Bylaw 3725. The City's form says the rental address must be the owner's principal residence. That means home for at least 183 days in a calendar year. It also says rented bedrooms cannot have cooking facilities. The form provides for renting one or two bedrooms.",
-    suites: "The City's page says most RS1 to RS4 lots can have 3 to 6 units without rezoning. Its progress report says bylaws were adopted in June 2024. The amending bylaw is No. 4374. Most lots can have up to four units. Lots within 400 metres of a prescribed bus stop can have up to six. A detached coach house can be up to 90 square metres. It cannot contain a secondary suite. The Province's 2024 release gave the Lougheed/Shaughnessy Block area an extension to December 31, 2025. Check the City for where that stands.",
+    suites: "The City's page says most RS1 to RS4 lots can have 3 to 6 units without rezoning. Its progress report says bylaws were adopted in June 2024. The amending bylaw is No. 4374. Most lots can have up to four units. Lots within 400 metres of a prescribed bus stop can have up to six. A detached coach house can be up to 90 square metres. It cannot contain a secondary suite. The Province's 2024 release gave the Lougheed/Shaughnessy Block area a temporary extension, which ran to December 31, 2025. Ask the City which rules apply there now.",
     employers: [
       "Fraser Health, including Foundry Tri-Cities and a planned urgent and primary care centre",
       "School District 43 (Coquitlam), schools in Port Coquitlam",

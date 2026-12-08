@@ -34,8 +34,8 @@ ${censusTable("delta")}
 
 <h2>Tsawwassen First Nation lands: leased, not owned outright</h2>
 <p>Part of Tsawwassen is Tsawwassen First Nation land. Homes there are commonly on long-term leases, not on land you own outright. The First Nation describes them as 99-year leases (Greater Vancouver Realtors member news, Tsawwassen First Nation development, read October 2026).</p>
-<p>A leasehold home can be a good fit for some buyers, but it's a different mortgage. Some lenders won't lend on leasehold at all. Others will, and they want to read the lease and check what is left of the term. Resale rules and costs can also differ from a normal freehold home. So the lender and the lawyer need the lease early. Our page on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> lists the questions lenders ask, and the page on <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> covers the First Nation side.</p>
-<p>If you are looking at a Tsawwassen property, find out first whether it's freehold or leasehold. The listing and the realtor can tell you. Then bring the details to me before you commit.</p>
+<p>A leasehold home can be a good fit for some buyers, but it's a different mortgage. Some lenders won't lend on leasehold at all. Others will, and they want to read the lease and check what is left of the term. Resale rules and costs can also differ from a normal freehold home. So the lender and the lawyer need the lease early. My page on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> lists the questions lenders ask, and the page on <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> covers the First Nation side.</p>
+<p>If you are looking at a Tsawwassen property, find out first whether it's freehold or leasehold. The listing and the REALTOR® can tell you. Then bring the details to me before you commit.</p>
 
 <h2>Water on three sides, and the roads out</h2>
 <p>Delta is bordered by the Fraser River, the Strait of Georgia and Boundary Bay. The Tsawwassen ferry terminal sits at the southwest edge. Highway 99 runs through the George Massey Tunnel to Richmond.</p>
@@ -45,7 +45,7 @@ ${censusTable("delta")}
 <ol>
 <li><strong>Names the property type first.</strong> Suite, farm, acreage or leasehold, each is identified before the offer is written, so the financing condition is realistic.</li>
 <li><strong>Lays lenders out side by side.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> compares rate, term, penalty method, prepayment room and portability, so a leasehold or farm-edge property is not judged on rate alone.</li>
-<li><strong>Keeps the file moving.</strong> Documents go through secure links, and I talk to your realtor, lawyer and appraiser myself.</li>
+<li><strong>Keeps the file moving.</strong> Documents go through secure links, and I talk to your REALTOR®, lawyer and appraiser myself.</li>
 <li><strong>Checks back after funding.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> I review your mortgage once a year and contact you about six months before maturity, so the renewal gets compared.</li>
 </ol>
 

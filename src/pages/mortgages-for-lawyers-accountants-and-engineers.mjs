@@ -91,7 +91,7 @@ ${short({ answer: "Salaried professionals are usually easy to approve. Partners,
 <li><strong>A documented pre-approval,</strong> with the lender chosen for its policy on your pay type.</li>
 <li><strong>A clean submission.</strong> Your documents are explained up front, so the underwriter has no surprises.</li>
 </ol>
-<p>On a standard home mortgage with an A lender, the lender pays the broker and you pay nothing. Fees apply only on some B-lender and private files, and they are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a standard home mortgage with an A lender, the lender pays the broker and you pay nothing. Fees apply only on some B-lender, private and commercial files, and they are disclosed in writing on BCFSA's Form 1A before you commit.</p>
 <p>I spent five years as an underwriter reading files like these. I know which documents a lender wants first and which ones raise questions.</p>
 
 <h2>Common traps</h2>

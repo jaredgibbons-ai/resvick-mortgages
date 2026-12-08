@@ -6,7 +6,7 @@ ${short({ answer: "A real pre-approval means a lender has checked your income, c
 <h2>Three things people call a pre-approval</h2>
 <p>The word gets used loosely. The difference matters when you're about to make an offer. Three different things are commonly described as a pre-approval, and only one of them is the real thing.</p>
 <ul>
-<li><strong>A pre-qualification</strong> is an estimate. You tell a lender, a website or a calculator your income, debts and savings, and it returns a number. Nothing is checked. It is useful for orientation, and it is not something a seller or a realtor can rely on.</li>
+<li><strong>A pre-qualification</strong> is an estimate. You tell a lender, a website or a calculator your income, debts and savings, and it returns a number. Nothing is checked. It is useful for orientation, and it is not something a seller or a REALTOR® can rely on.</li>
 <li><strong>A rate hold</strong> reserves an interest rate for a period while you shop. It is about the rate, not about whether you qualify. A hold can exist without anyone having reviewed your file. See the page on <a href="/mortgage-rate-hold/">mortgage rate holds</a> for how they work and what they do not protect.</li>
 <li><strong>A pre-approval</strong> means a lender has actually checked your income documents, credit and down payment. It has said it will lend you a set amount at a rate it will hold. The property still needs approval.</li>
 </ul>

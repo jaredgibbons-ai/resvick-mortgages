@@ -22,7 +22,7 @@ ${short({
 ${ratesStrip()}
 
 <h2>Incomes in Abbotsford</h2>
-<p>Abbotsford's median household income was $90,000 for 2020. About 17.0 percent of workers were self-employed. Retail, health care and construction were the three largest industries, and they sat close together: retail had about 9,230 workers, health care 9,165 and construction 8,485. Of Abbotsford's 81,080 workers, 13,805 were self-employed. (Statistics Canada, 2021 Census Profile, read October 2026). The Census list does not show the farm work that surrounds the city. Farm income, if you have it, is its own kind of file, and lenders often want to see tax returns for more than one year. Our page on <a href="/farm-and-alr-mortgages-bc/">farm and ALR mortgages</a> covers the details.</p>
+<p>Abbotsford's median household income was $90,000 for 2020. About 17.0 percent of workers were self-employed. Retail, health care and construction were the three largest industries, and they sat close together: retail had about 9,230 workers, health care 9,165 and construction 8,485. Of Abbotsford's 81,080 workers, 13,805 were self-employed. (Statistics Canada, 2021 Census Profile, read October 2026). The Census list does not show the farm work that surrounds the city. Farm income, if you have it, is its own kind of file, and lenders often want to see tax returns for more than one year. My page on <a href="/farm-and-alr-mortgages-bc/">farm and ALR mortgages</a> covers the details.</p>
 ${censusTable("abbotsford")}
 
 <h2>Farm and acreage financing</h2>
@@ -50,7 +50,7 @@ ${censusTable("abbotsford")}
 <p>Abbotsford's economy runs on farming, trucking and logistics, construction and trades. The regional hospital, the university and the airport are big employers too.</p>
 <p>So many households have income that isn't a simple T4. It might be farm returns, owner-operator income, contractor invoices or dividends from a company. Lenders read these differently. Two years of returns can support different approvals, depending on the lender.</p>
 <p>The <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a> explains add-backs, averaging and stated-income programs. It also covers when a fee can apply.</p>
-<p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing for the service. Fees only come up on some B-lender and private files, with written disclosure first.</p>
+<p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing for the service. Fees only come up on some B-lender, private and commercial files, with written disclosure first.</p>
 
 <h2>Renewals in Abbotsford</h2>
 <p>A renewal letter is one lender's opening offer. Since late 2024, a straight switch to another lender at maturity usually needs no new stress test. That's as long as the balance and amortization don't go up. Switch costs are often covered too.</p>

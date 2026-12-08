@@ -22,16 +22,16 @@ ${short({
 <li>CMHC insures the loan for an approved lender, such as a bank, credit union or Aboriginal capital corporation.</li>
 <li>The loan is also secured by a council resolution and a ministerial loan guarantee from Indigenous Services Canada.</li>
 <li>If a borrower cannot repay, the lender is paid, and Indigenous Services Canada then looks to the First Nation for repayment.</li>
-<li>For a homebuyer, CMHC's page says the minimum down payment is at least 5% of the loan's value, from savings or other contributions.</li>
+<li>For a home buyer, CMHC's page says the minimum down payment is at least 5% of the loan's value, from savings or other contributions.</li>
 </ul>
 <p>The Nation plays a large part. Indigenous Services Canada says the First Nation backs the request, assigns the lot, issues the band council resolution, and keeps its own financial and capital reporting up to date. That reporting is a condition of approval. The borrower gets a mortgage pre-approval and a letter of intent first, and pays all costs for work done before approval (Indigenous Services Canada, Ministerial Loan Guarantee toolkit for individual homeownership, read October 2026).</p>
 <p>That means timing matters. A guarantee takes steps outside your control. Ask your housing office how long it takes before you set dates with a builder or seller.</p>
 
 <h3>2. A leasehold home on First Nation land</h3>
-<p>Some Nations lease land for homes sold to the public. You buy the home and hold a long lease on the land. Westbank First Nation describes its leases as long-term, often 50 to 125 years, registered, and in many cases prepaid (Westbank First Nation, Benefits to purchasing on leasehold land, August 21, 2019, read October 2026). Our pages for <a href="/mortgage-broker-west-kelowna/">West Kelowna</a> and <a href="/mortgage-broker-delta/">Delta</a> cover the local detail.</p>
+<p>Some Nations lease land for homes sold to the public. You buy the home and hold a long lease on the land. Westbank First Nation describes its leases as long-term, often 50 to 125 years, registered, and in many cases prepaid (Westbank First Nation, Benefits to purchasing on leasehold land, August 21, 2019, read October 2026). My pages for <a href="/mortgage-broker-west-kelowna/">West Kelowna</a> and <a href="/mortgage-broker-delta/">Delta</a> cover the local detail.</p>
 <p>CMHC has a fact sheet for insured leasehold lending on reserve land. A 2021 version lists a 25-year maximum amortization, a price limit below $1,000,000 and a minimum credit score of 600. It states no minimum lease length (CMHC, Mortgage Loan Insurance: CMHC Leasehold Lending On-Reserve, 2021, read October 2026). Those figures may have changed, and a lender can set tighter rules. Treat them as a starting point and ask which rules apply today.</p>
 <p>CMHC does not publish a general rule that a lease must outlast the amortization by a set number of years. Any such test comes from a lender or a lawyer. Ask who is applying it.</p>
-<p>Our page on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> explains the questions that apply to all leased land: years left, prepaid or yearly rent, and who can end the lease.</p>
+<p>My page on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> explains the questions that apply to all leased land: years left, prepaid or yearly rent, and who can end the lease.</p>
 
 <h3>3. Housing run by the Nation</h3>
 <p>Some Nations own homes and rent them to members, and some run their own housing programs. These follow the Nation's own rules, so there may be no mortgage to arrange at all. For example, the Snuneymuxw First Nation near Nanaimo has Nation-owned rental housing for members, and its leasing plans for the te'tuxwtun lands are at an early stage (Snuneymuxw First Nation, 2026 member vote materials, read October 2026). Check with your housing office first.</p>
@@ -44,7 +44,7 @@ ${short({
 <li><strong>Penticton.</strong> The Skaha Hills developer says it offers a registered, deeded title to a 99-year prepaid Crown lease on Penticton Indian Band land, and says most financial institutions will lend (Skaha Hills, Current phases, read October 2026). That is the developer's claim. A lender decides for itself.</li>
 <li><strong>Tsawwassen.</strong> Homes on Tsawwassen First Nation land are commonly on long leases. See the <a href="/mortgage-broker-delta/">Delta page</a>.</li>
 <li><strong>Chilliwack.</strong> Some manufactured home parks sit on First Nation land. Listings show leases that run to 2072 at one park. See the <a href="/mortgage-broker-chilliwack/">Chilliwack page</a>.</li>
-<li><strong>Nanaimo.</strong> We found no First Nation leasehold homes for sale in the city today.</li>
+<li><strong>Nanaimo.</strong> I found no First Nation leasehold homes for sale in the city today.</li>
 </ul>
 
 <h2>What a lender will ask for</h2>
@@ -85,7 +85,7 @@ export default {
   faqs: [
     { q: "Can I get a mortgage on reserve land in BC?", a: "Yes, and I arrange these mortgages. The path is different. Reserve land is not registered like other BC land, so a lender relies on a lease, a certificate of possession, or a guarantee approved through the First Nation. Few lenders do this work, so I place the file with a specific lender that does." },
     { q: "What is a ministerial loan guarantee?", a: "It is a guarantee from Indigenous Services Canada that backs a loan for a home on reserve. The First Nation requests it for the borrower and issues a band council resolution. CMHC says that if a borrower cannot repay, the lender is paid and the department then looks to the First Nation." },
-    { q: "How much down payment do I need on reserve land?", a: "For a homebuyer using CMHC's insured on-reserve loan, CMHC's page says the minimum is at least 5% of the loan's value. A lender may ask for more, and rules for leasehold homes differ. Check the current terms with the lender before you plan your savings." },
+    { q: "How much down payment do I need on reserve land?", a: "For a home buyer using CMHC's insured on-reserve loan, CMHC's page says the minimum is at least 5% of the loan's value. A lender may ask for more, and rules for leasehold homes differ. Check the current terms with the lender before you plan your savings." },
     { q: "Can someone who is not a First Nation member buy a home on reserve land?", a: "On some leased land, yes. Westbank First Nation, for example, leases land for homes sold to the public. Other reserve land is for members only. Each Nation sets its own rules, so ask the Nation or the developer who may buy." },
     { q: "Does CMHC require the lease to be a certain length?", a: "CMHC does not publish a general rule that a home lease must outlast the amortization by a set number of years. Its 2021 on-reserve leasehold fact sheet names no minimum term. A lender or a lawyer may set a test of their own, so ask which one applies." },
     { q: "Are taxes different on First Nation land?", a: "They can be. Westbank First Nation says most properties on its land carry no PST, GST, property transfer tax or speculation tax. That is one Nation's statement, and other cases differ. Ask a lawyer to confirm the taxes and costs for your property before you commit." }

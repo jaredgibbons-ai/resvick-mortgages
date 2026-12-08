@@ -6,31 +6,31 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 
 <h2>Your situation</h2>
 <p>Your pay may not look like a classic salary. You might have a base wage, a yearly bonus and a grant of shares that vest over four years. You might work from a spare room in Surrey for a company in Toronto, Austin or Dublin. You might bill clients as a contractor, or you might be the third hire at a startup.</p>
-<p>Then you ask a bank for a mortgage. The form wants one employer, one salary and a Canadian address for the payroll office. Half of your pay does not fit the boxes. The answer comes back lower than you expected, or it is a no.</p>
-<p>None of this means you cannot buy. It means the file needs to be read by a person who knows how tech pay works. This page explains how lenders tend to see it. I'm Joshua Resvick, a BC mortgage broker, and I spent five years as an underwriter reading files like yours.</p>
+<p>Then you ask a bank for a mortgage. The form wants one employer, one salary and a Canadian address for the payroll office. Half of your pay doesn't fit the boxes. The answer comes back lower than you expected, or it's a no.</p>
+<p>None of this means you can't buy. It means the file needs to be read by a person who knows how tech pay works. This page explains how lenders tend to see it. I'm Joshua Resvick, a BC mortgage broker, and I spent five years as an underwriter reading files like yours.</p>
 
 <h2>Base pay: what a mortgage for tech workers in BC starts with</h2>
-<p>For most employees, the starting point is base pay. If you are permanent and past your probation, many lenders count your base salary in full. They check it with an employment letter, a recent pay stub and your T4s or deposits.</p>
+<p>For most employees, the starting point is base pay. If you're permanent and past your probation, many lenders count your base salary in full. They check it with an employment letter, a recent pay stub and your T4s or deposits.</p>
 <p>Everything else is a bonus on top of that. Some lenders add it. Some ignore it. Some count only part of it. Lenders vary a lot here, so the first number you hear may be the lowest one on the market.</p>
-<p>A fair first step is to work out what your file looks like on base pay alone. If that number buys what you want, the rest is a bonus for you. If it does not, the other pieces of your pay start to matter, and so does the lender.</p>
+<p>A fair first step is to work out what your file looks like on base pay alone. If that number buys what you want, the rest is a bonus for you. If it doesn't, the other pieces of your pay start to matter, and so does the lender.</p>
 
 <h2>Bonuses, RSUs and your stock options mortgage question</h2>
 <p>Tech pay often has layers. Here is how lenders commonly treat each one. These are habits, not published rules, and they change from lender to lender.</p>
 <ul>
-<li><strong>Annual or quarterly cash bonus.</strong> Many lenders want a history, often two years, shown on your T4s. They then average it or use the lower year. A bonus that is "up to" a target but has never been paid usually does not count.</li>
-<li><strong>Restricted stock units (RSUs).</strong> Shares that have already vested and been sold show up as income on your pay records. Some lenders will average that. Many give no credit for unvested shares, because they are a promise and not yet cash. Ask each lender how it treats equity pay.</li>
-<li><strong>Stock options.</strong> Options let you buy shares at a set price. Until you exercise them, they are usually not income a lender can count. For tax, stock options are generally taxed in the year you exercise them (BLG, Canadian income taxation of equity compensation, January 2021, read October 2026). Your accountant can tell you what applies to your plan.</li>
+<li><strong>Annual or quarterly cash bonus.</strong> Many lenders want a history, often two years, shown on your T4s. They then average it or use the lower year. A bonus that is "up to" a target but has never been paid usually doesn't count.</li>
+<li><strong>Restricted stock units (RSUs).</strong> Shares that have already vested and been sold show up as income on your pay records. Some lenders will average that. Many give no credit for unvested shares, because they're a promise and not yet cash. Ask each lender how it treats equity pay.</li>
+<li><strong>Stock options.</strong> Options let you buy shares at a set price. Until you exercise them, they're usually not income a lender can count. For tax, stock options are generally taxed in the year you exercise them (BLG, Canadian income taxation of equity compensation, January 2021, read October 2026). Your accountant can tell you what applies to your plan.</li>
 <li><strong>Signing bonuses and retention payments.</strong> These are often seen as one-time. Lenders may leave them out of income, though a signing bonus can help as a down payment source.</li>
 <li><strong>Commission.</strong> Sales and solutions roles are often paid partly on commission. Lenders commonly want a two-year history and average it.</li>
 </ul>
-<p>The takeaway: a "stock options mortgage" is rarely a special product. It is a normal mortgage where the lender decides how much of your equity pay to trust. I check that policy before I pick a lender, so you do not find out at the last step.</p>
+<p>The takeaway: a "stock options mortgage" is rarely a special product. It's a normal mortgage where the lender decides how much of your equity pay to trust. I check that policy before I pick a lender, so you don't find out at the last step.</p>
 
 <h2>Using share sales for your down payment</h2>
-<p>Many tech workers build their down payment by selling vested shares. That is a perfectly good source. The only question is how you prove it.</p>
+<p>Many tech workers build their down payment by selling vested shares. That's a perfectly good source. The only question is how you prove it.</p>
 <p>Lenders commonly want to see the money in your bank account for a period, often 90 days, and then trace where it came from. For shares, that usually means the brokerage statements that show the sale. It also means the deposit into your account. If the shares came from a company plan, a vesting statement can help.</p>
 <p>A few habits make this easy:</p>
 <ul>
-<li>Sell and deposit early. Do not wait until the week before you write an offer.</li>
+<li>Sell and deposit early. Don't wait until the week before you write an offer.</li>
 <li>Keep each statement, even if the sale was months ago.</li>
 <li>Move the money in one clear step instead of many small ones.</li>
 <li>Set aside cash for the tax bill on the sale. Your accountant can help you size it.</li>
@@ -41,7 +41,7 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 <p>Tech careers move fast. You may have changed jobs twice in three years, or been caught in a round of cuts. Lenders know this. A job change inside the same field is rarely a problem on its own. Gaps and pay cuts get a closer look.</p>
 <ul>
 <li><strong>A new job on probation.</strong> Many lenders will lend if you have a signed offer and a written start date, and some will go ahead before your first pay stub. Others want you to finish probation. Policies differ, so timing matters.</li>
-<li><strong>Between jobs.</strong> If you have been laid off, most lenders want to see you working again with at least a pay stub or two. Severance pay is usually not counted as ongoing income. Your bank balance and savings still help a file, but they do not replace income.</li>
+<li><strong>Between jobs.</strong> If you have been laid off, most lenders want to see you working again with at least a pay stub or two. Severance pay is usually not counted as ongoing income. Your bank balance and savings still help a file, but they don't replace income.</li>
 <li><strong>A move to a higher-paid role in the same field.</strong> Lenders often accept this easily, since your skills carry over. A letter from the new employer does the work.</li>
 <li><strong>A move from salary to contract, or the reverse.</strong> This changes the rules that apply, so tell your broker before you resign.</li>
 </ul>
@@ -57,8 +57,8 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 <li><strong>Currency.</strong> Lenders usually convert pay in another currency to Canadian dollars. Some use an averaged rate or hold back a margin for swings, while others are less comfortable with it.</li>
 <li><strong>A Canadian payroll or contractor setup.</strong> Some lenders feel better about a Canadian employer of record. Others treat foreign-paid income as less certain.</li>
 </ul>
-<p>Some A lenders will do this. Others will not, and a B lender may step in. The point is to find out which is which before you apply. Every extra application leaves a credit inquiry, and a decline can slow you down.</p>
-<p>It also helps to be clear about how you are paid. If the foreign company pays you as an employee through a payroll service, that is one thing. If you invoice them as a business, it is self-employment, and the next section applies.</p>
+<p>Some A lenders will do this. Others won't, and a B lender may step in. The point is to find out which is which before you apply. Every extra application leaves a credit inquiry, and a decline can slow you down.</p>
+<p>It also helps to be clear about how you're paid. If the foreign company pays you as an employee through a payroll service, that's one thing. If you invoice them as a business, it is self-employment, and the next section applies.</p>
 
 <h2>Contractors and freelancers in tech</h2>
 <p>A contractor who bills clients is self-employed in the eyes of a lender, even when you work full time for one client. That means the file is built on tax returns, not pay stubs.</p>
@@ -67,16 +67,16 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 <p>One tip before you apply: ask your accountant how your last return reads. If the net income is low because of write-offs, talk to me early. The answer may be a different lender, or a plan for next tax year.</p>
 
 <h2>Founders and early startup teams</h2>
-<p>If you started the company, you are self-employed even if you pay yourself a salary. Lenders look at your personal returns and often at the company's statements. Many early startups pay founders little, since the money goes back into the business. That gives a thin personal income on paper.</p>
-<p>If you are an early employee and not a founder, your file is usually simpler. The things lenders look at are the stability of the company, your signed contract and a pay history. A very new startup may get more questions. A letter from the employer that confirms your role and pay can help.</p>
+<p>If you started the company, you're self-employed even if you pay yourself a salary. Lenders look at your personal returns and often at the company's statements. Many early startups pay founders little, since the money goes back into the business. That gives a thin personal income on paper.</p>
+<p>If you're an early employee and not a founder, your file is usually simpler. The things lenders look at are the stability of the company, your signed contract and a pay history. A very new startup may get more questions. A letter from the employer that confirms your role and pay can help.</p>
 <p>Founders should read the <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a> first. Then book a call so the numbers can be checked against real lender policy.</p>
 
 <h2>High rent and saving the down payment</h2>
-<p>Many tech workers rent in Metro Vancouver and earn well, yet still feel stuck on the down payment. Rent takes a big bite, and shares you cannot sell yet do not help the bank balance.</p>
+<p>Many tech workers rent in Metro Vancouver and earn well, yet still feel stuck on the down payment. Rent takes a big bite, and shares you can't sell yet don't help the bank balance.</p>
 <p>Here are some ways to think about it:</p>
 <ul>
 <li>Work backward from a target price and use the <a href="/mortgage-calculators/">mortgage calculators</a> to see the cash you need.</li>
-<li>Count only money you can reach. Unvested shares are not cash.</li>
+<li>Count only money you can reach. Unvested shares aren't cash.</li>
 <li>Look at the government programs and registered accounts for first-time buyers. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains what exists and how to claim it.</li>
 <li>Decide how much you want left in your account after closing. A buffer matters, since closing costs come on top of the down payment.</li>
 </ul>
@@ -88,19 +88,19 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 <p>When your employer pays relocation money, tell your broker early. A lump sum can help with the down payment. Some of it may be taxable. Some employers ask you to repay it if you leave within a set time.</p>
 
 <h2>New to Canada tech hires</h2>
-<p>Many tech workers come to BC on a work permit or as a new permanent resident. A short Canadian credit history and a short job history do not close the door. Some lenders accept international credit reports, a job offer and savings from abroad. The <a href="/new-to-canada-mortgage/">new to Canada mortgage page</a> explains the programs and the paperwork.</p>
+<p>Many tech workers come to BC on a work permit or as a new permanent resident. A short Canadian credit history and a short job history don't close the door. Some lenders accept international credit reports, a job offer and savings from abroad. The <a href="/new-to-canada-mortgage/">new to Canada mortgage page</a> explains the programs and the paperwork.</p>
 <p>Money that arrives from another country needs a paper trail, such as bank statements and a record of the transfer. Start collecting those early.</p>
 
 <h2>A worked example</h2>
 <p>This is only an illustration. A software developer earns a base salary of $120,000. She also gets a yearly bonus of about $15,000 for two years running, and RSUs that vest each quarter.</p>
 <p>At a lender that counts base pay only, her file is built on $120,000. At a lender that averages two years of bonus, it is built on $135,000. A lender that also credits vested share sales on her pay records may go higher still.</p>
-<p>Run each version through the <a href="/mortgage-calculators/#affordability">affordability calculator</a>. The gap in purchase price comes from lender policy. Her job did not change. The lender did.</p>
+<p>Run each version through the <a href="/mortgage-calculators/#affordability">affordability calculator</a>. The gap in purchase price comes from lender policy. Her job didn't change. The lender did.</p>
 
 <h2>My process</h2>
 <ol>
 <li><strong>A 15-minute call</strong> by phone or video, booked around your work calendar. You explain your pay mix and your plan.</li>
 <li><strong>Income read first.</strong> I work out what each type of lender will count. I tell you where the number lands and what could move it.</li>
-<li><strong>A real pre-approval.</strong> It is checked against your documents, not just a quick quote.</li>
+<li><strong>A real pre-approval.</strong> It's checked against your documents, not just a quick quote.</li>
 <li><strong>The right lender.</strong> I pick one for its policy on bonuses, equity, remote work or contract income. You see the choices in writing.</li>
 <li><strong>Aftercare.</strong> A new job, a move or a vesting event is easier to handle when your broker already knows your file.</li>
 </ol>
@@ -115,7 +115,7 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 </ul>
 
 <h2>What the service costs</h2>
-<p>Most tech worker files with documented income land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees can come up on certain B-lender and private files, and they are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>Most tech worker files with documented income land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees can come up on certain B-lender and private files, and they're disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 ${callout("One request before the call", "<p>Gather your offer letter or contract, your last two T4s or tax returns, your latest pay stub and your brokerage statements. With those, I can tell you in one conversation what a lender is likely to count.</p>")}
 
@@ -133,10 +133,10 @@ export default {
   body,
   faqs: [
     { q: "Do lenders count RSUs or stock options as income?", a: "It varies. Lenders usually count base pay, and some count vested share income that appears on your pay records after a history. Unvested RSUs and unexercised options are often not counted. Ask your broker to check each lender's equity policy before you apply, because the difference can be large." },
-    { q: "Can I use money from selling company shares as a down payment?", a: "Yes, that is a common source of funds. Lenders want to trace it, so keep the brokerage statement showing the sale and the deposit into your bank account. Deposit it early. Lenders often like funds to sit in your account for a period, and your tax bill on the sale should be set aside." },
-    { q: "Can I get a mortgage if I work remotely for an employer outside BC?", a: "Often yes. Lenders commonly ask for an employment letter, pay stubs, tax slips and regular deposits into a Canadian bank account. Pay in another currency can mean extra steps. Some lenders are comfortable with this and others are not, so the lender choice matters a great deal here." },
-    { q: "I was laid off recently. Can I still buy a home?", a: "It depends on timing. Most lenders want you back at work with a signed offer and often a pay stub or two. Severance is usually not counted as ongoing income. If you are between jobs, speak with a broker before you make an offer on a home." },
+    { q: "Can I use money from selling company shares as a down payment?", a: "Yes, that's a common source of funds. Lenders want to trace it, so keep the brokerage statement showing the sale and the deposit into your bank account. Deposit it early. Lenders often like funds to sit in your account for a period, and your tax bill on the sale should be set aside." },
+    { q: "Can I get a mortgage if I work remotely for an employer outside BC?", a: "Often yes. Lenders commonly ask for an employment letter, pay stubs, tax slips and regular deposits into a Canadian bank account. Pay in another currency can mean extra steps. Some lenders are comfortable with this and others aren't, so the lender choice matters a great deal here." },
+    { q: "I was laid off recently. Can I still buy a home?", a: "It depends on timing. Most lenders want you back at work with a signed offer and often a pay stub or two. Severance is usually not counted as ongoing income. If you're between jobs, speak with a broker before you make an offer on a home." },
     { q: "Does a probation period stop me from getting a mortgage?", a: "Not always. Some lenders approve you on a signed offer and a start date, and some wait until probation ends. Policies differ, so the lender you pick affects your timing. Your broker can tell you which lenders fit your start date before you write an offer." },
-    { q: "How do contractors and freelancers in tech qualify?", a: "Lenders treat you as self-employed, so they usually want two years of tax returns and notices of assessment, and they use your net income. If you are newer to contracting, some lenders look at your past employment in the same field. Your broker can match you to the right lender." }
+    { q: "How do contractors and freelancers in tech qualify?", a: "Lenders treat you as self-employed, so they usually want two years of tax returns and notices of assessment, and they use your net income. If you're newer to contracting, some lenders look at your past employment in the same field. Your broker can match you to the right lender." }
   ]
 };

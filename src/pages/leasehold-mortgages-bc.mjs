@@ -8,7 +8,7 @@ ${short({
   next: "Get the lease before you make an offer, then book a 15-minute call. I can tell you early if a lender is likely to look at it."
 })}
 <p>Most BC homes are freehold. You own the building and the land. A leasehold home is different. You own the home, or a share of a strata building, and you hold a lease on the land. The landlord keeps the land. This page explains how lenders see that setup, what they ask for, and what to check before you commit. It also covers one common question: whether a lender will finance it at all.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I serve buyers across BC from my Surrey office, by phone and video. I arrange mortgages on leased land, including reserve and First Nation land. Only some lenders do this work, so I place these files with a specific lender that does. If your home sits on First Nation land, read our page on <a href="/first-nations-land-mortgages-bc/">First Nations and reserve land mortgages</a> as well. It covers the steps that are specific to those lands.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I serve buyers across BC from my Surrey office, by phone and video. I arrange mortgages on leased land, including reserve and First Nation land. Only some lenders do this work, so I place these files with a specific lender that does. If your home sits on First Nation land, read my page on <a href="/first-nations-land-mortgages-bc/">First Nations and reserve land mortgages</a> as well. It covers the steps that are specific to those lands.</p>
 
 <h2>What a leasehold home is</h2>
 <p>With a leasehold home, the lease is the thing a lender takes as security, together with your home. The lease says how long you may use the land, what you pay for it, and what happens when the term ends. Two homes that look the same can be very different on paper. One may have a 99-year lease that was paid in full years ago. Another may have 30 years left and a yearly rent that can rise.</p>
@@ -19,7 +19,7 @@ ${short({
 <ul>
 <li><strong>First Nation land.</strong> Some Nations lease land for homes that are sold to the public. Leases are often long, and many are prepaid. See the notes for <a href="/mortgage-broker-west-kelowna/">West Kelowna</a> and <a href="/mortgage-broker-delta/">Delta</a>.</li>
 <li><strong>University land.</strong> SFU Community Trust says it prepares sites at UniverCity in Burnaby for developers on a prepaid, 99-year leasehold basis (SFU Community Trust, UniverCity for developers, read October 2026). Other university lands in the Vancouver area also use leases.</li>
-<li><strong>Manufactured home parks.</strong> You buy the home and lease the pad. Our page on <a href="/mobile-home-mortgages-bc/">mobile and manufactured home mortgages</a> covers these. Parks in <a href="/mortgage-broker-langley/">Langley</a>, <a href="/mortgage-broker-kelowna/">Kelowna</a> and <a href="/mortgage-broker-chilliwack/">Chilliwack</a> are examples.</li>
+<li><strong>Manufactured home parks.</strong> You buy the home and lease the pad. My page on <a href="/mobile-home-mortgages-bc/">mobile and manufactured home mortgages</a> covers these. Parks in <a href="/mortgage-broker-langley/">Langley</a>, <a href="/mortgage-broker-kelowna/">Kelowna</a> and <a href="/mortgage-broker-chilliwack/">Chilliwack</a> are examples.</li>
 <li><strong>Older leasehold neighbourhoods.</strong> Some land near Vancouver's waterfront and its universities is leasehold, as our <a href="/mortgage-broker-vancouver/">Vancouver page</a> notes.</li>
 <li><strong>Retirement and resort communities.</strong> MLS® listings in Kelowna show 55-plus and golf communities sold as leasehold, some with a monthly lease charge and some with strata fees too (Realtor.ca MLS® listings, read October 2026).</li>
 </ul>
@@ -48,7 +48,7 @@ ${short({
 
 <h2>Resale and renewal</h2>
 <p>Leasehold homes can be harder to resell. The group of buyers who can get financing is smaller, and the number gets smaller as the lease runs down. Think about the exit before you buy. How many years will be left in ten years? Would a buyer still find a lender?</p>
-<p>The same question comes back at renewal. When your term ends, your lender checks the remaining lease again. If you plan to switch lenders, ask early whether the new lender accepts the property. Our page on <a href="/mortgage-renewal-bc/">mortgage renewal</a> explains the process.</p>
+<p>The same question comes back at renewal. When your term ends, your lender checks the remaining lease again. If you plan to switch lenders, ask early whether the new lender accepts the property. My page on <a href="/mortgage-renewal-bc/">mortgage renewal</a> explains the process.</p>
 
 ${callout("Check these before you make an offer", "<ul><li>Get a full copy of the lease and the strata or park documents.</li><li>Note the end date, the rent, and the rules on selling.</li><li>Ask the landlord or manager who must approve a buyer.</li><li>Ask me if a lender is likely to finance the property, before you remove conditions.</li><li>Have a lawyer or notary read the lease.</li></ul>")}
 

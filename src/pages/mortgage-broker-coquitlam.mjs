@@ -54,7 +54,7 @@ ${censusTable("coquitlam")}
 <h2>Income that needs explaining</h2>
 <p>Many Tri-Cities households run on a mix of income. It might be a salary plus a side business, commission, contractor invoices or an incorporated professional's dividends. Lenders read each of these differently.</p>
 <p>The <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a> explains add-backs, two-year averaging and stated-income programs. It also covers when a fee can apply.</p>
-<p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing for the service. Fees only come up on some B-lender and private files, with written disclosure first.</p>
+<p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing for the service. Fees only come up on some B-lender, private and commercial files, with written disclosure first.</p>
 
 <h2>How it works from Coquitlam</h2>
 <ol>

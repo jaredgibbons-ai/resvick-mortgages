@@ -56,7 +56,7 @@ ${censusTable("pitt-meadows")}
 <p>Many buyers here are trading space for travel time. Some sell a condo or townhome in a nearby city and bring that equity to a detached house. Others move over from Maple Ridge. Those files raise questions about timing. Do you sell first, buy first, or need short-term cash? The <a href="/bridge-financing/">bridge financing page</a> covers that, and the <a href="/porting-your-mortgage/">porting page</a> shows when it makes sense to take your current mortgage with you.</p>
 
 <h2>Neighbourhood names buyers use</h2>
-<p>The City does not publish an official neighbourhood list that we found. Local real-estate guides commonly use these names:</p>
+<p>The City does not publish an official neighbourhood list that I found. Local real-estate guides commonly use these names:</p>
 <ul>
 <li><strong>Osprey Village</strong>, near the river, with a mix of detached homes and townhomes.</li>
 <li><strong>South Bonson</strong>, including the enclave called Bonson's Landing.</li>
@@ -69,7 +69,7 @@ ${censusTable("pitt-meadows")}
 <ol>
 <li><strong>Checks the lot before the offer.</strong> I ask about the ALR, the floodplain and suite registration. Each answer shapes the lender choice.</li>
 <li><strong>Puts lenders side by side.</strong> A <a href="/lender-comparison-report/">Lender Comparison Report</a> shows rate, term, penalty method and prepayment terms in writing.</li>
-<li><strong>Keeps the file moving.</strong> You upload papers through a secure link, and your realtor and lawyer get updates.</li>
+<li><strong>Keeps the file moving.</strong> You upload papers through a secure link, and your REALTOR® and lawyer get updates.</li>
 <li><strong>Looks ahead to renewal.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means a yearly review and a call about six months before your term ends.</li>
 </ol>
 

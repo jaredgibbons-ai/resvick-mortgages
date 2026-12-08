@@ -46,7 +46,7 @@ ${censusTable("nanaimo")}
 
 <h2>Condos and townhouses in Nanaimo</h2>
 <p>A typical Nanaimo strata home was assessed at $451,000 for 2026, against $769,000 for a house. That gap makes a condo or townhouse the usual first step. Under $500,000, a qualifying first-time buyer pays no property transfer tax at all.</p>
-<p>Strata files have their own checks. Lenders read the strata's depreciation report and recent minutes, and they count the monthly fee in your ratios. A big repair on the horizon, such as a roof, envelope or elevator job, can mean a special levy. Ask your realtor for the Form B and the minutes before you remove conditions. The <a href="/condo-and-townhouse-mortgages/">condo and townhouse page</a> covers what lenders look for.</p>
+<p>Strata files have their own checks. Lenders read the strata's depreciation report and recent minutes, and they count the monthly fee in your ratios. A big repair on the horizon, such as a roof, envelope or elevator job, can mean a special levy. Ask your REALTOR® for the Form B and the minutes before you remove conditions. The <a href="/condo-and-townhouse-mortgages/">condo and townhouse page</a> covers what lenders look for.</p>
 <p>Buying a new condo before it's built? A presale can take two to four years to finish, and your approval has to hold up at completion. The <a href="/presale-mortgages-bc/">presale mortgage page</a> explains how to protect yourself.</p>
 
 <h2>Hospital and university jobs</h2>
@@ -65,12 +65,12 @@ ${censusTable("nanaimo")}
 <p><strong>Homeowners renewing.</strong> Your lender's renewal letter is an opening offer. The <a href="/mortgage-renewal-bc/">renewal guide</a> explains what to compare. Rules from late 2024 make it easier to move an uninsured mortgage at maturity. You can switch to a new federally regulated lender without a new stress test. The catch is that the balance and amortization can't go up.</p>
 <p><strong>Self-employed and seasonal workers.</strong> Nanaimo has trades, tourism, marine and forestry work. It also has a university and a hospital. That's a wide mix of income types. The <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a> covers how lenders read tax returns. It also covers the options when your returns don't tell the whole story.</p>
 
-${callout("The cost of using a broker", "<p>On a mortgage placed with an A lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender and private files. BC rules require those fees in writing, on BCFSA's Form 1A, before you commit. You'll know which kind of file yours is on the first call.</p>")}
+${callout("The cost of using a broker", "<p>On a mortgage placed with an A lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender, private and commercial files. BC rules require those fees in writing, on BCFSA's Form 1A, before you commit. You'll know which kind of file yours is on the first call.</p>")}
 
 <h2>How it works from the Island</h2>
 <p>It starts with a 15-minute call by phone or video. Your documents go through a secure upload link, never by email. I review them the way an underwriter would. Then I pick the lenders whose rules fit your file.</p>
 <p>You get a written <a href="/lender-comparison-report/">Lender Comparison Report</a>. It sets rate, term, penalty method, prepayment privileges and portability side by side.</p>
-<p>A Nanaimo appraiser does the appraisal. You sign with a local lawyer or notary. I send dates and documents straight to your realtor and lawyer.</p>
+<p>A Nanaimo appraiser does the appraisal. You sign with a local lawyer or notary. I send dates and documents straight to your REALTOR® and lawyer.</p>
 <p>After funding, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> keeps your mortgage under review. You get a yearly check-in and a call about six months before your term ends.</p>
 
 <h2>Calculators</h2>
@@ -80,7 +80,7 @@ ${callout("The cost of using a broker", "<p>On a mortgage placed with an A lende
 <h2>Nearby</h2>
 <p>I serve the whole Island. The <a href="/mortgage-broker-duncan/">Duncan page</a> covers the Cowichan Valley to the south, and the <a href="/mortgage-broker-victoria/">Victoria page</a> covers the Capital Region, including government and military income. For the mainland side of a two-place life, see the <a href="/mortgage-broker-vancouver/">Vancouver page</a>. Current rates and how your rate gets set are on the <a href="/mortgage-rates-bc/">BC mortgage rates hub</a>.</p>
 
-<p>If a home near Nanaimo sits on First Nation land, it is a different kind of file. We found no First Nation leasehold homes for sale in the city today. Plans exist for leased land on the Snuneymuxw te'tuxwtun lands (Snuneymuxw First Nation, 2026 member vote materials, read October 2026). In October 2025, Canada added 78.8 hectares of former defence land at te'tuxwtun, near Mount Benson, to Snuneymuxw reserve land. (Government of Canada news release, October 16, 2025, read November 2026). Snuneymuxw signed a treaty with James Douglas in 1854, which the Supreme Court of Canada has recognized as valid. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. See <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a>.</p>
+<p>If a home near Nanaimo sits on First Nation land, it is a different kind of file. I found no First Nation leasehold homes for sale in the city today. Plans exist for leased land on the Snuneymuxw te'tuxwtun lands (Snuneymuxw First Nation, 2026 member vote materials, read October 2026). In October 2025, Canada added 78.8 hectares of former defence land at te'tuxwtun, near Mount Benson, to Snuneymuxw reserve land. (Government of Canada news release, October 16, 2025, read November 2026). Snuneymuxw signed a treaty with James Douglas in 1854, which the Supreme Court of Canada has recognized as valid. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. See <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a>.</p>
 
 
 ${cityFacts("nanaimo")}

@@ -37,11 +37,11 @@ ${ratesStrip()}
 <p>Some lenders do this well. The key is to identify the property type before the offer is written, not after.</p>
 
 <h2>Incomes in Kelowna</h2>
-<p>Kelowna's median household income was $82,000 for 2020. About 18.7 percent of workers were self-employed, close to one in five. Health care, retail and construction were the three largest industries. (Statistics Canada, 2021 Census Profile, read October 2026). A high self-employed share means business-owner files are normal here, not unusual. Lenders still want a clear record of your income, usually two years of tax returns. Our page on the <a href="/self-employed-mortgage-bc/">self-employed mortgage</a> explains how it works.</p>
+<p>Kelowna's median household income was $82,000 for 2020. About 18.7 percent of workers were self-employed, close to one in five. Health care, retail and construction were the three largest industries. (Statistics Canada, 2021 Census Profile, read October 2026). A high self-employed share means business-owner files are normal here, not unusual. Lenders still want a clear record of your income, usually two years of tax returns. My page on the <a href="/self-employed-mortgage-bc/">self-employed mortgage</a> explains how it works.</p>
 ${censusTable("kelowna")}
 
 <h2>Income in the Okanagan</h2>
-<p>Kelowna's economy has a lot of salaried work, at the hospital, the university, the school district and the airport. It also has a large base of self-employed people. Think tradespeople, tourism and hospitality operators, farm businesses, realtors and consultants.</p>
+<p>Kelowna's economy has a lot of salaried work, at the hospital, the university, the school district and the airport. It also has a large base of self-employed people. Think tradespeople, tourism and hospitality operators, farm businesses, REALTORS® and consultants.</p>
 <p>Seasonal and commission income is common. Lenders handle each kind differently. The gap between a smooth approval and a hard one is usually in how the income is documented.</p>
 <ul>
 <li><strong>Salaried employees</strong> need a letter of employment and recent pay stubs. Where income varies, you'll need two years of history.</li>
@@ -56,12 +56,12 @@ ${censusTable("kelowna")}
 <p>Since late 2024, many borrowers can move an uninsured mortgage to a new federally regulated lender at maturity without a new stress test. That's as long as the balance and amortization don't go up.</p>
 <p>The <a href="/mortgage-renewal-bc/">mortgage renewal guide</a> explains the timeline. The <a href="/mortgage-calculators/#renewal">renewal scenario tool</a> compares staying, switching and refinancing on your own numbers. My clients hear from me about six months before maturity as part of <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>. So the comparison is done before the letter arrives.</p>
 
-${callout("No fee on A-lender mortgages", "<p>When your mortgage is placed with an A lender, the lender pays the broker. You pay nothing for my work. Fees arise only on some B-lender and private files. BC rules require them to be disclosed in writing, on BCFSA's Form 1A, before you commit. Recreational and farm files sometimes need those lenders. If yours does, you'll know the cost in advance.</p>")}
+${callout("No fee on A-lender mortgages", "<p>When your mortgage is placed with an A lender, the lender pays the broker. You pay nothing for my work. Fees arise only on some B-lender, private and commercial files. BC rules require them to be disclosed in writing, on BCFSA's Form 1A, before you commit. Recreational and farm files sometimes need those lenders. If yours does, you'll know the cost in advance.</p>")}
 
 <h2>Working with me from Kelowna</h2>
 <p>The process is built for distance. A 15-minute call starts it. Documents go through a secure upload link, not email.</p>
 <p>You get a written <a href="/lender-comparison-report/">Lender Comparison Report</a> showing real lender options side by side. It includes the penalty method and portability, which matter if you may sell or move during the term.</p>
-<p>The appraisal is done by a Kelowna appraiser, and you sign with a local lawyer or notary. Your realtor and lawyer get the dates and documents they need from me directly. So nothing stalls at the end.</p>
+<p>The appraisal is done by a Kelowna appraiser, and you sign with a local lawyer or notary. Your REALTOR® and lawyer get the dates and documents they need from me directly. So nothing stalls at the end.</p>
 <p>First-time buyers should start with the <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a>. It explains the property transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan, and the order to use them in. Everyone else can go straight to the <a href="/mortgage-calculators/">calculators</a> and then to a call.</p>
 
 <h2>Nearby</h2>

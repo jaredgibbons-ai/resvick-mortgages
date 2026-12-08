@@ -30,7 +30,7 @@ ${ratesStrip()}
 <p>I ask for the strata documents early, before your subject-removal date. If a lender is going to be uneasy about the building, you want to know while you can still change your mind. The <a href="/condo-and-townhouse-mortgages/">condo and townhouse mortgage page</a> covers the full list.</p>
 
 <h2>Incomes in White Rock</h2>
-<p>White Rock stands out in the 2021 Census. About 24.4 percent of its workers were self-employed, nearly one in four and among the highest shares of the cities we cover. The median household income was $73,000 for 2020. Health care, retail and professional services were the biggest industries. (Statistics Canada, 2021 Census Profile, read October 2026). A small household income can sit next to large home equity, especially for owners who have lived here for years. Lenders look at income and equity together, and the rules differ for a purchase and a refinance. I can walk through both.</p>
+<p>White Rock stands out in the 2021 Census. About 24.4 percent of its workers were self-employed, nearly one in four and among the highest shares of the cities I cover. The median household income was $73,000 for 2020. Health care, retail and professional services were the biggest industries. (Statistics Canada, 2021 Census Profile, read October 2026). A small household income can sit next to large home equity, especially for owners who have lived here for years. Lenders look at income and equity together, and the rules differ for a purchase and a refinance. I can walk through both.</p>
 ${censusTable("white-rock")}
 
 <h2>Presale towers and new construction</h2>
@@ -59,7 +59,7 @@ ${censusTable("white-rock")}
 <ol>
 <li><strong>Reads the building and the borrower together.</strong> Before you fall for a unit, I check the strata documents and your income against what lenders accept.</li>
 <li><strong>Puts lenders side by side.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> lays out rate, term, how a penalty is worked out, prepayment room and portability, so a strata purchase is not judged on rate alone.</li>
-<li><strong>Handles the paperwork flow.</strong> Documents go through secure links. Your realtor, lawyer or notary and appraiser hear from me directly, so nothing waits on you to relay a message.</li>
+<li><strong>Handles the paperwork flow.</strong> Documents go through secure links. Your REALTOR®, lawyer or notary and appraiser hear from me directly, so nothing waits on you to relay a message.</li>
 <li><strong>Checks back.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> I review your mortgage each year and reach out roughly six months before maturity, while comparing is still easy.</li>
 </ol>
 

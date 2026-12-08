@@ -2,7 +2,7 @@ import { short } from "../lib/short.mjs";
 import { cta, callout } from "../lib/site.mjs";
 
 const body = `
-${short({ answer: "Lenders usually average two years of your net commission income, after expenses. So write-offs shrink the number they use. A new agent, or one paid through a corporation, needs a bit more planning. Lenders vary on all of it.", who: "Realtors, brokers and other commission-paid salespeople, new or seasoned, with or without a personal real estate corporation.", next: "Pull your last two tax returns and notices of assessment, then <a href=\"/contact/\">book a short call</a> with me." })}
+${short({ answer: "Lenders usually average two years of your net commission income, after expenses. So write-offs shrink the number they use. A new agent, or one paid through a corporation, needs a bit more planning. Lenders vary on all of it.", who: "REALTORS®, brokers and other commission-paid salespeople, new or seasoned, with or without a personal real estate corporation.", next: "Pull your last two tax returns and notices of assessment, then <a href=\"/contact/\">book a short call</a> with me." })}
 
 <h2>Your situation</h2>
 <p>You close a deal and the cheque is big. Then six weeks go by and nothing lands. You know your year. You know a slow February is normal, and that a busy June makes up for it.</p>
@@ -20,7 +20,7 @@ ${short({ answer: "Lenders usually average two years of your net commission inco
 </ul>
 <p>Most A lenders then take your net income. That is the line after your business expenses. Many use the average of the two years. If income dropped from one year to the next, many use the lower year. If it rose a lot, some average it and some stay cautious. The exact rule is the lender's choice.</p>
 
-<h2>Why write-offs lower what a mortgage for realtors can use</h2>
+<h2>Why write-offs lower what a mortgage for REALTORS® can use</h2>
 <p>Agents carry real costs. Think of desk fees, MLS and board dues, marketing, photos, signs, a car, phone, insurance, education and client gifts. Your accountant claims them, as is right. Every claim lowers your taxable income.</p>
 <p>Here is the catch. The lower number on your tax return is the number an A lender starts from. That is not a mistake. It is the other side of a sound tax plan.</p>
 <p>A simple, made-up example shows it. Say you earn $180,000 in commissions and claim $60,000 in costs. Your net income is $120,000. A lender that uses net income builds your file on $120,000, not $180,000. Run the number through the <a href="/mortgage-calculators/#affordability">affordability calculator</a> to see what that does to your price range. The full set of <a href="/mortgage-calculators/">mortgage calculators</a> covers payments and closing costs too.</p>
@@ -85,7 +85,7 @@ ${short({ answer: "Lenders usually average two years of your net commission inco
 <li><strong>Disclosure and conflict of interest.</strong> When you are on either side of a trade, your licence comes with rules about disclosure. Your managing broker and brokerage handle that process. Ask them early, so the paperwork is ready when the mortgage is.</li>
 <li><strong>Rental income.</strong> If the new place will have tenants, lenders count only part of the rent, and the share varies. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> shows how it works for a basement or secondary suite.</li>
 </ul>
-<p>I'm not your brokerage and does not give legal advice. I build the mortgage. Your brokerage and a lawyer or notary handle the rest of the trade.</p>
+<p>I'm not your brokerage, and I don't give legal advice. I build the mortgage. Your brokerage and a lawyer or notary handle the rest of the trade.</p>
 
 <h2>Working with agents and their clients</h2>
 <p>I work with agents and with their clients. If you have a buyer who is self-employed or has a complicated file, you can ask for a call. I'll explain the income to the buyer in plain words. I'll also keep you in the loop on timing, with the client's permission.</p>
@@ -111,7 +111,7 @@ ${short({ answer: "Lenders usually average two years of your net commission inco
 </ul>
 
 <h2>What the service costs</h2>
-<p>Most agents with clean returns land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit. Read the full explainer on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> if you want the detail.</p>
+<p>Most agents with clean returns land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit. Read the full explainer on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> if you want the detail.</p>
 
 ${callout("One request before the call", "<p>Pull your last two tax returns, your last two Notices of Assessment and your latest CRA balance. With those, I can tell you in one conversation how a lender is likely to read your commission income.</p>")}
 
@@ -125,7 +125,7 @@ ${cta({ title: "Commission income, read the way a lender reads it", text: "Book 
 export default {
   slug: "/mortgages-for-real-estate-agents/",
   h1: "Mortgage for real estate agents in BC",
-  lede: "A mortgage for realtors is a commission income mortgage: no salary, big write-offs and uneven months. Here is how lenders read agent income, and how to build a file that holds up.",
+  lede: "A mortgage for REALTORS® is a commission income mortgage: no salary, big write-offs and uneven months. Here is how lenders read agent income, and how to build a file that holds up.",
   crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["Mortgage for real estate agents", "/mortgages-for-real-estate-agents/"]],
   nav: "/self-employed-mortgage-bc/",
   body,

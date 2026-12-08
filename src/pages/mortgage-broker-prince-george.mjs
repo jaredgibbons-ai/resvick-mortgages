@@ -23,7 +23,7 @@ ${ratesStrip()}
 <p>That's the difference between two kinds of approval. One has conditions you can meet. The other stalls a week before completion.</p>
 
 <h2>Incomes in Prince George</h2>
-<p>Prince George had a median household income of $88,000 for 2020. Only 9.8 percent of workers were self-employed, the lowest share among the larger cities we cover. Health care was the biggest industry, then retail and construction. (Statistics Canada, 2021 Census Profile, read October 2026). Most files here are wage files. That is good news for the paperwork, since employer letters and pay stubs are easy for a lender to check. Where a mill or industrial job is involved, a lender may ask about layoffs or recalls, so be ready to explain your work history.</p>
+<p>Prince George had a median household income of $88,000 for 2020. Only 9.8 percent of workers were self-employed, the lowest share among the larger cities I cover. Health care was the biggest industry, then retail and construction. (Statistics Canada, 2021 Census Profile, read October 2026). Most files here are wage files. That is good news for the paperwork, since employer letters and pay stubs are easy for a lender to check. Where a mill or industrial job is involved, a lender may ask about layoffs or recalls, so be ready to explain your work history.</p>
 ${censusTable("prince-george")}
 
 <h2>Resource, shift and rotation income</h2>
@@ -48,14 +48,14 @@ ${censusTable("prince-george")}
 <p><strong>Homeowners renewing</strong> should treat the lender's letter as an opening offer. The <a href="/mortgage-renewal-bc/">renewal guide</a> explains the timeline. Since late 2024, many uninsured mortgages can move to a new federally regulated lender at maturity without a new stress test. The balance and amortization can't go up. Credit unions are provincially regulated and set their own rules.</p>
 <p><strong>Refinancing</strong> to pay off debt, renovate or buy out a former partner starts with two numbers. One is the penalty. The other is how long it takes to break even. The <a href="/refinance-mortgage-bc/">refinance guide</a> and the <a href="/mortgage-calculators/">calculators</a> show the math before anyone talks about a rate.</p>
 
-${callout("What a broker costs in Prince George", "<p>The same as anywhere in BC. On a mortgage placed with an A lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender and private files. BC rules require those fees in writing, on BCFSA's Form 1A, before you commit. Some contract-income and rural files need those lenders. If yours does, you'll know the cost up front.</p>")}
+${callout("What a broker costs in Prince George", "<p>The same as anywhere in BC. On a mortgage placed with an A lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender, private and commercial files. BC rules require those fees in writing, on BCFSA's Form 1A, before you commit. Some contract-income and rural files need those lenders. If yours does, you'll know the cost up front.</p>")}
 
 <h2>How the process works at a distance</h2>
 <ol>
 <li><strong>A 15-minute call</strong> by phone or video, at a time that suits your shift. I ask how you're paid, what you're buying or renewing, and when. Then I tell you what's realistic.</li>
 <li><strong>Documents by secure link</strong>, never by email. I review them the way an underwriter would. I find the lenders whose rules fit.</li>
 <li><strong>A written Lender Comparison Report.</strong> It sets rate, term, penalty method, prepayment privileges and portability side by side. The <a href="/lender-comparison-report/">report page</a> explains it. Portability matters if work might move you.</li>
-<li><strong>Approval, appraisal and signing.</strong> A local appraiser does the appraisal. You sign with a Prince George lawyer or notary of your choice. You get updates at every step. Your realtor and lawyer hear from me directly.</li>
+<li><strong>Approval, appraisal and signing.</strong> A local appraiser does the appraisal. You sign with a Prince George lawyer or notary of your choice. You get updates at every step. Your REALTOR® and lawyer hear from me directly.</li>
 <li><strong>Aftercare.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means a yearly review and a call about six months before your term ends. That way your renewal gets compared, not signed by default.</li>
 </ol>
 

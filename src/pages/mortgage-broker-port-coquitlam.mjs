@@ -46,7 +46,7 @@ ${censusTable("port-coquitlam")}
 <ol>
 <li><strong>Looks at the address and the income together.</strong> I check the zone, the suite status and your pay documents before an offer, so there is no surprise in the financing condition.</li>
 <li><strong>Writes the comparison down.</strong> A <a href="/lender-comparison-report/">Lender Comparison Report</a> lines up rate, term, penalty method and prepayment room for each lender I would consider.</li>
-<li><strong>Keeps everyone informed.</strong> Documents go by secure link. Your realtor, lawyer or notary and appraiser get what they need from me directly.</li>
+<li><strong>Keeps everyone informed.</strong> Documents go by secure link. Your REALTOR®, lawyer or notary and appraiser get what they need from me directly.</li>
 <li><strong>Returns before your term ends.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and contact you around six months before maturity.</li>
 </ol>
 

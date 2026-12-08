@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me the street, the home type and your plan."
 })}
 <p>Saanich wraps around the north and east sides of Victoria. Part of it feels like the city, with older house neighbourhoods and the University of Victoria. Farther north it turns rural, with farms and large lots on the Saanich Peninsula. Central Saanich, North Saanich and Sidney sit beside it on the same peninsula.</p>
-<p>I'm Joshua Resvick, a mortgage broker at Xeva Mortgage, licensed by BCFSA. I spent five years as an underwriter first, then ten as a broker, and have funded over 1,000 mortgages. My office is in Surrey. I have no Saanich branch and does not need one, because files are handled by phone, video and secure uploads. <a href="/contact/">Book a 15-minute call</a> to begin.</p>
+<p>I'm Joshua Resvick, a mortgage broker at Xeva Mortgage, licensed by BCFSA. I spent five years as an underwriter first, then ten as a broker, and have funded over 1,000 mortgages. My office is in Surrey. I have no Saanich branch and don't need one, because files are handled by phone, video and secure uploads. <a href="/contact/">Book a 15-minute call</a> to begin.</p>
 
 ${ratesStrip()}
 
@@ -47,7 +47,7 @@ ${censusTable("saanich")}
 <ol>
 <li><strong>Checks the property first.</strong> Inside or outside the boundary, suite or no suite, house or acreage. Each answer changes the lender list.</li>
 <li><strong>Compares in writing.</strong> A <a href="/lender-comparison-report/">Lender Comparison Report</a> sets out the rate, term, penalty method, prepayment privileges and portability for each option.</li>
-<li><strong>Coordinates the team.</strong> Your realtor, lawyer or notary and appraiser get what they need from me directly, through secure links.</li>
+<li><strong>Coordinates the team.</strong> Your REALTOR®, lawyer or notary and appraiser get what they need from me directly, through secure links.</li>
 <li><strong>Looks ahead.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review the mortgage each year and get in touch before your term ends.</li>
 </ol>
 

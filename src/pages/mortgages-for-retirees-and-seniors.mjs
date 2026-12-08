@@ -40,7 +40,7 @@ ${short({
 <h3>Taking cash from your home</h3>
 <p>You have three common routes: a <a href="/heloc-bc/">home equity line</a>, a <a href="/cash-out-refinance-bc/">cash-out refinance</a> or a <a href="/reverse-mortgage-bc/">reverse mortgage</a>. A line of credit and a refinance need income to qualify. A reverse mortgage does not, but it costs more and the balance grows over time. Each has trade-offs, and the right one depends on how long you expect to stay and what you want to leave behind.</p>
 <h3>Helping an adult child</h3>
-<p>Parents help with a down payment or co-sign a mortgage. A gift needs a letter and has its own rules, covered on the <a href="/gifted-down-payment/">gifted down payment page</a>. Co-signing puts the debt on your credit and counts against your own borrowing. Read <a href="/mortgage-with-a-cosigner/">the co-signer page</a> and <a href="/guides/should-my-parents-co-sign/">our guide on parents co-signing</a> before you sign.</p>
+<p>Parents help with a down payment or co-sign a mortgage. A gift needs a letter and has its own rules, covered on the <a href="/gifted-down-payment/">gifted down payment page</a>. Co-signing puts the debt on your credit and counts against your own borrowing. Read <a href="/mortgage-with-a-cosigner/">the co-signer page</a> and <a href="/guides/should-my-parents-co-sign/">my guide on parents co-signing</a> before you sign.</p>
 <h3>Mortgage-free or a small mortgage?</h3>
 <p>Paying off a mortgage is a good goal. But once you pay it off, borrowing again on a small income is harder. Some retirees keep a small mortgage or set up a line of credit while they still qualify. Others prefer to be free of debt. Neither is right for everyone. I can show you the numbers for both.</p>
 
@@ -62,7 +62,7 @@ ${short({
 <li><strong>A written comparison.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> sets out the options, costs and trade-offs side by side.</li>
 <li><strong>Aftercare.</strong> The <a href="/mortgage-aftercare-program/">aftercare program</a> checks in each year, so your mortgage still fits as your income changes.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 ${callout("Start early", "<p>Retirement income is easier to document when you plan ahead. If you may want to borrow in the next few years, talk to a broker before your income changes, not after. A short call now can keep your options open.</p>")}
 

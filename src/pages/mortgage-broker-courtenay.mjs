@@ -49,7 +49,7 @@ ${censusTable("courtenay")}
 
 <h2>How I work with Comox Valley clients</h2>
 <p><strong>Before you make an offer.</strong> I check the property type, the zoning question and your income against lender rules, so a surprise doesn't show up after subjects are removed.</p>
-<p><strong>While the file is open.</strong> You get a <a href="/lender-comparison-report/">Lender Comparison Report</a> that shows rate, term, penalty method and prepayment room side by side. Documents travel by secure link, and I deal with your realtor and lawyer directly.</p>
+<p><strong>While the file is open.</strong> You get a <a href="/lender-comparison-report/">Lender Comparison Report</a> that shows rate, term, penalty method and prepayment room side by side. Documents travel by secure link, and I deal with your REALTOR® and lawyer directly.</p>
 <p><strong>After you move in.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> brings a yearly check-in and a note roughly six months before maturity. That way a renewal is shopped, not simply signed.</p>
 
 ${callout("What you pay", "<p>For most Comox Valley purchases and renewals, the lender pays me and you pay nothing for my work. Some files, such as certain rural or retirement-income cases, need a B or private lender. If yours does, BCFSA's Form 1A puts any fee to you in writing before you commit.</p>")}

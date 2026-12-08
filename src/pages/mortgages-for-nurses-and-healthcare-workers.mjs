@@ -56,7 +56,7 @@ ${short({ answer: "Lenders count base pay in full. Overtime, premiums and casual
 </ul>
 
 <h2>What the service costs</h2>
-<p>A healthcare file with documented income almost always lands with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender and private files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>A healthcare file with documented income almost always lands with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender, private and commercial files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
 <p>If this is your first purchase, read the <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a>. It covers the programs that can cut your cash to close. These include the first-time buyers' transfer tax exemption and the First Home Savings Account.</p>
 
 ${callout("One request before the call", "<p>Pull your last two T4s from each employer and your latest pay stub. With those, I can tell you in one conversation what a lender will count. Everything else depends on that number.</p>")}

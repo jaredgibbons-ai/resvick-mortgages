@@ -44,7 +44,7 @@ ${censusTable("quesnel")}
 <li><strong>Pick a closing date that fits your move.</strong> If you can, close after your start date and after any probation ends.</li>
 <li><strong>Plan for the home you leave.</strong> If it has not sold, a <a href="/bridge-financing/">bridge loan</a> may cover a gap in some cases.</li>
 </ol>
-<p>I work by phone and video, so none of this needs a trip north. A realtor in town can show you homes while I handle the lender side.</p>
+<p>I work by phone and video, so none of this needs a trip north. A REALTOR® in town can show you homes while I handle the lender side.</p>
 
 <h2>Other paycheques in the North Cariboo</h2>
 <p>The mills are the biggest name, but not the only one. Here are other income types I see.</p>
@@ -110,7 +110,7 @@ export default {
   body,
   schema: [schema],
   faqs: [
-    { q: "Can I buy a home in Quesnel before I move there?", a: "Yes, often. Many people get pre-approved by phone or video, then make an offer through a realtor or on a visit. Lenders look at your job, pay and credit, not where you live today. Ask for a closing date that fits your start date, and plan for the home you are leaving." },
+    { q: "Can I buy a home in Quesnel before I move there?", a: "Yes, often. Many people get pre-approved by phone or video, then make an offer through a REALTOR® or on a visit. Lenders look at your job, pay and credit, not where you live today. Ask for a closing date that fits your start date, and plan for the home you are leaving." },
     { q: "I am moving to Quesnel. When should I get pre-approved?", a: "As soon as you have a signed job offer, or a clear picture of your income if you work remotely. A pre-approval shows your price range and holds a rate for a set time. Bring pay stubs, T4s and down payment details. If probation applies, tell me early." },
     { q: "My mill hours were cut or paused. Can I still get a mortgage?", a: "It depends on the lender and on your status. If you are working, your employer letter and pay stubs matter most. If you are laid off, many lenders wait until pay resumes, and some look at a firm recall letter. Talk to me before you apply or make an offer." },
     { q: "Will a lender count employment insurance or severance?", a: "Many lenders do not count either as income to qualify for a new mortgage, and some count only part. Lenders vary. Keep your records, and ask before you rely on them. If you already own, raise any renewal early so there is time to compare options." },

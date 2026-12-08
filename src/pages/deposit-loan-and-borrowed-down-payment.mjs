@@ -10,7 +10,7 @@ ${short({
 <h2>The honest answer on no-money-down</h2>
 <p>People search for a no-down-payment mortgage in Canada. The straight answer is that the zero-down product doesn't exist in the insured market. Every insured purchase needs a minimum down payment. It's five percent of the first $500,000 of the price. It's ten percent of the portion above that, up to the $1.5 million ceiling. Beyond that, it's twenty percent.</p>
 <p>What does exist is a set of rules about where the down payment can come from. Under those rules, it can be borrowed. That's what a flex-down or borrowed down payment is: a real five percent down payment, funded from credit rather than from savings.</p>
-<p>The rest of this page explains how that works. We'll look at how a borrowed payment changes your qualifying ratios. We'll cover what a deposit loan is and why it's a separate problem, and the higher insurance premium that applies. And we'll say who should not do any of this.</p>
+<p>The rest of this page explains how that works. I'll look at how a borrowed payment changes your qualifying ratios. I'll cover what a deposit loan is and why it's a separate problem, and the higher insurance premium that applies. And I'll say who should not do any of this.</p>
 
 <h2>Flex-down, explained</h2>
 <p>The mortgage insurers allow what they call non-traditional sources of down payment. That's money that is borrowed, rather than saved or gifted. CMHC's published program rules allow non-traditional sources only in some cases. The purchase must be a one- or two-unit home that you'll live in. The loan-to-value must be 90.01 to 95 percent. You need a strong credit history. And it's not available to non-permanent residents. In practice, the borrowed funds come from one of three places:</p>
@@ -49,7 +49,7 @@ ${cta({ title: "Find out if borrowing the down payment makes sense for you", tex
 <li><strong>Anyone who could save it within a year or two.</strong> Waiting avoids all three costs above. The programs on the <a href="/first-time-home-buyer-bc/">first-time home buyer page</a> help too. The First Home Savings Account, in particular, makes saving faster than it used to be.</li>
 <li><strong>Anyone being told it is simple.</strong> It isn't. The product exists and it's legitimate. It has three costs that must be counted honestly.</li>
 </ul>
-<p>On a mortgage placed with a prime lender under a flex-down program, the lender pays the broker and you pay nothing for the arrangement. Fees arise only on B-lender and private files. You get written disclosure on a Form 1A first. If you want the numbers run for your own situation, <a href="/contact/">contact me</a> or book a call.</p>
+<p>On a mortgage placed with a prime lender under a flex-down program, the lender pays the broker and you pay nothing for the arrangement. Fees arise only on B-lender, private and commercial files. You get written disclosure on a Form 1A first. If you want the numbers run for your own situation, <a href="/contact/">contact me</a> or book a call.</p>
 
 ${callout("A borrowed down payment is still a down payment", "<p>The money has to be real, in your account, and traceable to a loan you are responsible for. Lenders verify the source. The program is a way to fund a five percent down payment from credit, not a way around having one.</p>")}
 `;

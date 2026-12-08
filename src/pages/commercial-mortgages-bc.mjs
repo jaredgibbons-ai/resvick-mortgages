@@ -25,10 +25,10 @@ ${short({
 <p>The question changes with the type of file. Here are the two main versions.</p>
 <h3>Investment property: the building's income</h3>
 <p>The lender wants to know if the rent can pay the loan. They add up the rent from your leases. They subtract the building's costs, such as taxes, insurance, repairs and vacancy. What is left is the net operating income. They then compare it to the yearly loan payments.</p>
-<p>That comparison is the debt service coverage ratio. Many commercial lenders look for a ratio of about 1.2 or higher, so the property earns somewhat more than the payment needs. The number varies by lender and by property. Our page on <a href="/dscr-loans-canada/">debt service coverage lending</a> goes through the math with an example.</p>
+<p>That comparison is the debt service coverage ratio. Many commercial lenders look for a ratio of about 1.2 or higher, so the property earns somewhat more than the payment needs. The number varies by lender and by property. My page on <a href="/dscr-loans-canada/">debt service coverage lending</a> goes through the math with an example.</p>
 <h3>Owner-occupied premises: the business and the owner</h3>
 <p>When you use the building yourself, the lender looks at your business first. They want to see that it earns enough to pay the mortgage and still run. They also look at your personal income, debts, credit and net worth. If you own a company, they may ask for a personal guarantee. Whether one is needed depends on the lender and the file.</p>
-<p>Business owners often worry that a tax return that shows low income will block the file. It can slow it down, but it does not always end it. Lenders read business files differently from salary files. Our page on the <a href="/self-employed-mortgage-bc/">self-employed mortgage</a> explains how income is counted when you own a company.</p>
+<p>Business owners often worry that a tax return that shows low income will block the file. It can slow it down, but it does not always end it. Lenders read business files differently from salary files. My page on the <a href="/self-employed-mortgage-bc/">self-employed mortgage</a> explains how income is counted when you own a company.</p>
 
 <h2>Down payment and equity</h2>
 <p>Commercial files need more down payment than most homes. Many lenders lend about 65 to 75 percent of a property's value on a conventional commercial mortgage. That means you provide 25 to 35 percent, from your own money or from equity in another property. These are common ranges, not promises. A lender may go higher or lower based on the property, the tenants and your finances.</p>
@@ -37,11 +37,11 @@ ${short({
 
 <h2>Conventional or CMHC-insured</h2>
 <p>A conventional commercial mortgage is a loan from a bank, credit union or other lender. A CMHC-insured mortgage is different. CMHC insures the lender against loss on certain multi-unit residential buildings. That insurance can allow a higher loan, a longer amortization and sometimes a lower rate than an uninsured loan on the same building. You pay an insurance premium, and the process takes longer.</p>
-<p>CMHC's MLI Select program covers buildings of five or more units. You earn points for affordable units, energy savings and accessibility, and you need at least 50 points to qualify. More points unlock better terms. On an existing building, 50 points can reach 85% loan-to-value with a 40-year amortization. 70 points can reach 95% and 45 years. 100 points can reach 95% and 50 years, with limited recourse to the borrower. New construction is measured against cost, and it can reach 95% of cost at each of those levels. CMHC also asks the borrower for net worth of at least 25% of the loan, with a $100,000 minimum. (CMHC, MLI Select, published September 21, 2026, read October 2026). CMHC says premiums are reduced under the program but publishes no percentage, so we do not quote one. Rules change over time. I confirm the current rules with CMHC for each file. If you are looking at an apartment building, raise it on your first call.</p>
+<p>CMHC's MLI Select program covers buildings of five or more units. You earn points for affordable units, energy savings and accessibility, and you need at least 50 points to qualify. More points unlock better terms. On an existing building, 50 points can reach 85% loan-to-value with a 40-year amortization. 70 points can reach 95% and 45 years. 100 points can reach 95% and 50 years, with limited recourse to the borrower. New construction is measured against cost, and it can reach 95% of cost at each of those levels. CMHC also asks the borrower for net worth of at least 25% of the loan, with a $100,000 minimum. (CMHC, MLI Select, published September 21, 2026, read October 2026). CMHC says premiums are reduced under the program but publishes no percentage, so I don't quote one. Rules change over time. I confirm the current rules with CMHC for each file. If you are looking at an apartment building, raise it on your first call.</p>
 
 <h2>Terms, amortization and pricing</h2>
 <p>Commercial mortgages are not built like a typical five-year home mortgage. Terms of one to ten years are common, and the loan is often not paid off at the end of the term. You renew or refinance when it comes due. Amortization is often shorter than on a home, commonly around 20 to 25 years. Insured multi-unit loans can run longer. Every lender sets its own limits.</p>
-<p>Pricing depends on the lender, the property type, the loan-to-value, the strength of the income and your finances. We do not print rates on this site, because they change often and differ by file. Instead, you receive a written comparison. It shows the rate, the term, the amortization, the fees and any prepayment charge side by side.</p>
+<p>Pricing depends on the lender, the property type, the loan-to-value, the strength of the income and your finances. I don't post rates on this site, because they change often and differ by file. Instead, you receive a written comparison. It shows the rate, the term, the amortization, the fees and any prepayment charge side by side.</p>
 <p>Read the prepayment terms with care. On a commercial loan, the cost of leaving early can be higher than on a home loan. It can also be calculated in a different way. Ask what it would cost if you sell in year three.</p>
 
 <h2>What it costs, and who pays the broker</h2>
@@ -54,7 +54,7 @@ ${short({
 <li><strong>Legal fees.</strong> A lawyer or notary handles the closing for you and the lender.</li>
 <li><strong>CMHC premium and fees.</strong> These apply to insured files.</li>
 </ul>
-<p>Our page on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> explains how this differs from a home mortgage.</p>
+<p>My page on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> explains how this differs from a home mortgage.</p>
 
 <h2>What you will need to bring</h2>
 <p>Commercial files take more paper. The list below is typical. Your lender may ask for more or less.</p>
@@ -90,7 +90,7 @@ ${short({
 <p>A commercial mortgage is not only for buying. Owners also refinance to lower their payment, restructure debt, or pull out equity for a new purchase or for the business. The pages on <a href="/refinance-rental-property/">refinancing a rental</a> and <a href="/cash-out-refinance-bc/">cash-out refinancing</a> cover the basics.</p>
 <p>Some files do not fit a bank's rules. The timing may be short, the income hard to document, or the property unusual. A short-term <a href="/bridge-financing/">bridge loan</a>, a <a href="/second-mortgage-bc/">second mortgage</a> or <a href="/private-mortgage-lending-bc/">private lending</a> may help. They usually cost more, so the goal is to use them for a clear reason and for a short time.</p>
 
-${callout("Farmland, ALR and what the property may be used for", "<p>A lender can finance an Agricultural Land Reserve property, but the loan does not decide what the land may be used for. Land use on ALR property is set by the Agricultural Land Commission and your local government. Check your planned use with them before you buy. Our page on <a href='/farm-and-alr-mortgages-bc/'>farm and ALR mortgages</a> covers the financing side.</p>")}
+${callout("Farmland, ALR and what the property may be used for", "<p>A lender can finance an Agricultural Land Reserve property, but the loan does not decide what the land may be used for. Land use on ALR property is set by the Agricultural Land Commission and your local government. Check your planned use with them before you buy. My page on <a href='/farm-and-alr-mortgages-bc/'>farm and ALR mortgages</a> covers the financing side.</p>")}
 
 ${cta({ title: "Have a commercial property in mind?", text: "Book a 15-minute call. Share the property type, the price and how it is used today. You will leave knowing if it is a fit, which lenders to ask and what to gather first." })}
 `;

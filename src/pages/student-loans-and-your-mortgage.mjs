@@ -57,7 +57,7 @@ ${short({
 <li><strong>A lender match.</strong> Lenders count student loans in different ways, and some are more flexible than others.</li>
 <li><strong>A plan for the next six to twelve months</strong>, if you are not ready yet. That might be paying a balance, building credit or saving more.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 ${callout("Know the payment, not only the balance", "<p>Lenders use a monthly payment figure. Before your call, log in to your loan account and write down the balance and the monthly payment. If the loan is not in repayment yet, note that too. It takes five minutes and makes the first answer faster.</p>")}
 

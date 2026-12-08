@@ -44,7 +44,7 @@ ${censusTable("maple-ridge")}
 <ol>
 <li><strong>Sorts out the property type first.</strong> Before the offer, I check whether the home is a plain residence, has a suite or sits on land that changes the lending rules.</li>
 <li><strong>Sets lenders out in writing.</strong> A <a href="/lender-comparison-report/">Lender Comparison Report</a> shows rate, term, penalty method, prepayment privileges and portability for each option side by side.</li>
-<li><strong>Carries the file through.</strong> Documents move by secure link, and updates go to you and your realtor at each step.</li>
+<li><strong>Carries the file through.</strong> Documents move by secure link, and updates go to you and your REALTOR® at each step.</li>
 <li><strong>Stays in view later.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> adds a yearly review and a check-in around six months ahead of maturity, so a renewal gets compared properly.</li>
 </ol>
 

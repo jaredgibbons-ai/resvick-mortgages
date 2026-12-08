@@ -59,7 +59,7 @@ ${cta({ title: "Thinking about a readvanceable mortgage?", text: "I can explain 
 <p>That includes a plain comparison with other options. A simple <a href="/cash-out-refinance-bc/">cash-out refinance</a> for a one-time investment is a different, often simpler deal. A standalone HELOC that isn't tied to the mortgage paydown is another.</p>
 <p>A broker doesn't recommend investments or give tax advice. Be careful with anyone in the mortgage business who does. I work with your accountant and advisor, not instead of them.</p>
 <p>For the bigger picture on rental and investment borrowing in BC, start with the <a href="/investment-property-mortgages-bc/">investment property mortgage guide</a>. You can <a href="/contact/">contact me</a> with questions about the mortgage setup itself.</p>
-<p>On fees, it's the same as any other file. A readvanceable mortgage with an A lender costs you nothing for the broker's service, because the lender pays the broker. Fees only come up on B-lender and private files. In BC, they're disclosed in writing before you commit.</p>
+<p>On fees, it's the same as any other file. A readvanceable mortgage with an A lender costs you nothing for the broker's service, because the lender pays the broker. Fees only come up on B-lender, private and commercial files. In BC, they're disclosed in writing before you commit.</p>
 `;
 
 export default {

@@ -75,7 +75,7 @@ ${censusTable("surrey")}
 <li><strong>A written Lender Comparison Report.</strong> Real options side by side, so the choice is yours.</li>
 <li><strong>Resvick Aftercare.</strong> Yearly reviews, rate monitoring and a renewal plan six months out. The <a href="/mortgage-aftercare-program/">aftercare page</a> lists what's included.</li>
 </ol>
-<p>With a mainstream lender, the lender pays the broker, and you pay nothing for the service. Fees apply only on some B-lender and private files. BC rules require written disclosure first.</p>
+<p>With a mainstream lender, the lender pays the broker, and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files. BC rules require written disclosure first.</p>
 
 <h2>Calculators</h2>
 <p>The <a href="/mortgage-calculators/">calculators</a> let you test a few things. You can check a payment with the CMHC premium. You can see how a suite changes what you can afford under both lender methods. You can estimate closing costs, including property transfer tax, and compare renewal options. Results show up right away, with no email needed.</p>

@@ -58,7 +58,7 @@ ${cta({ title: "Find out if your switch qualifies", text: "Book a 15-minute call
 <li>Your <strong>credit or income has changed</strong> since you last qualified. The new lender will see those changes. Moving lenders is harder if your file has weakened.</li>
 </ul>
 <p>Sometimes the best result is a negotiated renewal with your current lender, backed by a competing offer. The <a href="/mortgage-renewal-bc/">mortgage renewal guide</a> covers all the options.</p>
-<p>Whichever route you pick, your <a href="/contact/">first conversation</a> with me costs nothing. On mainstream (A) lender mortgages, the lender pays the broker. Fees only come up on some B-lender and private files, with written disclosure first.</p>
+<p>Whichever route you pick, your <a href="/contact/">first conversation</a> with me costs nothing. On mainstream (A) lender mortgages, the lender pays the broker. Fees only come up on some B-lender, private and commercial files, with written disclosure first.</p>
 
 ${callout("Example figures", "<p>The balances, rates and savings above are sample figures worked out for this page. They aren't quotes. Real offers depend on your file, the lender and the day.</p>")}
 `;

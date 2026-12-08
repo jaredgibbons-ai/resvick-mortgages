@@ -29,7 +29,7 @@ ${costToBuy("Powell River", [["Typical house", 580000]], "Vancouver Island")}
 <p>Here is an order that tends to work:</p>
 <ol>
 <li><strong>Sort out the pre-approval at home.</strong> Do it before the ferry trip, so you only view homes you can buy. The <a href="/mortgage-pre-approval-bc/">pre-approval guide</a> shows what to send.</li>
-<li><strong>Book your viewings in one trip.</strong> With ferries involved, a focused visit saves time and money. A realtor can also show homes by video.</li>
+<li><strong>Book your viewings in one trip.</strong> With ferries involved, a focused visit saves time and money. A REALTOR® can also show homes by video.</li>
 <li><strong>Allow a longer closing.</strong> It gives you time to sell, pack and book the move.</li>
 <li><strong>Plan for the home you leave.</strong> If you own elsewhere, the sale date matters. A <a href="/bridge-financing/">bridge loan</a> can cover a short gap in some cases.</li>
 </ol>

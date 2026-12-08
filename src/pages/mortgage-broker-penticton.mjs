@@ -46,7 +46,7 @@ ${censusTable("penticton")}
 <ol>
 <li><strong>I name the property type first.</strong> Before you offer, I ask whether the place is a plain house, has a suite, sits on farmland or is rented by the night. That one answer narrows the lender list.</li>
 <li><strong>I put the options in writing.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> lines up the rate, term, penalty method and portability for each lender, so a retirement move or a second home is not judged on rate alone.</li>
-<li><strong>I handle the paper trail.</strong> You upload documents through a secure link. A Penticton appraiser and lawyer or notary do the local work, and I keep them and your realtor on the same dates.</li>
+<li><strong>I handle the paper trail.</strong> You upload documents through a secure link. A Penticton appraiser and lawyer or notary do the local work, and I keep them and your REALTOR® on the same dates.</li>
 <li><strong>I look in again later.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and contact you about six months before it matures.</li>
 </ol>
 
@@ -60,7 +60,7 @@ ${callout("What a mortgage broker costs", "<p>For most Penticton purchases and r
 <h2>Close to Penticton</h2>
 <p>Many South Okanagan buyers compare Penticton with the north end of the lake. The <a href="/mortgage-broker-kelowna/">Kelowna page</a> covers the larger city, and the <a href="/mortgage-broker-kamloops/">Kamloops page</a> covers the Thompson region. I serve all three the same way, with the same lender comparison.</p>
 
-<p>Some Penticton homes sit on leased land. Skaha Hills, on Penticton Indian Band land, says it offers a registered, deeded title to a 99-year prepaid Crown lease (Skaha Hills, Current phases, read October 2026). That is the developer's own description, and each lender decides for itself whether to lend. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. Our pages on <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> and <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> explain the questions to ask.</p>
+<p>Some Penticton homes sit on leased land. Skaha Hills, on Penticton Indian Band land, says it offers a registered, deeded title to a 99-year prepaid Crown lease (Skaha Hills, Current phases, read October 2026). That is the developer's own description, and each lender decides for itself whether to lend. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. My pages on <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> and <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> explain the questions to ask.</p>
 
 
 <p>South of Penticton, the <a href="/mortgage-broker-osoyoos-oliver/">Osoyoos and Oliver page</a> covers wine country, band leasehold homes and local short-term rental rules.</p>

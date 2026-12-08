@@ -51,7 +51,7 @@ ${short({ answer: "Lenders don't care how many people earn the income, only whet
 <li><strong>The right lender.</strong> It's chosen for how it treats support and benefits. You see the options in a written Lender Comparison Report.</li>
 <li><strong>A clean file, then aftercare.</strong> The relationship continues after funding. A change in support, a raise or a plan to add a suite gets handled early.</li>
 </ol>
-<p>Most single-parent files land with an A lender. On those mortgages, the lender pays the broker and you pay nothing for the service. Fees apply only on some B-lender and private files. They're disclosed in writing on BCFSA's Form 1A before you commit. The <a href="/first-time-home-buyer-bc/">first-time home buyer hub</a> walks through the whole process, from pre-approval to possession.</p>
+<p>Most single-parent files land with an A lender. On those mortgages, the lender pays the broker and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files. They're disclosed in writing on BCFSA's Form 1A before you commit. The <a href="/first-time-home-buyer-bc/">first-time home buyer hub</a> walks through the whole process, from pre-approval to possession.</p>
 
 <h2>The traps</h2>
 <ul>

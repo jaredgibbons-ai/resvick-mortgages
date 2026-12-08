@@ -21,7 +21,7 @@ ${short({
 <li><strong>Bylaws and rules.</strong> Rental and age restrictions affect who can buy the unit from you later. Some lenders treat age-restricted or restricted-rental buildings differently.</li>
 <li><strong>The budget and financial statements.</strong> These show the operating budget, the reserve contributions, and whether the strata is running a deficit.</li>
 </ul>
-<p>Review these with your realtor before you remove conditions. For anything unusual, add a lawyer. The <a href="/mortgage-application-checklist/">mortgage application checklist</a> covers the personal side of the file. The strata documents are the property side. They take time to get, so ask for them early.</p>
+<p>Review these with your REALTOR® before you remove conditions. For anything unusual, add a lawyer. The <a href="/mortgage-application-checklist/">mortgage application checklist</a> covers the personal side of the file. The strata documents are the property side. They take time to get, so ask for them early.</p>
 
 <h2>How strata fees are counted against your income</h2>
 <p>Strata fees are a housing cost. Lenders include them in the gross debt service and total debt service ratios that decide how much you can borrow. The common lender convention is to count half of the monthly strata fee in those ratios. The reasoning is that part of the fee pays for things like heat or water, which a house owner would pay separately. The ratios already cover those through the heating allowance.</p>
@@ -63,7 +63,7 @@ ${cta({ title: "Buying a strata unit and want the documents read like a lender w
 <p>If a strata concern comes up, you have four options. You can put down a larger down payment. You can use a different lender whose appetite for that building differs. You can renegotiate the price to reflect a coming levy. Or you can walk away while your conditions still allow it. A broker who reads the documents early can usually tell which one applies before you're committed.</p>
 <p>The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains the timing of conditions and deposits for a first purchase. The city pages for <a href="/mortgage-broker-vancouver/">Vancouver</a> and <a href="/mortgage-broker-surrey/">Surrey</a> cover the local strata stock. That ranges from older wood-frame low-rises to new concrete towers, each with its own typical issues.</p>
 
-${callout("Fees, and who pays the broker", "<p>Arranging a condo or townhouse mortgage is ordinary A-lender work. The lender pays the broker, and you pay nothing for the service. Fees arise only on B-lender and private files. You get written disclosure on BCFSA's Form 1A before you commit. A strata concern alone does not push a file into that category. <a href=\"/contact/\">Contact me</a> with the address and the documents, and I'll tell you how a lender is likely to read them.</p>")}
+${callout("Fees, and who pays the broker", "<p>Arranging a condo or townhouse mortgage is ordinary A-lender work. The lender pays the broker, and you pay nothing for the service. Fees arise only on B-lender, private and commercial files. You get written disclosure on BCFSA's Form 1A before you commit. A strata concern alone does not push a file into that category. <a href=\"/contact/\">Contact me</a> with the address and the documents, and I'll tell you how a lender is likely to read them.</p>")}
 `;
 
 export default {

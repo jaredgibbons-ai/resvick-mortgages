@@ -65,7 +65,7 @@ ${short({
 <li><strong>A plan for the down payment</strong>, whether it comes from savings, a line of credit or a refinance.</li>
 <li><strong>A review of the property</strong> against what the lender will ask, such as access, water, septic and strata documents.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 ${callout("Tell the lender the plan", "<p>The most common problem on a second home is a mismatch between how the buyer plans to use it and how the lender sees it. Say what you plan to do, including any rental, and I'll match the file to a lender who is comfortable with it.</p>")}
 

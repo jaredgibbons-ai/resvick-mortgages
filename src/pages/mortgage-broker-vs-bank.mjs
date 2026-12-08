@@ -27,7 +27,7 @@ ${short({ answer: "A bank can only offer its own mortgages. A broker can compare
 <p>The advice model differs too. A bank employee advises within the bank's products. A broker advises across lenders and is paid when the mortgage funds. Both have incentives, and neither is neutral. The right question is whether the incentives are disclosed and whether you can verify the advice. Brokers in BC must disclose how they are paid in writing, and a written comparison lets you check the recommendation.</p>
 
 <h2>Cost</h2>
-<p>On a mortgage placed with an A lender, the lender pays the broker, and you pay nothing for the broker's service. Fees to the borrower arise only on some B-lender and private files, and they are disclosed in writing before you commit. The details, including what BC rules prohibit, are on the page about <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>. So cost usually isn't a reason to pick the bank over a broker.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker, and you pay nothing for the broker's service. Fees to the borrower arise only on some B-lender, private and commercial files, and they are disclosed in writing before you commit. The details, including what BC rules prohibit, are on the page about <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>. So cost usually isn't a reason to pick the bank over a broker.</p>
 
 <p>Still weighing it up? The <a href="/mortgage-faq/">mortgage FAQ</a> covers the other questions people ask before they choose.</p>
 ${cta({ title: "See what the market would offer you", text: "A 15-minute call is enough to tell whether a broker's comparison could change your decision, whatever you decide afterwards." })}
@@ -58,7 +58,7 @@ export default {
   crumb: "Broker vs bank", nav: "/first-time-home-buyer-bc/", body,
   faqs: [
     { q: "Should a first-time buyer use a broker or a bank?", a: "Either can work, but a first-time buyer benefits from seeing several options and having the process explained. A broker can compare lenders and set up the programs for you. A bank offer is still worth collecting, so that you can compare it in writing." },
-    { q: "Is a mortgage broker really free?", a: "On mortgages placed with an A lender, yes: the lender pays the broker and you pay nothing. Fees to the borrower arise only on some B-lender and private files, and must be disclosed in writing before you commit. See the page on how brokers get paid." },
+    { q: "Is a mortgage broker really free?", a: "On mortgages placed with an A lender, yes: the lender pays the broker and you pay nothing. Fees to the borrower arise only on some B-lender, private and commercial files, and must be disclosed in writing before you commit. See the page on how brokers get paid." },
     { q: "Do brokers always get a better rate than banks?", a: "No. A broker cannot promise a lower rate. What a broker can do is show you what several lenders would offer for your situation, so that you can compare them with your bank's offer and choose with the facts in front of you." },
     { q: "Can I get a mortgage from my own bank after talking to a broker?", a: "Yes. A comparison does not commit you to anything. If your bank's offer turns out to be the best, you can take it. A good broker will tell you so, and the comparison gives you a basis for asking the bank for more." }
   ]

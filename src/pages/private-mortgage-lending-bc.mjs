@@ -25,7 +25,7 @@ ${short({ answer: "A private mortgage lends mainly against your property, not yo
 <ol>
 <li><strong>The interest rate.</strong> It's much higher than A or B rates, and often interest-only. A second mortgage costs more than a first, because a second gets paid after the first if the property is sold.</li>
 <li><strong>The lender fee.</strong> A percentage of the loan, charged on funding. It's usually taken off the advance. This is standard in private lending.</li>
-<li><strong>The broker fee.</strong> Private lenders generally don't pay brokers. So a broker fee charged to you is normal on a private file. BC rules require it in writing, on BCFSA Form 1A, before you commit. The page on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> explains the whole picture. On A-lender mortgages, the lender pays the broker and you pay nothing. Fees only come up on B and private files.</li>
+<li><strong>The broker fee.</strong> Private lenders generally don't pay brokers. So a broker fee charged to you is normal on a private file. BC rules require it in writing, on BCFSA Form 1A, before you commit. The page on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> explains the whole picture. On A-lender mortgages, the lender pays the broker and you pay nothing. Fees only come up on B-lender, private and commercial files.</li>
 <li><strong>Legal and appraisal costs.</strong> You pay for the lender's lawyer as well as yours, plus an appraisal the lender chooses.</li>
 <li><strong>Renewal fees.</strong> If the loan isn't repaid at the end of the term, most private lenders charge a fee to renew. That's why the exit plan matters so much.</li>
 </ol>

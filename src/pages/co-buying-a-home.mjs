@@ -58,7 +58,7 @@ ${short({
 <li><strong>The right lender.</strong> You get options in a written Lender Comparison Report. I also recommend you see a lawyer about the co-ownership agreement before the subject-removal date.</li>
 <li><strong>Aftercare.</strong> After funding, the renewal date is also the natural exit date, and I track it.</li>
 </ol>
-<p>Most co-buying files land with an A lender. There, the lender pays the broker and you pay nothing for the service. Fees come up only on some B-lender and private files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>Most co-buying files land with an A lender. There, the lender pays the broker and you pay nothing for the service. Fees come up only on some B-lender, private and commercial files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 <h2>The traps</h2>
 <ul>

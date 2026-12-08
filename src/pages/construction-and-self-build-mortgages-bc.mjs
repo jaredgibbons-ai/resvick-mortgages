@@ -74,7 +74,7 @@ ${short({
 <li><strong>A review of the contract and budget</strong> against the lender's rules, before you sign.</li>
 <li><strong>A plan for the end of the build</strong>, including the regular mortgage and the first renewal.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit. See <a href="/how-mortgage-brokers-get-paid/">how brokers get paid</a> for the details.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit. See <a href="/how-mortgage-brokers-get-paid/">how brokers get paid</a> for the details.</p>
 
 <h2>Related pages</h2>
 <p>If you are buying a lot and building later, read the page on <a href="/purchase-plus-improvements/">purchase plus improvements</a> as well. If you plan to add a suite, the <a href="/secondary-suite-refinance/">secondary suite page</a> explains how lenders count it. For land in the Agricultural Land Reserve, see the <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a>. If you need cash for the down payment, see <a href="/heloc-bc/">home equity lines</a> and <a href="/bridge-financing/">bridge financing</a>.</p>

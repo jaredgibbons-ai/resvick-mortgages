@@ -18,7 +18,7 @@ ${short({
 <tr><th scope="row">GST first-time buyer rebate</th><td>CRA</td><td>100% of the 5% GST on a new home</td><td>Up to $50,000; homes valued to $1,000,000; reduced to nil at $1,500,000; agreements on or after March 20, 2025</td></tr>
 <tr><th scope="row">BC PTT exemption</th><td>Province of BC</td><td>No transfer tax on the first $500,000</td><td>Up to $8,000; value up to $835,000; ends at $860,000</td></tr>
 </tbody></table></div>
-<p>There's also a fifth item. It isn't a program, but it's a mortgage rule that helps first-time buyers. Since December 15, 2024, insured mortgages can use a 30-year amortization for first-time buyers and for buyers of newly built homes. The insured price cap is now below $1,500,000. We cover both below.</p>
+<p>There's also a fifth item. It isn't a program, but it's a mortgage rule that helps first-time buyers. Since December 15, 2024, insured mortgages can use a 30-year amortization for first-time buyers and for buyers of newly built homes. The price cap for insured mortgages also rose from $1 million to $1.5 million. I cover both below.</p>
 
 <h2>Is there a first-time home buyer grant in BC?</h2>
 <p>Not as a cash payment. People search for a "first-time home buyer grant" a lot, but BC doesn't hand first-time buyers money toward the purchase. What you get instead are the four programs above. Two help you save the down payment (the FHSA and the Home Buyers' Plan). Two cut the taxes you'd otherwise pay (the GST rebate on new homes and the transfer tax exemption).</p>

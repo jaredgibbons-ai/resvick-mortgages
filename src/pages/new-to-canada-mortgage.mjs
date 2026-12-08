@@ -59,7 +59,7 @@ ${short({ answer: "You don't need years of Canadian credit. Canada's three mortg
 <p>If you are not yet a permanent resident, or you live abroad, two more rules can apply: the federal foreign buyer ban and BC's foreign buyer tax. The <a href="/foreign-buyers-bc/">foreign buyer page</a> explains both.</p>
 
 <h2>What the service costs</h2>
-<p>An insured newcomer mortgage usually goes to a mainstream A lender. On those, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender and private files. In BC, they're disclosed in writing on BCFSA's Form 1A before you commit. Mortgage insurance has its own premium, which is added to the mortgage. The <a href="/mortgage-calculators/#cmhc">CMHC premium calculator</a> shows the amount.</p>
+<p>An insured newcomer mortgage usually goes to a mainstream A lender. On those, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files. In BC, they're disclosed in writing on BCFSA's Form 1A before you commit. Mortgage insurance has its own premium, which is added to the mortgage. The <a href="/mortgage-calculators/#cmhc">CMHC premium calculator</a> shows the amount.</p>
 
 ${callout("Languages", "<p>I serve clients across BC in English. You're welcome to bring a family member or friend to translate during the call. The written Lender Comparison Report also gives you something to review in your own time.</p>")}
 

@@ -38,7 +38,7 @@ ${callout("First-time buyer? Your programs aren't in the score", "<p>The FHSA, t
 <h2>A few honest limits</h2>
 <p>The check can't see your credit report, so it goes on what you tell it. It can't know how a particular lender treats overtime, bonuses or a new job, and lenders do differ. And it can't tell you what you'll be approved for. Only a lender can do that.</p>
 <p>What it can do is take you from "no idea" to "I know what to fix and who to call" in about two minutes. That's a decent trade.</p>
-<p>About fees. On a mortgage placed with a mainstream (A) lender, the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender and private-lender files. BC rules say you see the disclosure in writing first. The <a href="/how-mortgage-brokers-get-paid/">how brokers get paid</a> page has the full picture.</p>
+<p>About fees. On a mortgage placed with a mainstream (A) lender, the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files. BC rules say you see the disclosure in writing first. The <a href="/how-mortgage-brokers-get-paid/">how brokers get paid</a> page has the full picture.</p>
 <p>Not sure this is the right check? The <a href="/mortgage-check/">two-question router</a> will point you to the right one. If you'd rather talk, the <a href="/contact/">contact page</a> is the quickest route.</p>
 
 ${cta({ title: "Got your result?", text: "Bring it to a 15-minute call. I'll tell you what a lender is likely to see and what to do about it." })}

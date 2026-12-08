@@ -24,8 +24,8 @@ ${short({
 <p>Forecasters don't agree, and it's worth seeing why.</p>
 <p>Sal Guatieri, a senior economist at BMO Capital Markets, said the Governor's remarks ended hopes of waiting until early 2027. He expects an increase of at least a quarter point, to 2.75 percent. He also said a hike could prove premature if the job market weakens (Global News, November 25, 2026).</p>
 <p>Avery Shenfeld, chief economist at CIBC, said the Bank seems to want to move sooner rather than later. He added that December may be the last increase for some time, if energy prices keep cooling (Global News, November 25, 2026).</p>
-<p>Other forecasters expect a pause in December, pointing to softer underlying inflation (CTC News, November 25, 2026).</p>
-<p>No one knows what the Bank will do, and this site won't guess. The useful move is to know what each outcome means for you before Wednesday morning.</p>
+<p>Other forecasters expect a pause in December, pointing to softer underlying inflation (CTV News, November 25, 2026).</p>
+<p>No one knows what the Bank will do, and I won't guess. The useful move is to know what each outcome means for you before Wednesday morning.</p>
 
 <h2>If the Bank raises the rate a quarter point</h2>
 <p>A quarter-point increase would take the policy rate to 2.75 percent. Lenders set their own prime rate. In recent years, the big banks have moved prime by the same amount within a day. If they do that again, prime would go from 4.70 to 4.95 percent.</p>

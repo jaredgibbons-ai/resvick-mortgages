@@ -51,7 +51,7 @@ ${short({
 <p>The <a href="/build-credit-for-a-mortgage/">credit building</a> page covers what moves a score and how long it takes. That matters if a renewal or refinance is coming.</p>
 <p>At renewal, keep this in mind. Your current lender sees your payment history directly and may renew you anyway. A new lender sees the credit report and may not. If you plan to switch lenders at maturity, the cleaner your last twelve months, the better.</p>
 
-${callout("Why this page does not sell you anything", "<p>One missed payment isn't a reason to refinance, switch lenders or take a second mortgage. A broker who suggests any of those after a single late payment is solving their problem, not yours. On an A-lender mortgage, the lender pays the broker and you pay nothing. Fees only come up on B and private files, and one missed payment should never need those.</p>")}
+${callout("Why this page does not sell you anything", "<p>One missed payment isn't a reason to refinance, switch lenders or take a second mortgage. A broker who suggests any of those after a single late payment is solving their problem, not yours. On an A-lender mortgage, the lender pays the broker and you pay nothing. Fees only come up on B-lender, private and commercial files, and one missed payment should never need those.</p>")}
 
 <h2>A straight answer if you want one</h2>
 <p>Most people who miss one payment don't need a broker. They need to make the payment, make the call and fix the cause.</p>

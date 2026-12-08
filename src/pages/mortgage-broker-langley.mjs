@@ -42,8 +42,8 @@ ${censusTable("langley")}
 <p>Want to add a new suite to a house? The <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explains the federal program. It allows refinancing up to 90 percent of the as-improved value for a legal suite.</p>
 
 <h2>Manufactured homes on leased pads</h2>
-<p>Langley has a real leasehold market, and it is not in condos or towers. It is in manufactured home parks. In these parks you buy the home and lease the pad it sits on. MLS® listings for homes in Cedar Creek Estates in Brookswood, which has about 100 homes, show the tenure as "leasehold not prepaid, non-strata." Other parks in the Township include Langley Grove Estates, Fernridge Park, Pioneer Park and Pineridge. Most of what we found is in the Township, not the City. (Realtor.ca MLS® listings, read October 2026).</p>
-<p>A lease you pay monthly, with no prepaid term, works differently from a home you own outright. Lenders vary a great deal on this kind of property. Some will not lend on it at all. Others want a larger down payment or a shorter amortization. The appraisal can also be harder, because there are fewer sales to compare. I check the park, the lease terms and the age of the home before you make an offer, so the financing condition is realistic. Our page on <a href="/mobile-home-mortgages-bc/">mobile and manufactured home mortgages</a> covers the basics.</p>
+<p>Langley has a real leasehold market, and it is not in condos or towers. It is in manufactured home parks. In these parks you buy the home and lease the pad it sits on. MLS® listings for homes in Cedar Creek Estates in Brookswood, which has about 100 homes, show the tenure as "leasehold not prepaid, non-strata." Other parks in the Township include Langley Grove Estates, Fernridge Park, Pioneer Park and Pineridge. Most of what I found is in the Township, not the City. (Realtor.ca MLS® listings, read October 2026).</p>
+<p>A lease you pay monthly, with no prepaid term, works differently from a home you own outright. Lenders vary a great deal on this kind of property. Some will not lend on it at all. Others want a larger down payment or a shorter amortization. The appraisal can also be harder, because there are fewer sales to compare. I check the park, the lease terms and the age of the home before you make an offer, so the financing condition is realistic. My page on <a href="/mobile-home-mortgages-bc/">mobile and manufactured home mortgages</a> covers the basics.</p>
 
 <h2>Acreage, ALR and rural Langley</h2>
 <p>South and east Langley include a lot of land inside the Agricultural Land Reserve. Acreage financing is its own skill. Here are a few things to know before you fall in love with a property.</p>
@@ -67,13 +67,13 @@ ${censusTable("langley")}
 <h2>Working with me from Langley</h2>
 <p>The process is the same as for any client. A 15-minute call sets the goals and the timeline.</p>
 <p>I read your file the way an underwriter does. That's what I did for five years before becoming a broker. You get a written Lender Comparison Report of real options. After funding, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> keeps the mortgage under review, with a renewal plan six months out.</p>
-<p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing. Fees apply only on some B-lender and private files, with written disclosure first.</p>
+<p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing. Fees apply only on some B-lender, private and commercial files, with written disclosure first.</p>
 <p>The <a href="/mortgage-rates-bc/">BC rates hub</a> explains how a rate is set and what to compare beyond it. The <a href="/mortgage-calculators/">calculators</a> let you test a payment, affordability with a suite and your cash to close.</p>
 
 ${cityFacts("langley")}
 ${callout("Nearby", `<p>I also serve <a href="/mortgage-broker-surrey/">Surrey</a>, where my office is. I serve <a href="/mortgage-broker-abbotsford/">Abbotsford</a> and the rest of the Fraser Valley too. The Google Business Profile for Resvick Mortgages shows the Surrey office and the BC-wide service area. A review from a Langley client helps the next one find me.</p>`)}
 
-<p>Manufactured homes on leased pads are only one kind of leasehold. See our pages on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> and <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> if the land under a home is leased.</p><p>If you own a business in Langley and want to buy its premises, I also arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a> as well.</p>
+<p>Manufactured homes on leased pads are only one kind of leasehold. See my pages on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> and <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> if the land under a home is leased.</p><p>If you own a business in Langley and want to buy its premises, I also arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a> as well.</p>
 
 
 ${cta({ title: "Buying in Willoughby, renewing in Walnut Grove, or financing an acreage?", text: "Book a 15-minute call. You'll leave knowing what's realistic for the property you want and what to do first." })}

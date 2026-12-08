@@ -42,7 +42,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 <li><strong>Fee-for-service or independent contractor.</strong> You bill the province or patients directly. Again, the lender looks at your tax returns, not a single month's deposits.</li>
 <li><strong>Mix of the above.</strong> Many people hold a part-time hospital role and a clinic contract. Each income stream is documented and added up. Some lenders count all of it. Others count only the salaried part until the rest has a track record.</li>
 </ul>
-<p>If you recently moved from employee to contractor, read our page on the <a href="/newly-self-employed-mortgage/">newly self-employed</a>. A short history is not the end of the road. It just changes which lenders fit.</p>
+<p>If you recently moved from employee to contractor, read my page on the <a href="/newly-self-employed-mortgage/">newly self-employed</a>. A short history is not the end of the road. It just changes which lenders fit.</p>
 
 <h2>Professional corporations: salary, dividends and what lenders see</h2>
 <p>Many physicians and dentists practise through a corporation. In BC, a corporation that provides health services through a regulated licensee must hold a permit from the profession's regulatory college. The College of Physicians and Surgeons of BC publishes its own steps for this. Your accountant and your college decide how your corporation must be set up. A mortgage broker doesn't.</p>
@@ -117,7 +117,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 </ol>
 
 <h2>What it costs</h2>
-<p>For most health professionals buying a home, the mortgage comes from a mainstream A lender. On those mortgages the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender and private files, and they are disclosed in writing on BCFSA Form 1A before you commit. Commercial files are different, as noted above. You can read more in <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
+<p>For most health professionals buying a home, the mortgage comes from a mainstream A lender. On those mortgages the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files, and they are disclosed in writing on BCFSA Form 1A before you commit. Commercial files are different, as noted above. You can read more in <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
 
 ${callout("Bring these to the first call", "<p>Have a rough idea of your pay or your contract, your student loan and line of credit balances, and your target move date. If you have a corporation, bring last year's financial statements and your accountant's name. That is enough for me to give you a clear first read.</p>")}
 

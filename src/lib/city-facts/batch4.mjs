@@ -95,7 +95,7 @@ export default {
       { n: "Crown Isle", d: "A planned golf community with detached homes, patio homes and condominiums." }
     ],
     mix: "The 2021 Census shows 71 percent of Courtenay homes were owned. Half of its homes were single-detached. In Comox, the 2021 Census shows 77 percent were owned. About 66 percent of Comox homes were single-detached.",
-    land: "K'ómoks First Nation members voted in March 2025 to ratify a treaty. We did not find homes for sale on leased K'ómoks land. If a home sits on First Nation land, ask the lender early how it treats that type of land title.",
+    land: "K'ómoks First Nation members voted in March 2025 to ratify a treaty. I didn't find homes for sale on leased K'ómoks land. If a home sits on First Nation land, ask the lender early how it treats that type of land title.",
     feature: "The City says an unauthorized secondary suite should not be rented out until its building permit is finalized. That matters when a buyer plans to count suite rent as income.",
     src: [
       ["City of Courtenay short-term rentals", "http://www.courtenay.ca/services/bylaws/find-bylaw/short-term-rentals"],

@@ -15,7 +15,7 @@ ${short({ answer: "Most Vancouver mortgages are condo or townhouse mortgages, so
 <p>I serve Vancouver from my office in Surrey, by phone, video and secure document upload. There is no Vancouver branch, and you never need to visit an office. Every step happens online, from the first call to the signed commitment. Your lawyer or notary handles the signing where you live.</p>
 
 <h2>Incomes in Vancouver</h2>
-<p>The 2021 Census puts Vancouver's median household income at $82,000 for 2020. About 17.7 percent of the city's workers were self-employed, which is one of the higher shares in Metro Vancouver. The three biggest industries were professional, scientific and technical services, health care, and retail. (Statistics Canada, 2021 Census Profile, read October 2026). Consultants, designers and small business owners are a large part of the city. If you work for yourself, lenders usually ask for two years of tax returns and notices of assessment. Our page on the <a href="/self-employed-mortgage-bc/">self-employed mortgage</a> shows how that income is counted.</p>
+<p>The 2021 Census puts Vancouver's median household income at $82,000 for 2020. About 17.7 percent of the city's workers were self-employed, which is one of the higher shares in Metro Vancouver. The three biggest industries were professional, scientific and technical services, health care, and retail. (Statistics Canada, 2021 Census Profile, read October 2026). Consultants, designers and small business owners are a large part of the city. If you work for yourself, lenders usually ask for two years of tax returns and notices of assessment. My page on the <a href="/self-employed-mortgage-bc/">self-employed mortgage</a> shows how that income is counted.</p>
 ${censusTable("vancouver")}
 
 <h2>How lenders read a Vancouver strata purchase</h2>
@@ -25,7 +25,7 @@ ${censusTable("vancouver")}
 <p>Three Vancouver points come up often.</p>
 <ul>
 <li><strong>Strata fees count against you.</strong> Lenders add part of the monthly fee, commonly half, to your housing costs. A high-fee building lowers what you qualify for. That's why two units at the same price can get different approvals.</li>
-<li><strong>Leasehold and co-op units are a smaller market.</strong> Some land, including parts of the waterfront and the area near the university, is leasehold, not freehold. Fewer lenders finance leasehold, and the years left on the lease matter. Co-op housing is financed differently again. Know what you're buying before you write an offer. Our page on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> explains what lenders ask.</li>
+<li><strong>Leasehold and co-op units are a smaller market.</strong> Some land, including parts of the waterfront and the area near the university, is leasehold, not freehold. Fewer lenders finance leasehold, and the years left on the lease matter. Co-op housing is financed differently again. Know what you're buying before you write an offer. My page on <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> explains what lenders ask.</li>
 <li><strong>Presales are financed at completion.</strong> Vancouver has a steady presale market. Your mortgage is approved near the completion date, not when you sign. That can be years after the deposit. The <a href="/presale-mortgages-bc/">presale mortgages guide</a> explains the timing and the deposit rules.</li>
 </ul>
 
@@ -65,7 +65,7 @@ ${censusTable("vancouver")}
 <li><strong>A written Lender Comparison Report.</strong> Real lender options side by side: rate, term, penalty method, prepayment room and portability. The choice is yours, and you make it with the facts in front of you.</li>
 <li><strong>Aftercare.</strong> After funding, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> keeps your mortgage under review. You'll hear from me about six months before your renewal.</li>
 </ol>
-<p>With a mainstream lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender and private files. BC rules require written disclosure before you commit. The <a href="/how-mortgage-brokers-get-paid/">page on how brokers are paid</a> explains it fully.</p>
+<p>With a mainstream lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender, private and commercial files. BC rules require written disclosure before you commit. The <a href="/how-mortgage-brokers-get-paid/">page on how brokers are paid</a> explains it fully.</p>
 
 <h2>Run the numbers before you view</h2>
 <p>The <a href="/mortgage-calculators/">calculators</a> answer the questions Vancouver buyers ask first. What's the payment with the CMHC premium included? How much can an income carry once strata fees are added? What cash do you need on completion, with property transfer tax? Every result shows right away, with no email needed.</p>

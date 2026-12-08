@@ -45,7 +45,7 @@ ${callout("Consolidating debt: the question the payment hides", "<p>Rolling $40,
 
 <h2>What the check can't do</h2>
 <p>It can't value your home. It works from your estimate, which is why the result says "your estimate" next to it. It can't calculate your actual penalty, because your lender chooses the method. And it can't tell you whether a specific lender will approve a specific purpose. Some lenders restrict what they'll lend for, and that's a conversation. What it can do is tell you, in two minutes, whether you're having the right conversation at all.</p>
-<p>On fees: on a mortgage placed with a mainstream (A) lender, the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender and private-lender files. BC rules say you see the disclosure in writing first. If the check suggests your file points that way, it will say so.</p>
+<p>On fees: on a mortgage placed with a mainstream (A) lender, the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files. BC rules say you see the disclosure in writing first. If the check suggests your file points that way, it will say so.</p>
 <p>The <a href="/refinance-mortgage-bc/">refinancing guide</a> is the long version of everything here. The <a href="/mortgage-check/">two-question router</a> is there if this wasn't your check. And the <a href="/contact/">contact page</a> is there if you'd rather talk.</p>
 
 ${cta({ title: "Equity there, but the penalty's the question?", text: "Fifteen minutes with your lender's penalty figure in hand is usually enough to settle it either way." })}

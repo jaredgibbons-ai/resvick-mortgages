@@ -76,7 +76,7 @@ ${TOOLS["sale-proceeds"]()}
 <h2>One engine behind every tool</h2>
 <p>All of the calculators use the same math core, so a payment in one tool matches the payment in every other. That is on purpose. If one tool used a slightly different formula, the results would disagree. You would not know which to trust.</p>
 <p>The engine follows Canadian rules. Fixed-rate mortgages compound semi-annually, as federal law requires. That is why a 5.00% fixed mortgage costs slightly less than 5.00% compounded monthly would. Accelerated bi-weekly and accelerated weekly payments are the monthly payment divided by two or by four, which is how lenders define them. Rounding is to the nearest cent.</p>
-<p>We checked the results against a second, separate calculation of the same formulas. That includes the edge cases where rules change, such as a price of exactly $500,000 or $1,500,000.</p>
+<p>I checked the results against a second, separate calculation of the same formulas. That includes the edge cases where rules change, such as a price of exactly $500,000 or $1,500,000.</p>
 
 <h2>Worked examples you can reproduce</h2>
 <p>These examples are illustrative. The rates are chosen for the example and are not quotes or predictions. Type the same figures into the tools above and you will see the same results.</p>

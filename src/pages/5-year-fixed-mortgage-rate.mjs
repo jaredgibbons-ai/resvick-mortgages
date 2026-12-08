@@ -49,7 +49,7 @@ ${callout("What the rate table doesn't tell you", "<p>A 5-year fixed rate is eas
 
 <h2>How a broker approaches the 5-year question</h2>
 <p>I work with Xeva Mortgage. I compare lenders on more than the rate. For a five-year fixed, I ask each lender a few questions. How is the penalty worked out? What are the prepayment privileges? Can the mortgage be ported? What happens at renewal?</p>
-<p>Every client gets the results as a written <a href="/lender-comparison-report/">Lender Comparison Report</a>. On a mortgage with a mainstream (A) lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender and private files, with written disclosure first.</p>
+<p>Every client gets the results as a written <a href="/lender-comparison-report/">Lender Comparison Report</a>. On a mortgage with a mainstream (A) lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender, private and commercial files, with written disclosure first.</p>
 <p>Want to see how a 5-year fixed stacks up against your other options? The rates hub at <a href="/mortgage-rates-bc/">mortgage rates in BC</a> lays out the whole picture. The best next step is a short chat about your own plans.</p>
 
 <p class="small">Sources: Office of the Superintendent of Financial Institutions (OSFI), Minimum qualifying rate for uninsured mortgages, read November 2026. Rates on this page are illustrative, not quotes.</p>

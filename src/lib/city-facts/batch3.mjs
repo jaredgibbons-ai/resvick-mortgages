@@ -134,7 +134,7 @@ export default {
       { n: "Hospital Hill", d: "Large and small family homes with views, near the Smoke Bluffs climbing area." }
     ],
     mix: "The District's 2018 housing needs report uses 2016 Census data. It shows about 73 percent of households owned and 27 percent rented. About half of homes were detached houses.",
-    land: "The District's official community plan maps show Squamish Nation reserve lands within and beside the community. We did not confirm any for-sale leasehold homes. If a property may be on reserve land, confirm its land status early.",
+    land: "The District's official community plan maps show Squamish Nation reserve lands within and beside the community. I couldn't confirm any for-sale leasehold homes. If a property may be on reserve land, confirm its land status early.",
     feature: "Lots once zoned for one home plus a suite can now hold up to four homes in the R-1 zone. This depends on site conditions. That changes what a standard lot may be used for. Confirm zoning with the District.",
     src: [
       ["District of Squamish, Short-term rentals", "https://squamish.ca/home-and-property/bylaws-and-guidelines/short-term-rentals/"],

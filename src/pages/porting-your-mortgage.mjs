@@ -66,7 +66,7 @@ ${short({ answer: "Porting moves your mortgage, rate and remaining term to your 
 <li><strong>Closing dates set to the port window,</strong> with a bridge arranged if the purchase closes first.</li>
 <li><strong>Port, blend or break,</strong> shown side by side in a written Lender Comparison Report, with the costs of each.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. That includes arranging a port with your existing lender. Fees only come up on some B-lender and private files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. That includes arranging a port with your existing lender. Fees only come up on some B-lender, private and commercial files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 ${callout("Ask about the port before the penalty", "<p>Lenders will quote the penalty readily and mention the port only if you ask. If you're selling with time left on a fixed term, first ask whether the mortgage is portable and what the window is. Then ask whether you still qualify. I answer both before you list.</p>")}
 

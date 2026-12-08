@@ -28,7 +28,7 @@ ${ratesStrip()}
 
 <h3>Townhouses and strata homes</h3>
 <p>For a townhouse or condo, the lender looks at the whole building as well as you. It reads the strata minutes, the budget, the reserve fund and any planned levies. A weak building can sink a strong buyer.</p>
-<p>Ask your realtor for the strata documents early, and send them to me before the subject-removal date. The <a href="/condo-and-townhouse-mortgages/">condo and townhouse mortgage page</a> lists what lenders check and why.</p>
+<p>Ask your REALTOR® for the strata documents early, and send them to me before the subject-removal date. The <a href="/condo-and-townhouse-mortgages/">condo and townhouse mortgage page</a> lists what lenders check and why.</p>
 
 <h2>Incomes in Langford</h2>
 <p>Langford's median household income was $93,000 for 2020. About 13.1 percent of workers were self-employed. Public administration was the largest industry, narrowly ahead of health care and retail. (Statistics Canada, 2021 Census Profile, read October 2026). Public administration covers federal, provincial and local government jobs, which tend to bring pay that is steady and easy to document. Lenders vary on how they treat a posting or a new employer, so share your start date and employer details at the beginning of the file.</p>
@@ -51,7 +51,7 @@ ${censusTable("langford")}
 <ol>
 <li><strong>Starts with the home.</strong> New build, strata, suite or acreage each point to different lenders, so I sort that out before any application goes in.</li>
 <li><strong>Puts the options on paper.</strong> You receive a <a href="/lender-comparison-report/">Lender Comparison Report</a> with rate, term, penalty method, prepayment room and portability for each lender.</li>
-<li><strong>Works alongside your realtor and lawyer.</strong> Documents travel by secure link. Dates and conditions are shared with the people who need them.</li>
+<li><strong>Works alongside your REALTOR® and lawyer.</strong> Documents travel by secure link. Dates and conditions are shared with the people who need them.</li>
 <li><strong>Keeps going after the keys.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> I review the mortgage every year and reach out before the term ends.</li>
 </ol>
 

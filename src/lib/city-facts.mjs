@@ -40,7 +40,7 @@ function svtLine(k) {
   let t = "";
   if (yes.length) t += `${list(yes)} ${yes.length > 1 ? "are" : "is"} in the Province's Speculation and Vacancy Tax zone, an empty-home tax. Owners file a yearly form. Owners who live in the home are generally exempt. `;
   if (no.length) t += `${list(no)} ${no.length > 1 ? "are" : "is"} not in the Province's empty-home tax zone. `;
-  if (k === "vancouver") t += " The City of Vancouver also has its own Empty Homes Tax. Owners declare each property's status every year. The City sends the steps with the tax notice.";
+  if (k === "vancouver") t += "The City of Vancouver also has its own Empty Homes Tax. Owners declare each property's status every year. The City sends the steps with the tax notice.";
   return t.trim();
 }
 

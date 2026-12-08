@@ -44,7 +44,7 @@ ${cta({ title: "Start with the first conversation", text: "Aftercare begins when
 <p>My program is built around that gap. About six months before your mortgage matures, I reach out. That leaves time to look at the market, check your options and decide without being rushed.</p>
 <p>Around the 120-day mark, when rate holds open up, the options get laid out side by side. You can get a written comparison too: see <a href="/lender-comparison-report/">the Lender Comparison Report</a>.</p>
 <p>The <a href="/mortgage-renewal-bc/">mortgage renewal guide</a> covers everything you can do at renewal, including switching lenders. The page on <a href="/early-mortgage-renewal/">early mortgage renewal</a> covers renewing before your maturity date.</p>
-<p>This matters more right now than usual. Bank of Canada research (2025) found that most outstanding mortgages in Canada renew in 2025 and 2026. A majority of those renewers face higher payments. Someone with a plan months ahead is far better off than someone who starts when the letter arrives.</p>
+<p>Renewals have been a big deal lately. Bank of Canada research (2025) found that most outstanding mortgages in Canada were due to renew in 2025 and 2026. A majority of those renewers faced higher payments. Someone with a plan months ahead is far better off than someone who starts when the letter arrives.</p>
 
 <h2>Who the program is for</h2>
 <p>It's for anyone who wants their mortgage looked after. A few situations get the most out of it.</p>

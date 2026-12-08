@@ -36,7 +36,7 @@ ${ratesStrip()}
 <p>The decisions that matter are about term, penalty and portability, not qualifying. Those are the terms I compare in every Lender Comparison Report.</p>
 
 <h2>Incomes in Kamloops</h2>
-<p>Kamloops had a median household income of $88,000 for 2020. About 12.0 percent of workers were self-employed, a lower share than in most cities we cover. Health care was the biggest industry, followed by retail and construction. (Statistics Canada, 2021 Census Profile, read October 2026). The low self-employed share points to a wage economy built on hospitals, stores and trades employers. Salaried files are the most common. For these, lenders usually want a recent pay stub, a job letter and your tax slip.</p>
+<p>Kamloops had a median household income of $88,000 for 2020. About 12.0 percent of workers were self-employed, a lower share than in most cities I cover. Health care was the biggest industry, followed by retail and construction. (Statistics Canada, 2021 Census Profile, read October 2026). The low self-employed share points to a wage economy built on hospitals, stores and trades employers. Salaried files are the most common. For these, lenders usually want a recent pay stub, a job letter and your tax slip.</p>
 ${censusTable("kamloops")}
 
 <h2>Kamloops housing and what lenders notice</h2>
@@ -50,11 +50,11 @@ ${censusTable("kamloops")}
 <ol>
 <li><strong>Reads the income like an underwriter.</strong> Before anything is sent, I work out which lender's policy suits your income documents. I also work out what that lender will ask for, so the questions are answered in advance.</li>
 <li><strong>Compares lenders in writing.</strong> You get a <a href="/lender-comparison-report/">Lender Comparison Report</a>: rate, term, penalty method, prepayment privileges and portability, side by side. Portability matters if work may move you.</li>
-<li><strong>Runs the file to funding.</strong> You get secure document links, a Kamloops appraiser, your choice of local lawyer or notary, and updates at every step. Your realtor and lawyer hear from me directly.</li>
+<li><strong>Runs the file to funding.</strong> You get secure document links, a Kamloops appraiser, your choice of local lawyer or notary, and updates at every step. Your REALTOR® and lawyer hear from me directly.</li>
 <li><strong>Stays on it afterwards.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means an annual review and contact about six months before your maturity date. So a renewal is compared, not signed by default.</li>
 </ol>
 
-${callout("What you pay", "<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on certain B-lender and private files. In BC, they must be disclosed in writing on BCFSA's Form 1A before you commit. Contract and self-employed files sometimes need those lenders. If yours does, you'll know the cost before you decide.</p>")}
+${callout("What you pay", "<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on certain B-lender, private and commercial files. In BC, they must be disclosed in writing on BCFSA's Form 1A before you commit. Contract and self-employed files sometimes need those lenders. If yours does, you'll know the cost before you decide.</p>")}
 
 <h2>Buying, renewing and refinancing in Kamloops</h2>
 <p><strong>First-time buyers</strong> in Kamloops can use the same provincial and federal programs as anywhere in BC. That means the property transfer tax exemption, the First Home Savings Account, the Home Buyers' Plan and the GST rebate on new homes.</p>

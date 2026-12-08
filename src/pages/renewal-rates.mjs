@@ -14,7 +14,7 @@ ${ratesStrip()}
 <h2>Why switch offers can differ from your bank's letter</h2>
 <p>Lenders compete hardest for new customers, and a switch is a new customer. Your current lender already has your mortgage. So it has less reason to sharpen its offer. Its opening letter is a starting position, not a best price.</p>
 <p>That's why the <a href="/mortgage-renewal-bc/">mortgage renewal guide</a> says to treat the letter as an opening offer. It doesn't mean your lender will never improve it. It means you won't know until you ask. And you're in a stronger spot to ask when you have another offer in hand.</p>
-<p>The Bank of Canada's analysis shows why this matters now. Bank of Canada (2025) estimates that about 60 percent of outstanding mortgages renew across 2025 and 2026. About 60 percent of those renewing face a higher payment. The average payment increase is about 10 percent for 2025 renewals and about 6 percent for 2026 renewals, compared with December 2024.</p>
+<p>The Bank of Canada's analysis shows why this matters. Bank of Canada (2025) estimated that about 60 percent of outstanding mortgages were due to renew across 2025 and 2026. About 60 percent of those renewing faced a higher payment. The average payment increase was about 10 percent for 2025 renewals and about 6 percent for 2026 renewals, compared with December 2024.</p>
 <p>For people renewing a five-year fixed mortgage, the average increase is roughly 15 to 20 percent. Variable-rate borrowers are expected to see an average decrease of roughly 5 to 7 percent. Your own result depends on the rate you had and the term you choose. Check it with your own figures.</p>
 
 <h2>Insured switches and pricing</h2>

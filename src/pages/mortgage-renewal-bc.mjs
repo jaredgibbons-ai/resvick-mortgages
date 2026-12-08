@@ -9,8 +9,8 @@ ${short({ answer: "Your renewal letter is your lender's first offer, not your on
 
 <h2>Why so many people are renewing at once</h2>
 <p>Most Canadian mortgages have terms of five years or less. So they come up for renewal fairly often. Right now, an unusually large crowd is renewing at the same time.</p>
-<p>Research from the Bank of Canada (2025, Staff Analytical Note 2025-21) looked at this. It estimated that about 60 percent of all outstanding mortgages renew in 2025 or 2026. About 60 percent of those borrowers face a higher payment.</p>
-<p>The same research found the average payment is about 10 percent higher for 2025 renewers. For 2026 renewers, it's about 6 percent higher. Both are compared with December 2024.</p>
+<p>Research from the Bank of Canada (2025, Staff Analytical Note 2025-21) looked at this. It estimated that about 60 percent of all outstanding mortgages were due to renew in 2025 or 2026. About 60 percent of those borrowers faced a higher payment.</p>
+<p>The same research found the average payment was about 10 percent higher for 2025 renewers. For 2026 renewers, it was about 6 percent higher. Both are compared with December 2024.</p>
 <p>But averages hide a wide range. People leaving a five-year fixed rate faced increases of roughly 15 to 20 percent. People with variable-rate mortgages were expected to see payments fall by about 5 to 7 percent. Your own change depends on your rate now, the rate you're offered and how much of the balance is left.</p>
 <p>Here's an example to make it real. It's not a forecast. A $400,000 balance with 22 years of amortization left costs $1,872.51 a month at 2.00 percent. Renew at 4.50 percent on the same balance and amortization, and it's $2,380.38. That's about 27 percent more. If the number on your letter looks anything like that, keep reading.</p>
 
@@ -68,7 +68,7 @@ ${cta({ title: "Four months out? That's the moment.", text: "Book a 15-minute ca
 <li>A call about six months before your term ends, so there's time to compare.</li>
 </ul>
 <p>Is your mortgage with a bank or another broker? You can still use the free reminder. You can also <a href="/contact/">contact me</a> any time to talk through your options.</p>
-<p>And since it comes up, here's how fees work. With a mainstream (A) lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender and private-lender files. BC rules require written disclosure before you commit.</p>
+<p>And since it comes up, here's how fees work. With a mainstream (A) lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender, private and commercial files. BC rules require written disclosure before you commit.</p>
 
 ${callout("Illustrative figures", "<p>The payment and interest examples on this page use sample balances and rates to make a point. They aren't quotes. Your lender's figures, and the rates available to you on the day, will differ.</p>")}
 
@@ -86,6 +86,6 @@ export default {
     { q: "When should I start shopping for my renewal?", a: "About four months, or 120 days, before maturity. Most lenders will hold a rate for roughly that long, while the renewal statement itself may arrive only 21 days or so before the term ends. Starting at 120 days leaves time to compare, negotiate and, if needed, switch." },
     { q: "Will I need to pass the stress test to switch lenders?", a: "Often not on a straight switch. Since late 2024, uninsured straight switches between federally regulated lenders do not need the stress test if the amount and amortization stay the same. You may not need to re-pass it, but the new lender still checks credit, income and property." },
     { q: "What happens if I do nothing at renewal?", a: "If the maturity date passes with nothing signed, the mortgage typically rolls into an open term at a rate that's usually much higher than a negotiated one. It's avoidable. Read the letter, note the deadline and respond before it, or set a renewal reminder well ahead of time." },
-    { q: "Does a broker charge me for a renewal?", a: "On a mortgage placed with a mainstream A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on certain B-lender and private-lender files, with written disclosure first. I explain how this works on my page about how brokers get paid." }
+    { q: "Does a broker charge me for a renewal?", a: "On a mortgage placed with a mainstream A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on certain B-lender, private and commercial files, with written disclosure first. I explain how this works on my page about how brokers get paid." }
   ]
 };

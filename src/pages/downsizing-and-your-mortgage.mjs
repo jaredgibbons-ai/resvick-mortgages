@@ -51,7 +51,7 @@ ${short({
 <p>The <a href="/second-mortgage-bc/">second mortgage page</a> describes another route some downsizers consider. It is usually a short-term bridge, not a long-term plan.</p>
 
 <h2>Strata and the next home</h2>
-<p>Downsizing often means a first strata property. Lenders look at the strata documents. Some will decline a building with a large special levy pending, a thin contingency reserve or a leaky-condo history. Your realtor and lawyer review the documents. Your broker makes sure the lender's requirements are met before the subject-removal date.</p>
+<p>Downsizing often means a first strata property. Lenders look at the strata documents. Some will decline a building with a large special levy pending, a thin contingency reserve or a leaky-condo history. Your REALTOR® and lawyer review the documents. Your broker makes sure the lender's requirements are met before the subject-removal date.</p>
 <p>Strata fees also count in your qualifying ratios. Many lenders count about half of the fee. That can matter on a fixed income.</p>
 
 <h2>My process for a downsize</h2>
@@ -62,7 +62,7 @@ ${short({
 <li><strong>Mortgage-free or a small mortgage</strong>, laid out side by side in a written Lender Comparison Report, with the costs of each.</li>
 <li><strong>Aftercare.</strong> After the move, the <a href="/mortgage-aftercare-program/">aftercare program</a> reviews the mortgage each year, if there is one. That matters more as your income changes in retirement.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 <h2>The traps</h2>
 <ul>

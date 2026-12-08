@@ -25,7 +25,7 @@ ${short({ answer: "Military pay is some of the cleanest income a lender sees. Ba
 <li><strong>Pre-approval before house-hunting leave.</strong> A real <a href="/mortgage-pre-approval-bc/">pre-approval</a> means your documents were reviewed. You can write an offer on a short visit with confidence. A rate quote isn't the same thing.</li>
 <li><strong>A rate hold that matches the timeline.</strong> Lenders commonly hold a rate for 90 to 120 days. The <a href="/mortgage-rate-hold/">rate hold page</a> explains what a hold does and doesn't cover. If your report date is further out, I time the application so the hold covers closing.</li>
 <li><strong>Bridging the gap between two closings.</strong> Say the new home closes before the old one sells. <a href="/bridge-financing/">Bridge financing</a> covers the down payment for a short time, usually only once the sale is firm. The lender on your new mortgage provides it. It carries interest and a fee, and it's short by design.</li>
-<li><strong>Closing from a distance.</strong> In most cases you can sign remotely with a BC lawyer or notary. I keep the lawyer, lender and realtor in step, so you hit a closing date set by a posting message.</li>
+<li><strong>Closing from a distance.</strong> In most cases you can sign remotely with a BC lawyer or notary. I keep the lawyer, lender and REALTOR® in step, so you hit a closing date set by a posting message.</li>
 </ol>
 
 <h2>Documents specific to your file</h2>
@@ -53,7 +53,7 @@ ${short({ answer: "Military pay is some of the cleanest income a lender sees. Ba
 </ul>
 
 <h2>Rates and the cost of the service</h2>
-<p>Your rate depends on your down payment, credit, property and lender. Military and pension income almost always lands with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender and private files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>Your rate depends on your down payment, credit, property and lender. Military and pension income almost always lands with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
 <p>There's no government-backed military mortgage program in Canada, nothing like the US VA loan. A few lenders offer affinity packages for the defence community, so it's worth asking. The real edge is a lender that reads your income correctly, and a file timed to your posting.</p>
 
 ${callout("Serving clients anywhere in BC", "<p>Postings land people in Esquimalt, Comox, Chilliwack and everywhere in between. I work online and by phone from my Surrey office. The process is the same on Vancouver Island, in the Fraser Valley or in the Interior. It doesn't matter if you call from your current base or from a hotel on house-hunting leave.</p>")}

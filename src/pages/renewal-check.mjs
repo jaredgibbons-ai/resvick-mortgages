@@ -28,7 +28,7 @@ ${short({ answer: "This check scores how ready you are to shop your renewal, and
 ${callout("The auto-renewal trap", "<p>If a term reaches maturity without a signed renewal, it commonly rolls into an open term. That rate is usually much higher than a negotiated one. It's how the contract works, not a penalty, and the only cure is starting early. The <a href=\"/mortgage-renewal-letter-explained/\">renewal letter guide</a> shows what to look for on the letter itself.</p>")}
 
 <h2>What I do with the written version</h2>
-<p>I read your answers and does what I do for every client at renewal. I work backwards from your maturity date.</p>
+<p>I read your answers and do what I do for every client at renewal. I work backwards from your maturity date.</p>
 <p>The written version tells you what to ask your current lender. It explains what a switch would involve for someone like you. It covers what the stress-test exemption does and doesn't cover for you. And it flags anything in your answers that might make a new lender hesitate.</p>
 <p>Maybe you've been with the same lender for years, and nobody has looked at the mortgage in between. Then it's worth knowing my <a href="/mortgage-aftercare-program/">aftercare program</a> exists so that doesn't happen again.</p>
 <p>If you asked for a call, I'll suggest a time. If you'd like me to compare real options, every client gets a written Lender Comparison Report before deciding. It puts rate, term, penalties, prepayment and portability side by side. The <a href="/mortgage-renewal-bc/">renewal guide</a> explains how that fits into the timeline.</p>
@@ -36,7 +36,7 @@ ${callout("The auto-renewal trap", "<p>If a term reaches maturity without a sign
 <h2>What the check can't do</h2>
 <p>It can't see your renewal letter. If you have one, keep it handy. The written version is better when I can see the actual offer.</p>
 <p>It can't know your lender's penalty method if you're thinking of leaving early. And it can't tell you what rate you'd get. Nobody can without seeing your file. That's why this site doesn't print rates in its articles.</p>
-<p>About fees. On a mortgage placed with a mainstream (A) lender, the lender pays the broker and you pay nothing for the service, including at a switch. Fees only come up on certain B-lender and private-lender files, with written disclosure first.</p>
+<p>About fees. On a mortgage placed with a mainstream (A) lender, the lender pays the broker and you pay nothing for the service, including at a switch. Fees only come up on certain B-lender, private and commercial files, with written disclosure first.</p>
 <p>Not sure this is your check? The <a href="/mortgage-check/">two-question router</a> will sort it. The <a href="/mortgage-calculators/">renewal calculator</a> lets you run stay-versus-switch numbers yourself. And the <a href="/contact/">contact page</a> is there if you'd rather just talk.</p>
 
 ${cta({ title: "Maturity date in the next year?", text: "Book the 15-minute call now, not at 110 days. The earlier the conversation, the more options are still open." })}

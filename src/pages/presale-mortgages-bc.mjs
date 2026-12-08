@@ -56,7 +56,7 @@ ${cta({ title: "Signed a presale, or thinking about one?", text: "I'll review th
 </ul>
 <p>If any of these might touch you, raise it with your lawyer and accountant before you sign, not after.</p>
 
-${callout("Fees, and who pays the broker", "<p>Arranging a presale mortgage is ordinary broker work with an unusual timeline. On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees come up only on B-lender and private files, with written disclosure on BCFSA's Form 1A before you commit. <a href=\"/contact/\">Contact me</a> with the project and the completion estimate, and I'll map the dates backward from it.</p>")}
+${callout("Fees, and who pays the broker", "<p>Arranging a presale mortgage is ordinary broker work with an unusual timeline. On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees come up only on B-lender, private and commercial files, with written disclosure on BCFSA's Form 1A before you commit. <a href=\"/contact/\">Contact me</a> with the project and the completion estimate, and I'll map the dates backward from it.</p>")}
 `;
 
 export default {

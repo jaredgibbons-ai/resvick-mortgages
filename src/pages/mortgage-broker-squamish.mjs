@@ -27,7 +27,7 @@ ${ratesStrip()}
 <p>If you drive or ride south for work, a lender will not price the trip. Your own budget should include it. What counts for approval is income, debts, credit and the down payment, supported by a proper <a href="/mortgage-pre-approval-bc/">pre-approval</a> before you make an offer.</p>
 
 <h2>Incomes in Squamish</h2>
-<p>Squamish's median household income was $111,000 for 2020, one of the higher figures among the cities we cover. About 20.7 percent of workers were self-employed. Professional services, construction and retail were almost level as the three largest industries. (Statistics Canada, 2021 Census Profile, read October 2026). A high self-employed share fits a town of contractors, remote workers and outdoor businesses. Lenders will want two years of tax returns, and some will also want to see your business is stable. I can tell you early if your income reads well.</p>
+<p>Squamish's median household income was $111,000 for 2020, one of the higher figures among the cities I cover. About 20.7 percent of workers were self-employed. Professional services, construction and retail were almost level as the three largest industries. (Statistics Canada, 2021 Census Profile, read October 2026). A high self-employed share fits a town of contractors, remote workers and outdoor businesses. Lenders will want two years of tax returns, and some will also want to see your business is stable. I can tell you early if your income reads well.</p>
 ${censusTable("squamish")}
 
 <h2>Suites, coach houses and short-term rentals in Squamish</h2>

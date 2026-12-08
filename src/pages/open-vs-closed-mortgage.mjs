@@ -46,7 +46,7 @@ ${callout("Open, closed and the cost of leaving", "<p>A closed mortgage is only 
 
 <h2>How I help with the choice</h2>
 <p>I start with your timeline. Tell me you might sell in a year, and I'll compare open, short-term and closed options across a wide range of lenders. I'll include the cost of each way out. You'll see the results in the <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
-<p>On a mortgage placed with a mainstream (A) lender, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender and private-lender files, with written disclosure first.</p>
+<p>On a mortgage placed with a mainstream (A) lender, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files, with written disclosure first.</p>
 
 ${cta({ title: "Tell me your timeline", text: "Whether you might sell, refinance or receive a lump sum, a short conversation shows which structure fits and what the exit would cost.", href: "/contact/", label: "Contact me" })}
 `;

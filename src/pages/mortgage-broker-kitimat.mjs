@@ -81,7 +81,7 @@ ${censusTable("kitimat")}
 <p>A small town has few sales each year. That affects the appraisal. An appraiser may have few recent sales of similar homes to compare, and the value can come in below the price you agreed to. Some lenders also limit or price small remote markets in their own way. Lenders vary, so I ask about the property early, before you pay for an inspection or an appraisal.</p>
 <p>Good habits for a small market:</p>
 <ul>
-<li>Ask your realtor for recent sales on the same street, not just in town.</li>
+<li>Ask your REALTOR® for recent sales on the same street, not just in town.</li>
 <li>Keep extra cash in case the appraisal falls short.</li>
 <li>Put the value check in your conditions, not after them.</li>
 </ul>
@@ -131,7 +131,7 @@ export default {
   body,
   schema: [schema],
   faqs: [
-    { q: "Can I buy a home in Kitimat before I move there?", a: "Yes, often. Many people get pre-approved by phone or video, then make an offer when they visit or through a realtor. Lenders look at your job offer, pay and credit, not where you live today. Ask for a closing date that fits your start date and any probation." },
+    { q: "Can I buy a home in Kitimat before I move there?", a: "Yes, often. Many people get pre-approved by phone or video, then make an offer when they visit or through a REALTOR®. Lenders look at your job offer, pay and credit, not where you live today. Ask for a closing date that fits your start date and any probation." },
     { q: "I am moving to Kitimat for a new job. When should I get pre-approved?", a: "As soon as you have a signed offer letter. A pre-approval shows your price range and holds a rate for a set time. Bring the offer, your start date, recent pay stubs and your down payment details. If you are still on probation, tell me early so I can plan around it." },
     { q: "I work on a contract at an LNG site. Can I get a mortgage?", a: "Often yes. Lenders commonly look at whether the contract runs past closing, or whether you have a record of back-to-back contracts in the same trade. A permanent role is simpler. I check your file against lender rules before you apply, so you know where it stands." },
     { q: "Will a lender count my camp pay or living allowance?", a: "Many lenders do not count an allowance as income that can carry a mortgage, and some count only part of it. Base wage is usually counted in full once your job is confirmed. Ask before you assume the allowance helps, and keep the pay stubs that show it." },

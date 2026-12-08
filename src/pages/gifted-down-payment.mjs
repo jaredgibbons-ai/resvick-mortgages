@@ -10,7 +10,7 @@ ${short({
 <h2>How a gifted down payment works</h2>
 <p>Lots of first-time buyers in BC buy with help from family. A parent, grandparent or other close relative gives a lump sum toward the down payment. The lender counts it as your money, as long as it's a true gift.</p>
 <p>The key word is <em>true</em>. Lenders and insurers need to see three things. The money isn't a loan. It comes from an acceptable person. And it can be traced from the giver's account to yours.</p>
-<p>Rules vary by lender and insurer. This guide covers how gifts are usually handled, not one universal standard. Where a detail can change from lender to lender, we say so.</p>
+<p>Rules vary by lender and insurer. This guide covers how gifts are usually handled, not one universal standard. Where a detail can change from lender to lender, I say so.</p>
 <p>Here's the order that keeps a file clean. Decide who is giving. Sign the letter. Move the money with a paper trail. Then tell your broker before you apply, not after.</p>
 
 <h2>Who can give the gift</h2>

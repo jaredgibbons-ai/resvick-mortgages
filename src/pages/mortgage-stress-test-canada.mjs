@@ -78,7 +78,7 @@ ${short({
 <li><strong>A plan to improve it</strong>, if the number is lower than you hoped. That may mean paying a debt, waiting for a bonus to show on a tax return, or choosing a different lender.</li>
 <li><strong>A written comparison.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> sets out the options side by side.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender and private files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
 
 ${callout("The test is about qualifying, not paying", "<p>You will pay your contract rate. The higher rate is used once, at approval. Knowing that takes some of the fear out of the process. It also shows why small changes to your debts can make a large difference.</p>")}
 

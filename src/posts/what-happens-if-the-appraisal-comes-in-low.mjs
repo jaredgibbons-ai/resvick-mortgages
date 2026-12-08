@@ -14,7 +14,7 @@ export default {
 ${short({
   answer: "A lender lends on the lower of the purchase price or the appraised value. If the appraisal is low, the lender bases the mortgage on the lower number. You then cover the gap with cash, a lower price, or another route. What you can do depends on your contract and whether your financing condition is still in place.",
   who: "Buyers with an accepted offer, or about to make one, especially in a fast market.",
-  next: "Ask your realtor to build a financing condition into the offer. Then <a href=\"/contact/\">talk to me</a> early, so there is time to act if the number is low."
+  next: "Ask your REALTOR® to build a financing condition into the offer. Then <a href=\"/contact/\">talk to me</a> early, so there is time to act if the number is low."
 })}
 <h2>What an appraisal is</h2>
 <p>An appraisal is an estimate of what a home is worth. A trained appraiser looks at the home and at recent sales nearby. The lender uses the result to protect itself. If you stop paying, the lender must be able to sell the home for enough to cover the loan.</p>
@@ -44,20 +44,20 @@ ${short({
 <li><strong>Renegotiate the price.</strong> If your financing condition is still in place, you can show the seller the appraisal and ask for a lower price. Some sellers agree. Others do not.</li>
 <li><strong>Bring more cash.</strong> If you have savings, you can cover the gap. Check that this still leaves money for closing costs.</li>
 <li><strong>Try another lender.</strong> A different lender will order its own appraisal. That costs time and sometimes money, and it can give the same answer.</li>
-<li><strong>Walk away.</strong> If your financing condition is still in place, you may be able to end the contract and get your deposit back. Your realtor and lawyer can confirm what your contract allows.</li>
+<li><strong>Walk away.</strong> If your financing condition is still in place, you may be able to end the contract and get your deposit back. Your REALTOR® and lawyer can confirm what your contract allows.</li>
 </ol>
-<p>Your realtor and your lawyer or notary are part of this decision. The <a href="/partners/">partners page</a> explains who does what on the team.</p>
+<p>Your REALTOR® and your lawyer or notary are part of this decision. The <a href="/partners/">partners page</a> explains who does what on the team.</p>
 
 <h2>Why the financing condition matters</h2>
 <p>A financing condition says your purchase depends on getting a mortgage. It has a deadline. While it is in place, a low appraisal gives you room to act.</p>
 <p>Once you remove the condition, the protection is gone. If you remove it before the appraisal, and the value is low, you may have to find the cash or lose your deposit. A deposit can be a lot of money.</p>
-<p>So the order matters. Try to have the appraisal done, or the lender's value confirmed, before you remove conditions. In a busy market, some buyers feel pressure to remove conditions fast. Talk to your broker and realtor before you do. The <a href="/accepted-offer/">accepted offer checklist</a> shows the steps in order.</p>
+<p>So the order matters. Try to have the appraisal done, or the lender's value confirmed, before you remove conditions. In a busy market, some buyers feel pressure to remove conditions fast. Talk to your broker and REALTOR® before you do. The <a href="/accepted-offer/">accepted offer checklist</a> shows the steps in order.</p>
 
 <h2>How to lower the risk before you offer</h2>
 <p>You cannot control an appraisal. You can reduce the surprise.</p>
 <ul>
 <li><strong>Get pre-approved first.</strong> A <a href="/mortgage-pre-approval-bc/">pre-approval</a> shows what you can borrow, though it is not a value check on a home.</li>
-<li><strong>Ask your realtor for recent sales.</strong> If the price is well above what similar homes sold for, expect a risk.</li>
+<li><strong>Ask your REALTOR® for recent sales.</strong> If the price is well above what similar homes sold for, expect a risk.</li>
 <li><strong>Keep a cash cushion.</strong> Even a few thousand dollars of extra room can ease a small gap. The <a href="/down-payment-guide-bc/">down payment guide</a> covers where it can come from.</li>
 <li><strong>Know your limits.</strong> Decide in advance how much extra you could pay, if the appraisal falls short.</li>
 <li><strong>Keep a condition if you can.</strong> Where the market allows, a financing condition is your best protection.</li>
@@ -70,14 +70,14 @@ ${short({
 <p>If you are a first-time buyer, the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> walks through the full path, including where appraisals fit.</p>
 
 <h2>A note on sources</h2>
-<p>This post describes how lenders commonly handle value. Each lender and insurer has its own rules for appraisals and reviews, and they change. Your contract of purchase and sale sets your rights, so ask your realtor and lawyer about your own conditions.</p>
+<p>This post describes how lenders commonly handle value. Each lender and insurer has its own rules for appraisals and reviews, and they change. Your contract of purchase and sale sets your rights, so ask your REALTOR® and lawyer about your own conditions.</p>
 <p>When an appraisal comes in low on one of my files, I start with the steps above: check the comparable sales, ask about a second look, and size the cash gap before your deadline. Call me as soon as the number comes in.</p>
 `,
   faqs: [
     { q: "Who pays for the appraisal?", a: "It depends on the lender. Some lenders pay for it as part of the mortgage, and some pass the cost to the buyer. Ask your broker before you apply, so the cost is not a surprise." },
     { q: "Can I challenge a low appraisal?", a: "Often you can ask the lender to review it. Your broker can send recent sales the appraiser may have missed. A review does not always change the number, and lenders differ in how they handle requests." },
     { q: "Does the seller have to lower the price?", a: "No. The seller agreed to a price in the contract. If your financing condition is still in place, you can ask for a lower price, but the seller can say no. Once conditions are removed, you may owe the full price." },
-    { q: "What if I already removed my conditions?", a: "Then you are likely bound to the contract, and you may have to cover the gap in cash or risk your deposit. Speak to your realtor, your lawyer or notary and your broker right away. Options depend on the exact wording of your contract." },
+    { q: "What if I already removed my conditions?", a: "Then you are likely bound to the contract, and you may have to cover the gap in cash or risk your deposit. Speak to your REALTOR®, your lawyer or notary and your broker right away. Options depend on the exact wording of your contract." },
     { q: "Will a second lender give a different value?", a: "Maybe. A new lender usually orders its own appraisal, which can come back higher, the same or lower. It costs time and sometimes money, and it can put your financing deadline at risk, so ask your broker whether it is worth trying." }
   ]
 };

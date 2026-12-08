@@ -69,7 +69,7 @@ ${cta({ title: "Estimate your room, then talk it through", text: "Run the equity
 <p>None of these is a reason to avoid a HELOC. They're reasons to size it on purpose, use it for something with an exit, and know what the contract lets the lender do.</p>
 
 <h2>What it costs you to arrange one</h2>
-<p>On a line placed with a prime lender, the lender pays the broker. You pay nothing for the arrangement. Broker fees come up only on some B-lender and private files. When they do, BC rules require written disclosure on a Form 1A before you commit.</p>
+<p>On a line placed with a prime lender, the lender pays the broker. You pay nothing for the arrangement. Broker fees come up only on some B-lender, private and commercial files. When they do, BC rules require written disclosure on a Form 1A before you commit.</p>
 <p>Appraisal, registration and discharge costs come from the lender's fee schedule, not the broker's, and they vary by lender. If a HELOC is part of a bigger plan, I can show you the full cost of each route side by side. Or <a href="/contact/">contact me</a> with a question first.</p>
 
 ${callout("A reserve is not a budget", "<p>The best use of a HELOC is often as a reserve you rarely touch. It's there for a real need, drawn and repaid on a schedule you set. The worst use is topping up monthly spending. Decide which one yours is before the lender hands you the limit.</p>")}
@@ -87,6 +87,6 @@ export default {
     { q: "Does a HELOC have to pass the stress test?", a: "Yes, at federally regulated lenders. The line is qualified at the higher of your contract rate plus two percentage points and 5.25 percent, and lenders usually treat the full limit as drawn. An approved line also counts as debt on future applications, even with a zero balance." },
     { q: "Is a HELOC better than refinancing?", a: "For money you may need in stages or as a reserve, a line avoids a penalty on your first mortgage and charges interest only on what you draw. For a single large amount you will carry for years, an amortized refinance at a mortgage rate is usually cheaper and more disciplined. The purpose decides." },
     { q: "Can the lender reduce or freeze my HELOC?", a: "Most agreements allow it under conditions such as a drop in the home's value, a change in your credit or missed payments. It is uncommon for borrowers in good standing, but the clause is in the contract and you should read it before you sign." },
-    { q: "Do I pay a broker fee to arrange a HELOC?", a: "Not on a line placed with a prime lender, where the lender pays the broker. Fees arise only on some B-lender and private files, with written disclosure first. Appraisal, registration and discharge fees are the lender's and vary, so ask for the schedule." }
+    { q: "Do I pay a broker fee to arrange a HELOC?", a: "Not on a line placed with a prime lender, where the lender pays the broker. Fees arise only on some B-lender, private and commercial files, with written disclosure first. Appraisal, registration and discharge fees are the lender's and vary, so ask for the schedule." }
   ]
 };

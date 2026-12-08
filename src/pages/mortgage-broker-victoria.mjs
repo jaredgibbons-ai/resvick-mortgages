@@ -23,7 +23,7 @@ ${ratesStrip()}
 <p>Each kind of income is documented differently. A clean file starts with knowing which papers your income actually needs.</p>
 
 <h2>Incomes in Victoria</h2>
-<p>Victoria's median household income was $67,500 for 2020, one of the lower figures among the cities we cover. About 15.7 percent of workers were self-employed. Health care was the largest industry, then public administration, then professional services. (Statistics Canada, 2021 Census Profile, read October 2026). Government is a major employer in the capital. A permanent public sector job is often easy for a lender to confirm, and a probation period is a common question. Our page on <a href="/mortgages-for-government-and-city-employees/">government and city employee mortgages</a> covers it.</p>
+<p>Victoria's median household income was $67,500 for 2020, one of the lower figures among the cities I cover. About 15.7 percent of workers were self-employed. Health care was the largest industry, then public administration, then professional services. (Statistics Canada, 2021 Census Profile, read October 2026). Government is a major employer in the capital. A permanent public sector job is often easy for a lender to confirm, and a probation period is a common question. My page on <a href="/mortgages-for-government-and-city-employees/">government and city employee mortgages</a> covers it.</p>
 ${censusTable("victoria")}
 
 <h2>Property types that need a careful file</h2>
@@ -56,11 +56,11 @@ ${censusTable("victoria")}
 <li><strong>A 15-minute call.</strong> Phone or video, at a time that suits you. I ask about your goals, numbers and timeline. Then I tell you what's realistic.</li>
 <li><strong>Documents by secure link.</strong> Nothing private goes by email. You upload through a secure link. I review it all the way an underwriter would, before a lender sees it.</li>
 <li><strong>A written Lender Comparison Report.</strong> Real lender options side by side: rate, term, penalty method, prepayment privileges and portability. The <a href="/lender-comparison-report/">report page</a> explains it.</li>
-<li><strong>Approval and signing.</strong> The lender issues the commitment. You sign with a Victoria lawyer or notary you choose. I keep your realtor and lawyer in the loop so dates don't slip.</li>
+<li><strong>Approval and signing.</strong> The lender issues the commitment. You sign with a Victoria lawyer or notary you choose. I keep your REALTOR® and lawyer in the loop so dates don't slip.</li>
 <li><strong>Aftercare.</strong> After funding, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> keeps your mortgage under review. You get a yearly check, rate watching and a call about six months before your term ends.</li>
 </ol>
 
-${callout("What it costs you", "<p>On a mortgage placed with an A lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender and private files. In BC those fees must be shown in writing, on BCFSA's Form 1A, before you commit. I'll tell you which kind of file yours is on the first call.</p>")}
+${callout("What it costs you", "<p>On a mortgage placed with an A lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender, private and commercial files. In BC those fees must be shown in writing, on BCFSA's Form 1A, before you commit. I'll tell you which kind of file yours is on the first call.</p>")}
 
 <h2>Calculators for Victoria buyers and renewers</h2>
 <p>Every tool on this site shows the full result right away. None of them ask for your email. For a Victoria purchase, most people start with three.</p>

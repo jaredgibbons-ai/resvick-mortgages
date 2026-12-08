@@ -51,7 +51,7 @@ ${callout("A preference quiz, not a recommendation", "<p>Your priorities are one
 <h2>What the quiz can't do</h2>
 <p>It can't see your file, so it can't tell you who would approve you. It can't compare actual rates either. This site prints none, and the right rate depends on your situation.</p>
 <p>It also can't account for the lender details that matter most in practice. Think of how a lender works out its penalty, or how it treats your income. For those, you need the comparison report, and that needs a conversation.</p>
-<p>On fees: on a mortgage with a mainstream (A) lender, the lender pays the broker. You pay nothing for the service. Fees only come up on some B-lender and private-lender files, with written disclosure first.</p>
+<p>On fees: on a mortgage with a mainstream (A) lender, the lender pays the broker. You pay nothing for the service. Fees only come up on some B-lender, private and commercial files, with written disclosure first.</p>
 <p>Came here without a situation in mind? The <a href="/mortgage-check/">two-question router</a> will put you in the scored check that fits. The <a href="/mortgage-rates-bc/">rates guide</a> explains how your eventual rate gets set.</p>
 
 ${cta({ title: "Want the real comparison?", text: "Book the 15-minute call. I'll turn your priorities into actual lender options, side by side, in writing." })}

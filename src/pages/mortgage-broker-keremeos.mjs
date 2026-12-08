@@ -23,10 +23,10 @@ ${ratesStrip()}
 <ol>
 <li><strong>Get pre-approved before you visit.</strong> It tells you which price range to search and holds a rate for a set time. The <a href="/mortgage-pre-approval-bc/">pre-approval page</a> lists what lenders ask for.</li>
 <li><strong>Gather your income papers early.</strong> Employees need an offer or employer letter and recent pay stubs. Retirees need pension and account statements. Growers and seasonal workers should have two years of tax returns ready.</li>
-<li><strong>Choose a closing date that fits the move.</strong> A long closing lets you finish a season, a lease or a sale. Ask your realtor what the seller can accept.</li>
+<li><strong>Choose a closing date that fits the move.</strong> A long closing lets you finish a season, a lease or a sale. Ask your REALTOR® what the seller can accept.</li>
 <li><strong>Plan for the home you leave.</strong> If you own a place elsewhere, the sale date matters. A <a href="/bridge-financing/">bridge loan</a> may cover a gap in some cases.</li>
 </ol>
-<p>You do not have to live here to start. I work by phone and video, so a pre-approval can be done from your current home. A realtor can show you the house, and you can sign from anywhere.</p>
+<p>You do not have to live here to start. I work by phone and video, so a pre-approval can be done from your current home. A REALTOR® can show you the house, and you can sign from anywhere.</p>
 
 <h2>Incomes in Keremeos</h2>
 <p>Keremeos is a small village, so its Census counts are small. The 2021 Census puts the median household income at $53,200 for 2020. About 16.8 percent of workers were self-employed, or 90 of 535. Health care was the largest industry with 90 workers, then retail with 80, construction with 60 and manufacturing with 55. (Statistics Canada, 2021 Census Profile, read October 2026). A lower household income can still qualify, since lenders look at your debts and down payment as well. Farm and seasonal pay is read over a longer period, often two years, so bring your tax returns.</p>
@@ -109,7 +109,7 @@ export default {
   body,
   schema: [schema],
   faqs: [
-    { q: "Can I buy a home in Keremeos before I move there?", a: "Often, yes. Many buyers get pre-approved by phone or video, then make an offer through a realtor, in person or by proxy. Lenders look at your income, credit and down payment, not where you live today. Ask for a closing date that fits your move." },
+    { q: "Can I buy a home in Keremeos before I move there?", a: "Often, yes. Many buyers get pre-approved by phone or video, then make an offer through a REALTOR®, in person or by proxy. Lenders look at your income, credit and down payment, not where you live today. Ask for a closing date that fits your move." },
     { q: "I am moving to Keremeos. When should I get pre-approved?", a: "Before you start visiting homes. A pre-approval shows your price range and holds a rate for a set time. Bring income papers, your down payment details and any sale plans for your old home. Retirees, employees and growers need different papers, so tell me early." },
     { q: "How does a lender count seasonal orchard or vineyard pay?", a: "It depends on the lender. Many average your income over two years, and some count only the months you are paid. A steady wage from one employer helps. Growers and owners usually need two years of tax returns. I check lender rules before you apply." },
     { q: "Can I get a regular mortgage on an orchard or farm property?", a: "Sometimes. A home on a few acres can finance like a house, but lenders often count only some of the land. A working orchard is usually agricultural lending. The Agricultural Land Reserve limits what you can build. Share the listing with me before you offer." },

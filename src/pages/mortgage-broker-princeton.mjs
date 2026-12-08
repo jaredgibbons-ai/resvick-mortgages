@@ -34,7 +34,7 @@ ${ratesStrip()}
 <p>Here is an order that tends to work:</p>
 <ol>
 <li><strong>Get pre-approved before you move.</strong> Do it as soon as you have a signed offer. The rate hold gives you time to look.</li>
-<li><strong>Pick a long closing.</strong> Ask your realtor for a closing date after probation ends, if the seller can wait.</li>
+<li><strong>Pick a long closing.</strong> Ask your REALTOR® for a closing date after probation ends, if the seller can wait.</li>
 <li><strong>Keep the down payment and closing costs ready.</strong> The <a href="/down-payment-guide-bc/">down payment guide</a> and the <a href="/closing-costs-bc/">closing costs page</a> show how much to set aside.</li>
 <li><strong>Do not change jobs or take new debt.</strong> A new car loan during probation can undo a good file.</li>
 </ol>
@@ -43,7 +43,7 @@ ${ratesStrip()}
 <h2>Other Princeton paycheques</h2>
 <p>The mine is the biggest name, but not the only one. The lumber mill on Old Hedley Road was sold by Weyerhaeuser and now runs as Similkameen Forest Products, part of the Gorman Group. (Miller Wood Trade Publications, Gorman Group focuses on value recovery, read October 2026). Mill work is shift work too, and it is read much like mine work.</p>
 <p>Ranching and farm income is common in the valley. It is often seasonal, and part of it may be self-employed. Lenders usually want two years of tax returns before they count it in full. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains the routes. The Town also has a large share of retirees. Their pension and registered income is generally counted from award letters and statements.</p>
-<p>The 2021 Census put Princeton's median household income at $64,500 for 2020, one of the lowest of the places we cover. Mining was the largest industry, with 260 workers or 19.6 percent of the labour force. Manufacturing came second with 200 workers, and retail third with 165. Only 9.4 percent of workers were self-employed. (Statistics Canada, 2021 Census Profile, read October 2026). That is a town of wages from a few large employers. The median blends pensions, service wages and industrial pay. A mine worker's income can sit well above it, so the town median says little about what an industrial household can borrow.</p>
+<p>The 2021 Census put Princeton's median household income at $64,500 for 2020, one of the lowest of the places I cover. Mining was the largest industry, with 260 workers or 19.6 percent of the labour force. Manufacturing came second with 200 workers, and retail third with 165. Only 9.4 percent of workers were self-employed. (Statistics Canada, 2021 Census Profile, read October 2026). That is a town of wages from a few large employers. The median blends pensions, service wages and industrial pay. A mine worker's income can sit well above it, so the town median says little about what an industrial household can borrow.</p>
 ${censusTable("princeton")}
 
 <h2>What Princeton homes are, and what lenders ask</h2>
@@ -80,7 +80,7 @@ ${censusTable("princeton")}
 <li><strong>I write the options down.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> lines up term, penalty method and portability, so you are not choosing on rate alone.</li>
 <li><strong>I stay in touch.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and call you about six months before renewal.</li>
 </ol>
-<p>If you do not have a realtor yet, Stacey Roberts of Flex Realty is the Princeton realtor I work with. You can see her listings at <a href="https://sellingprinceton.ca" rel="noopener" target="_blank">sellingprinceton.ca</a> and find her contact details on our <a href="/partners/">partners page</a>. You are free to use any realtor you like. I don't take or pay referral fees for introductions.</p>
+<p>If you do not have a REALTOR® yet, Stacey Roberts of Flex Realty is the Princeton REALTOR® I work with. You can see her listings at <a href="https://sellingprinceton.ca" rel="noopener" target="_blank">sellingprinceton.ca</a> and find her contact details on our <a href="/partners/">partners page</a>. You are free to use any REALTOR® you like. I don't take or pay referral fees for introductions.</p>
 
 ${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Princeton files, such as pad homes or very new income, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
 

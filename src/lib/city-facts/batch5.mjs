@@ -208,7 +208,7 @@ export default {
 
   "revelstoke": {
     str: "Revelstoke needs a City business licence for a short-term rental. The City's 2025 guide cites Zoning Bylaw No. 2406. In its standard zones, a rental can have up to 4 sleeping units and 8 guests. It needs a resident operator with 24 hour property management. A whole-home rental needs 24 hour management. Garden and carriage suites cannot be rented. Some zones have their own rules. Check with the City.",
-    suites: "Revelstoke is covered by the Province's small-scale multi-unit housing rules. The City changed its zoning in Bylaw No. 2380. An R1 lot can have up to 4 units. A lot of 280 square metres or less can have up to 3. A secondary suite can be up to 90 square metres and up to 40 percent of the floor space. We did not confirm when the change was adopted. The City's rental guide cites a newer zoning bylaw, so check with the City.",
+    suites: "Revelstoke is covered by the Province's small-scale multi-unit housing rules. The City changed its zoning in Bylaw No. 2380. An R1 lot can have up to 4 units. A lot of 280 square metres or less can have up to 3. A secondary suite can be up to 90 square metres and up to 40 percent of the floor space. I couldn't confirm when the change was adopted. The City's rental guide cites a newer zoning bylaw, so check with the City.",
     employers: [
       "Revelstoke Mountain Resort, a ski and summer mountain resort on Mount Mackenzie",
       "CPKC Rail, which the City says employs about 300 local people",
