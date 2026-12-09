@@ -135,6 +135,7 @@ export const SLUGS = `/
 /mortgage-penalty-calculator/
 /mortgage-pre-approval-bc/
 /mortgage-rate-hold/
+/bank-of-canada-rate-announcement-dates/
 /mortgage-rates-bc/
 /mortgage-rates-surrey/
 /mortgage-rates-vancouver/

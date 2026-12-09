@@ -384,7 +384,7 @@ const printRow = (page) => page.print ? `<p class="print-page" data-nocount><but
 
 /** "Rates right now": public benchmark rates on the rate pages (Nov 24, 2026). Data: src/data/benchmarks.json, updated on
  *  Bank of Canada decision days. Hidden at build time once the next decision date is more than 3 days past, so it can't go stale. */
-const BENCH_PAGES = new Set(["/mortgage-rates-bc/", "/variable-rate-mortgage/", "/mortgage-renewal-rates-bc/", "/5-year-fixed-mortgage-rate/", "/3-year-fixed-mortgage-rate/", "/mortgage-rates-vancouver/", "/mortgage-rates-surrey/", "/mortgage-stress-test-canada/"]);
+const BENCH_PAGES = new Set(["/mortgage-rates-bc/", "/bank-of-canada-rate-announcement-dates/", "/variable-rate-mortgage/", "/mortgage-renewal-rates-bc/", "/5-year-fixed-mortgage-rate/", "/3-year-fixed-mortgage-rate/", "/mortgage-rates-vancouver/", "/mortgage-rates-surrey/", "/mortgage-stress-test-canada/"]);
 const longDate = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 export function benchmarksBox(file = "src/data/benchmarks.json") {
   let d; try { d = JSON.parse(fs.readFileSync(file, "utf8")); } catch { return ""; }
@@ -396,7 +396,7 @@ export function benchmarksBox(file = "src/data/benchmarks.json") {
 <div><dt>Prime rate at the big banks</dt><dd>${esc(d.prime)}%</dd><p>Since ${longDate(d.primeDate)}. Variable mortgages are priced from prime.</p></div>
 <div><dt>Stress-test floor</dt><dd>${esc(d.qualifyingFloor)}%</dd><p>You qualify at the higher of this or your rate plus 2%.</p></div>
 </dl>
-<p class="small">These are public benchmark rates, not a mortgage quote. Lenders price each mortgage on your down payment, property and term, and fixed rates move with bond yields every day. Next Bank of Canada decision: ${longDate(d.nextDecision)}. ${d.guide ? `What the last decision means: <a href="${d.guide}">read the guide</a>.` : ""}</p></aside>`;
+<p class="small">These are public benchmark rates, not a mortgage quote. Lenders price each mortgage on your down payment, property and term, and fixed rates move with bond yields every day. Next Bank of Canada decision: <a href="/bank-of-canada-rate-announcement-dates/">${longDate(d.nextDecision)}</a>. ${d.guide ? `What the last decision means: <a href="${d.guide}">read the guide</a>.` : ""}</p></aside>`;
 }
 
 /** Sticky bottom bar on phones. */
