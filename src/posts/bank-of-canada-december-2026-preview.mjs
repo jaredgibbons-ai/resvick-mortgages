@@ -3,6 +3,7 @@ import { bocDates } from "../lib/boc-dates.mjs";
 import { short } from "../lib/short.mjs";
 
 const body = `
+<p><strong>Update, December 9, 2026:</strong> the Bank raised its policy rate by 0.25 points to 2.75 percent. Read <a href="/guides/bank-of-canada-december-2026/">what the December decision means for your mortgage</a>.</p>
 ${short({
   answer: "The Bank of Canada makes its last rate decision of 2026 on Wednesday, December 9, at 9:45 a.m. Eastern. Its policy rate is 2.50 percent. Economists are split between another quarter-point increase and a pause, so plan for both.",
   who: "You have a variable-rate mortgage, you renew before the end of 2027, or you're buying with a rate hold.",
