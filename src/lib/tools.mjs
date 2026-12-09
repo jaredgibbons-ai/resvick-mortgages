@@ -25,6 +25,9 @@ export const toolMail = (id, calc, title, intent = CALC_INTENT[calc]) => intent 
 <div class="done" data-done hidden><p><strong>Sent. I'll look over your numbers and email you back.</strong></p><p class="small">Want to talk it through sooner? <a href="${SITE.book}" data-evt="book_call_click">Book a 15-minute call</a> or phone <a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a>.</p></div>
 </form>` : "";
 
+/** For a tool placed before the page's first h2: make its heading an h2 so the outline doesn't skip from h1 to h3. Same look. */
+export const topTool = (html) => html.replace(/<h3 (id="[^"]+-h")>([\s\S]*?)<\/h3>/, '<h2 class="tool-h" $1>$2</h2>');
+
 function tool(id, calc, title, blurb, fields, honest, btn = "Calculate") {
   // Field ids must be unique on the page (several tools share names like "rate" and "balance"); labels follow.
   fields = fields.replace(/\b(id|for)="([^"]+)"/g, (m, a, v) => `${a}="${id}-${v}"`);
@@ -186,7 +189,7 @@ ${sel("timeline", "When does it matter?", [["now", "Within the next month"], ["s
 <div class="row2">${num("rate", "Your current rate (%)", { req: 1 })}${num("curpay", "Your current payment ($/month)", { ph: "optional; otherwise calculated" })}</div>
 <div class="row2">${num("nrate", "New rate (%)", { req: 1 })}${num("nyears", "New amortization (years)", { ph: "defaults to years left" })}</div>
 <div class="row2">${num("pen", "Prepayment penalty ($)", { value: 0, hint: "Get this from your lender in writing" })}${num("costs", "Legal, appraisal and other costs ($)", { value: 0 })}</div>
-<div class="row2">${sel("roll", "How the penalty and costs are paid", [["roll", "Added to the new mortgage"], ["cash", "Paid in cash"]], "roll")}${sel("horizon", "Months to compare", [["24", "24 months"], ["36", "36 months"], ["60", "60 months"], ["120", "120 months"]], "60")}</div>`,
+<div class="row2">${sel("roll", "How the penalty and costs are paid", [["roll", "Added to the new mortgage"], ["cash", "Paid in cash"]], "roll")}${num("horizon", "Months to compare", { value: 60, min: 1, step: 1, hint: "Use the months left in your current term, or how long you expect to keep the mortgage" })}</div>`,
     "Compares your position at each month: payments made, plus cash costs, plus the balance still owing. It assumes both rates hold for the period shown, which is the main uncertainty in any refinance decision. It does not model a change in the amount you borrow, the value of a different lender's prepayment terms, or taxes. A break-even later than the time you expect to keep the mortgage means the refinance does not pay.",
     "Find my break-even"),
 

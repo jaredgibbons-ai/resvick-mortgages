@@ -14,7 +14,7 @@ ${short({ answer: "With a presale, you pay deposits from your own cash now, and 
 <p>BC's Real Estate Development Marketing Act protects your deposits. They're held in trust by a lawyer, notary or real estate brokerage until completion, or until the agreement allows their release. You also get a seven-day rescission period after you receive the developer's disclosure statement. During that time, you can cancel.</p>
 <p>Read the disclosure statement with a lawyer before that period ends. It describes the project, the developer, the budget and the strata plan. It also sets out when completion dates can move.</p>
 <p>Two financing points follow. First, you can't borrow deposits from the mortgage lender, because there's no mortgage yet. They come from savings, a gift or, in some cases, a line of credit. Your eventual lender will want to see where the money came from.</p>
-<p>Second, a deposit paid years before completion is money you can't use elsewhere. That matters if your life changes. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains how the First Home Savings Account and the Home Buyers' Plan can fund deposits on a first purchase.</p>
+<p>Second, a deposit paid years before completion is money you can't use elsewhere. That matters if your life changes. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains how the <a href="/fhsa-bc/">First Home Savings Account</a> and the Home Buyers' Plan can fund deposits on a first purchase.</p>
 
 <h2>GST on new homes, and the rebates that reduce it</h2>
 <p>A new home bought from a developer carries the 5 percent federal GST on the price. A resale home doesn't. On a $750,000 presale, that's $37,500. Your agreement spells out whether it's included in the price or added on top. Ask, because the two are easy to mix up. Two rebates can reduce it.</p>
@@ -30,7 +30,7 @@ ${short({ answer: "With a presale, you pay deposits from your own cash now, and 
 <p>Some offer extended holds or capped rates for presale buyers. Sometimes these come through builder programs the developer negotiated. Terms vary by lender and project. They often cost a bit more than the day's best rate, in exchange for certainty. Other lenders simply approve you close to completion, at the rates of the day.</p>
 <p>Neither approach is wrong. No lender's program is described here, because they change. What matters is that you know which one applies to your project. Don't rely on a rate hold that doesn't exist. A broker tracks the completion estimate. The real approval starts when the developer gives notice, usually a few months before completion.</p>
 
-${cta({ title: "Signed a presale, or thinking about one?", text: "Joshua will review the deposit schedule, the GST and the timeline. He'll tell you what a lender will need when the building is ready. The conversation is free." })}
+${cta({ title: "Signed a presale, or thinking about one?", text: "I'll review the deposit schedule, the GST and the timeline. I'll tell you what a lender will need when the building is ready. The conversation is free." })}
 
 <h2>What can go wrong at completion</h2>
 <ul>
@@ -56,7 +56,7 @@ ${cta({ title: "Signed a presale, or thinking about one?", text: "Joshua will re
 </ul>
 <p>If any of these might touch you, raise it with your lawyer and accountant before you sign, not after.</p>
 
-${callout("Fees, and who pays the broker", "<p>Arranging a presale mortgage is ordinary broker work with an unusual timeline. On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees come up only on B-lender and private files, with written disclosure on BCFSA's Form 1A before you commit. <a href=\"/contact/\">Contact Joshua</a> with the project and the completion estimate, and he'll map the dates backward from it.</p>")}
+${callout("Fees, and who pays the broker", "<p>Arranging a presale mortgage is ordinary broker work with an unusual timeline. On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees come up only on B-lender, private and commercial files, with written disclosure on BCFSA's Form 1A before you commit. <a href=\"/contact/\">Contact me</a> with the project and the completion estimate, and I'll map the dates backward from it.</p>")}
 `;
 
 export default {

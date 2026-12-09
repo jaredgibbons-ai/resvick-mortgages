@@ -17,7 +17,7 @@ ${short({
   next: "Read the steps below, then confirm your own room on your CRA My Account. Questions about the mortgage side? <a href=\"/contact/\">Book a short call</a>."
 })}
 <h2>The short answer</h2>
-<p>Yes, you can use both programs. The CRA, which runs both, allows you to combine an FHSA withdrawal with a Home Buyers' Plan withdrawal for the same home.</p>
+<p>Yes, you can use both programs. The CRA, which runs both, allows you to combine an <a href="/fhsa-bc/">FHSA</a> withdrawal with a Home Buyers' Plan withdrawal for the same home.</p>
 <p>The two programs work in different ways, so it helps to treat them as two tools. One is a savings account. The other is a loan from yourself. This post explains each one, then shows how to use them together.</p>
 <p>It is a questions post, so it covers the main points rather than every tax rule. For the full list of first-time buyer programs in BC, read the <a href="/first-time-buyer-programs-bc/">programs guide</a>. For the CRA's own wording, use the CRA website or your My Account.</p>
 
@@ -77,6 +77,7 @@ ${short({
 
 <h2>Sources and dates</h2>
 <p>The figures above come from the Canada Revenue Agency's published pages on the FHSA and the Home Buyers' Plan. That includes the HBP limit change of April 16, 2024. Government programs can change, and the CRA's own page is the final word. I am a mortgage broker, not a tax adviser, so check tax questions with the CRA or an accountant.</p>
+<p>When your down payment includes FHSA or Home Buyers' Plan money, I check how each lender wants it shown before we pick one, so the paperwork doesn't hold up your subject removal. Every client gets the options in a written <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
 `,
   faqs: [
     { q: "Can I use the FHSA and the HBP for the same home?", a: "Yes. The CRA allows a person to make a qualifying FHSA withdrawal and an HBP withdrawal for the same home. The programs are separate, so using one does not use up the other." },

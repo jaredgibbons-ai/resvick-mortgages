@@ -33,7 +33,7 @@ ${short({ answer: "Splitting up doesn't change your mortgage. Both of you stay o
 <ol>
 <li><strong>Start the legal process</strong> with a family lawyer or mediator. Lenders won't complete a buyout without a final agreement or order. The agreement sets the numbers everything else depends on.</li>
 <li><strong>Find out what each of you can qualify for alone</strong>, before deciding who keeps the house. The <a href="/mortgage-calculators/#affordability">affordability calculator</a> gives a first estimate. A broker gives a real one. Many separations are planned around the idea that one person can carry the home. That idea is wrong often enough that you should check it first.</li>
-<li><strong>Get the home valued.</strong> The buyout price depends on it. A lender's appraisal may differ from a realtor's opinion.</li>
+<li><strong>Get the home valued.</strong> The buyout price depends on it. A lender's appraisal may differ from a REALTOR®'s opinion.</li>
 <li><strong>Check the penalty.</strong> If you're in a fixed term, breaking it to refinance or sell has a cost. The maturity date can change which path is cheapest.</li>
 <li><strong>Then choose the path</strong>, with the numbers in front of you instead of the emotions.</li>
 </ol>
@@ -57,7 +57,7 @@ ${short({ answer: "Splitting up doesn't change your mortgage. Both of you stay o
 <li>Work with your lawyer so the agreement and the mortgage close in the right order.</li>
 <li>Set up the next purchase for whoever is buying, with the transition handled openly.</li>
 </ul>
-<p>Fee honesty applies here as it does everywhere on this site. On a mortgage with an A lender, the lender pays the broker, and you pay nothing. That covers most buyout and purchase files. Fees come up only on some B-lender and private files. They're shown to you in writing on BCFSA's Form 1A before you commit.</p>
+<p>Fee honesty applies here as it does everywhere on this site. On a mortgage with an A lender, the lender pays the broker, and you pay nothing. That covers most buyout and purchase files. Fees come up only on some B-lender, private and commercial files. They're shown to you in writing on BCFSA's Form 1A before you commit.</p>
 
 <h2>The traps</h2>
 <ul>
@@ -68,9 +68,9 @@ ${short({ answer: "Splitting up doesn't change your mortgage. Both of you stay o
 <li><strong>Bringing a new partner onto the file too early.</strong> A new partner's income can't be used until the old mortgage is settled. Adding them creates the same shared debt you're trying to leave.</li>
 </ul>
 
-${callout("A note on the tone of this page", "<p>Separation is hard enough without a sales pitch. Want to talk through the mortgage side with someone who has handled many of these files? Joshua is happy to speak with either or both of you, and the conversation is free. The decisions stay with you and your lawyer.</p>")}
+${callout("A note on the tone of this page", "<p>Separation is hard enough without a sales pitch. Want to talk through the mortgage side with someone who has handled many of these files? I'm happy to speak with either or both of you, and the conversation is free. The decisions stay with you and your lawyer.</p>")}
 
-${cta({ title: "Work out the mortgage side calmly", text: "Book a 15-minute call. You'll leave knowing what each person can qualify for and what each path costs. That makes the rest of the decisions easier. Or <a href=\"/contact/\">contact Joshua</a> by email." })}
+${cta({ title: "Work out the mortgage side calmly", text: "Book a 15-minute call. You'll leave knowing what each person can qualify for and what each path costs. That makes the rest of the decisions easier. Or <a href=\"/contact/\">contact me</a> by email." })}
 
 <h2>Who's behind this page</h2>
 <p>I'm Joshua Resvick, a BC mortgage broker and a former underwriter. I have this conversation with separating clients every month.</p>

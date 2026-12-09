@@ -43,7 +43,7 @@ ${tool}
 <h2>The registered-suite rule: an unregistered suite usually counts as zero</h2>
 <p>Everything above assumes the suite is legal. At A lenders, rent from a suite that isn't legal or registered with the city generally counts as zero. It doesn't matter how reliable the tenant is or how long it's been rented. Insurers require the property to meet zoning and bylaw rules. Sagen may review income from an unauthorized suite case by case, but most A lenders won't count it. The suite's status can also affect the appraisal and whether the property is eligible. Legalizing the suite is what unlocks the income.</p>
 <p>The suite usually needs to be self-contained. That means its own entrance, kitchen and bathroom. It also needs to meet local zoning and building rules.</p>
-<p>This is the most important point for buyers in markets where unregistered suites are common. A listing that mentions a suite doesn't tell you it's legal. Ask for the permit history. Ask the city what it has on file for the address. Have your realtor and lawyer confirm it before you count on the rent.</p>
+<p>This is the most important point for buyers in markets where unregistered suites are common. A listing that mentions a suite doesn't tell you it's legal. Ask for the permit history. Ask the city what it has on file for the address. Have your REALTOR® and lawyer confirm it before you count on the rent.</p>
 <p>If the suite isn't legal, you may still be able to buy the home. But you'd qualify on your income alone. Some B lenders may treat the rent differently. That's a different talk, covered on the <a href="/b-lender-mortgage-bc/">B-lender page</a>.</p>
 <p>A 2023 provincial law changed what many BC cities must allow in single-family zones. That includes suites and small detached units. It makes legal suites easier to create than before. But it doesn't make an existing unpermitted suite legal. Permits, inspections, servicing and local rules still apply. The city's own rules are the final word.</p>
 
@@ -57,6 +57,7 @@ ${tool}
 </ul>
 <p>The <a href="/mortgage-application-checklist/">mortgage application checklist</a> lists the full set. If the suite hasn't been rented for long, lenders often count less of it. With under about two years of documented rent, many lenders cap the credit at 50 percent. Others use an appraiser's estimate of market rent, minus an allowance for vacancy, instead of your lease.</p>
 <p>Rent paid by a family member is often left out or treated with caution. If you rent to a relative, say so early.</p>
+<p>Two more cases catch buyers out. Nightly or weekly rent from a short-term rental is usually left out, since lenders count long-term tenancies, and BC's rules limit where short-term rentals are allowed at all. And some lenders don't count suite income on certain insured products or on homes outside major centres. That's why the lender choice comes before the math.</p>
 
 <h2>The insured two-unit nuance</h2>
 <p>If CMHC will insure your mortgage, the insurer has its own rental income rules. CMHC's rental income reference sheet (2024) covers owner-occupied homes with two units. For those, it allows an approach that credits up to 100 percent of gross rent.</p>
@@ -72,9 +73,9 @@ ${tool}
 <p>Everything on this page applies to homes you live in. If you're buying mainly to rent out, lenders use different limits on the loan. They often use a different method for the rent too. The same goes if you want to borrow against a rental you already own.</p>
 <p>The <a href="/investment-property-mortgages-bc/">investment property mortgage guide</a> covers purchases. The page on how to <a href="/refinance-rental-property/">refinance a rental property</a> covers borrowing against one. A broker can match the property to a lender whose rent policy suits it.</p>
 
-${callout("What to do next", "<p>Before you make an offer on a suited home, ask your broker to run the file under more than one lender's method. Picture one lender that credits 80 percent of the rent as an offset. Picture another that credits 50 percent as an add-back. On the same suite, they can be hundreds of thousands of dollars apart. Tell Joshua three things. Is the suite registered? What does it rent for? How long has it been rented? He'll tell you what each route is likely to produce. You can <a href=\"/contact/\">contact him</a> with those three facts any time.</p>")}
+${callout("What to do next", "<p>Before you make an offer on a suited home, ask your broker to run the file under more than one lender's method. Picture one lender that credits 80 percent of the rent as an offset. Picture another that credits 50 percent as an add-back. On the same suite, they can be hundreds of thousands of dollars apart. Tell me three things. Is the suite registered? What does it rent for? How long has it been rented? I'll tell you what each route is likely to produce. You can <a href=\"/contact/\">contact me</a> with those three facts any time.</p>")}
 
-${cta({ title: "Run your suite through real lender policies", text: "Use the comparator above to see the range, then book a 15-minute call. Joshua will tell you which lenders are likely to credit your rent, and how much, before you write an offer." })}
+${cta({ title: "Run your suite through real lender policies", text: "Use the comparator above to see the range, then book a 15-minute call. I'll tell you which lenders are likely to credit your rent, and how much, before you write an offer." })}
 `;
 
 export default {

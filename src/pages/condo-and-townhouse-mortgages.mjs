@@ -5,7 +5,7 @@ const body = `
 ${short({
   answer: "A condo or townhouse mortgage depends on three things: you, the unit and the strata building. A weak strata can shrink your approval or lead to a decline.",
   who: "Read on if you're buying a strata-titled condo or townhouse in BC. Buying before the building exists? See <a href=\"/presale-mortgages-bc/\">presale mortgages</a>.",
-  next: "Ask for the strata documents early, then <a href=\"/contact/\">send them to Joshua</a> before you remove conditions."
+  next: "Ask for the strata documents early, then <a href=\"/contact/\">send them to me</a> before you remove conditions."
 })}
 <h2>A strata purchase is two files, not one</h2>
 <p>When you buy a detached house, the lender looks at you and the house. When you buy a condo or a townhouse in British Columbia, the lender looks at three things. They are you, the unit, and the strata corporation that owns the building around it. That third file is the one most buyers have never seen before. It's also the one that most often changes an approval late in the process.</p>
@@ -21,7 +21,7 @@ ${short({
 <li><strong>Bylaws and rules.</strong> Rental and age restrictions affect who can buy the unit from you later. Some lenders treat age-restricted or restricted-rental buildings differently.</li>
 <li><strong>The budget and financial statements.</strong> These show the operating budget, the reserve contributions, and whether the strata is running a deficit.</li>
 </ul>
-<p>Review these with your realtor before you remove conditions. For anything unusual, add a lawyer. The <a href="/mortgage-application-checklist/">mortgage application checklist</a> covers the personal side of the file. The strata documents are the property side. They take time to get, so ask for them early.</p>
+<p>Review these with your REALTOR® before you remove conditions. For anything unusual, add a lawyer. The <a href="/mortgage-application-checklist/">mortgage application checklist</a> covers the personal side of the file. The strata documents are the property side. They take time to get, so ask for them early.</p>
 
 <h2>How strata fees are counted against your income</h2>
 <p>Strata fees are a housing cost. Lenders include them in the gross debt service and total debt service ratios that decide how much you can borrow. The common lender convention is to count half of the monthly strata fee in those ratios. The reasoning is that part of the fee pays for things like heat or water, which a house owner would pay separately. The ratios already cover those through the heating allowance.</p>
@@ -30,14 +30,14 @@ ${short({
 <p>One trap: strata fees change. A unit advertised with a modest fee can carry a much higher one after the next annual general meeting. A special levy approved before completion is normally the seller's to pay. One approved after is yours. The Form B states the fee as of its date. Check that date, and check the minutes for any fee increase or levy under discussion.</p>
 
 <h2>Depreciation reports: what changed, and why lenders care</h2>
-<p>Since July 1, 2024, BC stratas with five or more lots must get a depreciation report every five years. The old option of waiving the requirement by a three-quarter vote of owners has been removed. Stratas with no report, or whose latest one is from before December 31, 2020, had to get a new one by July 1, 2026 in Metro Vancouver, the Fraser Valley and the Capital Regional District. Elsewhere in BC, including Bowen Island and the Southern Gulf Islands, the deadline is July 1, 2027. If you're buying a strata unit, ask for the latest report early and check its date.</p>
-<p>From July 1, 2025, the report must be prepared by one of six designated professions. For stratas created from July 1, 2027 onward, the developer will partly fund the first report. Sources: Lawson Lundell summary of the Strata Property Regulation changes, the regional deadlines in the Order in Council of April 2024, and the Province's depreciation report requirements page (checked November 2026). Stratas with four or fewer lots are outside the requirement.</p>
+<p>Since July 1, 2024, BC stratas with five or more lots must get a depreciation report every five years. The old option of waiving the requirement by a three-quarter vote of owners has been removed. This applied to stratas with no report, or with a latest report from before December 31, 2020. In Metro Vancouver, the Fraser Valley and the Capital Regional District, they had to get a new one by July 1, 2026. Elsewhere in BC, including Bowen Island and the Southern Gulf Islands, the deadline is July 1, 2027. If you're buying a strata unit, ask for the latest report early and check its date.</p>
+<p>From July 1, 2025, the report must be prepared by one of six designated professions. For stratas created from July 1, 2027 onward, the developer will partly fund the first report. Sources: Lawson Lundell's summary of the Strata Property Regulation changes and the regional deadlines in the April 2024 Order in Council. Also the Province's depreciation report requirements page (checked November 2026). Stratas with four or fewer lots are outside the requirement.</p>
 <p>For a buyer, the report is the clearest picture of what the building will cost over the next thirty years. For a lender, it answers a narrower question. Is the contingency reserve fund roughly in line with the report's funding model? Or is the strata heading toward a special levy that owners will struggle to pay?</p>
 <p>Picture a building with an old roof, original plumbing and a reserve fund that wouldn't cover either. A lender may limit the loan-to-value, ask for a larger down payment, or decline. A missing report in a building that should have one is a flag in itself. After the deadlines above, it will be a compliance failure the lender can see in the Form B.</p>
 
 <p>Some strata homes sit on leased land. If your building is leasehold, the lease matters as much as the strata documents. See <a href="/leasehold-mortgages-bc/">leasehold mortgages</a>.</p>
 
-${cta({ title: "Buying a strata unit and want the documents read like a lender would?", text: "Send Joshua the Form B, the minutes and the depreciation report before you remove subjects. He will tell you what an underwriter is likely to see, and whether anything in them changes the mortgage you can expect." })}
+${cta({ title: "Buying a strata unit and want the documents read like a lender would?", text: "Send me the Form B, the minutes and the depreciation report before you remove subjects. I'll tell you what an underwriter is likely to see, and whether anything in them changes the mortgage you can expect." })}
 
 <h2>Building insurance and the deductible problem</h2>
 <p>Every lender requires the strata corporation to carry insurance on the building. The strata's policy, not your own, covers the structure and common property. Your own condo policy covers your contents and your improvements. Critically, it also covers your share of a strata deductible if a claim starts in your unit.</p>
@@ -63,7 +63,7 @@ ${cta({ title: "Buying a strata unit and want the documents read like a lender w
 <p>If a strata concern comes up, you have four options. You can put down a larger down payment. You can use a different lender whose appetite for that building differs. You can renegotiate the price to reflect a coming levy. Or you can walk away while your conditions still allow it. A broker who reads the documents early can usually tell which one applies before you're committed.</p>
 <p>The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains the timing of conditions and deposits for a first purchase. The city pages for <a href="/mortgage-broker-vancouver/">Vancouver</a> and <a href="/mortgage-broker-surrey/">Surrey</a> cover the local strata stock. That ranges from older wood-frame low-rises to new concrete towers, each with its own typical issues.</p>
 
-${callout("Fees, and who pays the broker", "<p>Arranging a condo or townhouse mortgage is ordinary A-lender work. The lender pays the broker, and you pay nothing for the service. Fees arise only on B-lender and private files. You get written disclosure on BCFSA's Form 1A before you commit. A strata concern alone does not push a file into that category. <a href=\"/contact/\">Contact Joshua</a> with the address and the documents, and he will tell you how a lender is likely to read them.</p>")}
+${callout("Fees, and who pays the broker", "<p>Arranging a condo or townhouse mortgage is ordinary A-lender work. The lender pays the broker, and you pay nothing for the service. Fees arise only on B-lender, private and commercial files. You get written disclosure on BCFSA's Form 1A before you commit. A strata concern alone does not push a file into that category. <a href=\"/contact/\">Contact me</a> with the address and the documents, and I'll tell you how a lender is likely to read them.</p>")}
 `;
 
 export default {

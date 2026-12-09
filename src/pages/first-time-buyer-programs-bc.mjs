@@ -18,7 +18,7 @@ ${short({
 <tr><th scope="row">GST first-time buyer rebate</th><td>CRA</td><td>100% of the 5% GST on a new home</td><td>Up to $50,000; homes valued to $1,000,000; reduced to nil at $1,500,000; agreements on or after March 20, 2025</td></tr>
 <tr><th scope="row">BC PTT exemption</th><td>Province of BC</td><td>No transfer tax on the first $500,000</td><td>Up to $8,000; value up to $835,000; ends at $860,000</td></tr>
 </tbody></table></div>
-<p>There's also a fifth item. It isn't a program, but it's a mortgage rule that helps first-time buyers. Since December 15, 2024, insured mortgages can use a 30-year amortization for first-time buyers and for buyers of newly built homes. The insured price cap is now below $1,500,000. We cover both below.</p>
+<p>There's also a fifth item. It isn't a program, but it's a mortgage rule that helps first-time buyers. Since December 15, 2024, insured mortgages can use a 30-year amortization for first-time buyers and for buyers of newly built homes. The price cap for insured mortgages also rose from $1 million to $1.5 million. I cover both below.</p>
 
 <h2>Is there a first-time home buyer grant in BC?</h2>
 <p>Not as a cash payment. People search for a "first-time home buyer grant" a lot, but BC doesn't hand first-time buyers money toward the purchase. What you get instead are the four programs above. Two help you save the down payment (the FHSA and the Home Buyers' Plan). Two cut the taxes you'd otherwise pay (the GST rebate on new homes and the transfer tax exemption).</p>
@@ -62,7 +62,7 @@ ${short({
 </ul>
 
 <p>The FHSA is usually the first account to open. The <a href="/fhsa-bc/">FHSA guide</a> covers the limits, who qualifies and how withdrawals work.</p>
-${cta({ title: "Which of the four do you pass?", text: "Bring your situation to a 15-minute call. Joshua will go through each program's test with you before you make an offer." })}
+${cta({ title: "Which of the four do you pass?", text: "Bring your situation to a 15-minute call. I'll go through each program's test with you before you make an offer." })}
 
 <h2>Stacking order and how the programs interact</h2>
 <p>Order matters because each program's clock starts at a different moment. The FHSA clock starts when you open the account, so open it first.</p>
@@ -74,7 +74,7 @@ ${cta({ title: "Which of the four do you pass?", text: "Bring your situation to 
 <p>These are illustrative. The figures come from the same engine as the calculators on this site, using the published rules. The prices are examples only.</p>
 <h3>A $750,000 resale home, one eligible first-time buyer</h3>
 <p>The minimum down payment is $50,000. That's 5 percent of the first $500,000 plus 10 percent of the remaining $250,000.</p>
-<p>The loan before insurance is $700,000, a loan-to-value ratio of about 93.3 percent. So the CMHC premium is 4.00 percent, or $28,000. It's added to the mortgage, for a total of $728,000. On a 30-year amortization the premium rate is 4.20 percent, or $29,400, for a total of $729,400.</p>
+<p>The loan before insurance is $700,000, a loan-to-value ratio of about 93.3 percent. So the <a href="/cmhc-insurance-bc/">CMHC premium</a> is 4.00 percent, or $28,000. It's added to the mortgage, for a total of $728,000. On a 30-year amortization the premium rate is 4.20 percent, or $29,400, for a total of $729,400.</p>
 <p>The transfer tax on a $750,000 purchase is $13,000. After the $8,000 first-time buyer exemption, $5,000 is still payable.</p>
 <p>One person with a full FHSA and the Home Buyers' Plan could, in principle, put up to $100,000 toward the down payment. So the $50,000 minimum is within reach of those two programs alone.</p>
 <h3>An $800,000 newly built home from a builder</h3>
@@ -85,7 +85,7 @@ ${cta({ title: "Which of the four do you pass?", text: "Bring your situation to 
 <h2>What no longer exists</h2>
 <p>Some programs are still advertised long after they ended. The federal First-Time Home Buyer Incentive is closed. Any page that promotes it as available is out of date.</p>
 <p>The Canada Secondary Suite Loan Program was announced at $40,000 and later $80,000. It was cancelled in Budget 2025 and never opened. If a calculator or guide says either one can lower your costs, it's wrong. Treat that as a sign to check its other numbers too.</p>
-<p>Rules change, so every figure on this page is dated and sourced to a government or insurer page. Each one is rechecked against its source on a regular schedule. If you want to see how they apply to your plan, <a href="/contact/">contact Joshua</a> and bring your questions. The <a href="/first-time-home-buyer-bc/">first-time home buyer hub</a> has the full set of guides.</p>
+<p>Rules change, so every figure on this page is dated and sourced to a government or insurer page. Each one is rechecked against its source on a regular schedule. If you want to see how they apply to your plan, <a href="/contact/">contact me</a> and bring your questions. The <a href="/first-time-home-buyer-bc/">first-time home buyer hub</a> has the full set of guides.</p>
 
 ${callout("Use the date on your agreement", "<p>Several of these programs depend on dates: when you open an account, when you withdraw, and when you sign with a builder. Write down each date as it happens. Eligibility questions get answered by the record.</p>")}
 `;

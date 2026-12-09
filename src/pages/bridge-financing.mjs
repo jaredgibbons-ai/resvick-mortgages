@@ -34,7 +34,7 @@ ${short({ answer: "A bridge loan lends you the equity from your old home, for da
 <li><strong>An administration fee.</strong> This is the lender's set-up fee, and it is a flat amount.</li>
 <li><strong>Extra legal work.</strong> Your lawyer or notary handles the advance and the repayment.</li>
 </ol>
-<p>On a bridge placed through a prime lender, the lender pays the broker and you pay nothing for the arrangement. Broker fees only arise on B-lender and private files. Those come with written disclosure on a Form 1A first.</p>
+<p>On a bridge placed through a prime lender, the lender pays the broker and you pay nothing for the arrangement. Broker fees only arise on B-lender, private and commercial files. Those come with written disclosure on a Form 1A first.</p>
 <p>The <a href="/mortgage-calculators/#sale-proceeds">sale proceeds calculator</a> shows how much cash a sale actually produces. It counts commission, mortgage payout and any prepayment penalty. That net figure is the ceiling for a bridge. It is often less than people expect, especially when a penalty applies on the mortgage being paid out. Run it before you assume the equity will cover the new down payment.</p>
 
 <h2>Bridge, open mortgage or deposit loan</h2>
@@ -49,9 +49,9 @@ ${short({ answer: "A bridge loan lends you the equity from your old home, for da
 </table></div>
 <p>They are often used together. A buyer may need a deposit loan when the offer is accepted. Then a bridge covers the completion gap. If the old mortgage is at maturity, an open term on it avoids a penalty when the sale closes. Each of these has a cost. A broker's job is to find the mix that solves the timing with the least of it.</p>
 
-<p>Bridge loans also come up on commercial purchases. See our page on <a href="/commercial-mortgages-bc/">commercial mortgages</a>.</p>
+<p>Bridge loans also come up on commercial purchases. See my page on <a href="/commercial-mortgages-bc/">commercial mortgages</a>.</p>
 
-${cta({ title: "Buying and selling in the same window?", text: "Book a 15-minute call before you write the offer. Joshua will map both completion dates, check whether your new lender can bridge, and show you what the gap would cost, so the timing is a plan rather than a scramble." })}
+${cta({ title: "Buying and selling in the same window?", text: "Book a 15-minute call before you write the offer. I'll map both completion dates, check whether your new lender can bridge, and show you what the gap would cost, so the timing is a plan rather than a scramble." })}
 
 <h2>The plan-B conversation</h2>
 <p>Every bridge rests on the sale closing. Sales usually do close, but not always. A buyer's financing can fail. A strata document can surface a problem. A buyer can default. If that happens after your purchase has completed, you own two homes. The bridge is outstanding, and the lender expects repayment.</p>
@@ -73,7 +73,7 @@ ${cta({ title: "Buying and selling in the same window?", text: "Book a 15-minute
 <li><strong>Purchase completion.</strong> The bridge funds through your lawyer along with the new mortgage.</li>
 <li><strong>Sale completion.</strong> The lawyer repays the bridge with interest from the sale proceeds. The old mortgage is discharged at the same time.</li>
 </ol>
-<p>Move-up buyers often meet the same cash questions first-time buyers have, in a different form. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> covers the purchase side of the costs. Most of it applies to a second purchase too. If your situation does not fit neatly into any of this, <a href="/contact/">contact Joshua</a> and describe the dates. The plan usually follows from them.</p>
+<p>Move-up buyers often meet the same cash questions first-time buyers have, in a different form. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> covers the purchase side of the costs. Most of it applies to a second purchase too. If your situation does not fit neatly into any of this, <a href="/contact/">contact me</a> and describe the dates. The plan usually follows from them.</p>
 
 ${callout("Firm means firm", "<p>Lenders bridge against a sale with every subject removed and a completion date fixed. Until then, the equity is not available to borrow against at bridge rates. Planning as if it were is the most common way this goes wrong.</p>")}
 `;

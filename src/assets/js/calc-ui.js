@@ -38,8 +38,12 @@
       var a = RM.affordability({ annualIncome: n(f, "income"), ratePct: rate, amortYears: Number(s(f, "amort")), down: nz(f, "down"), debtsMonthly: nz(f, "debts"), propertyTaxMonthly: nz(f, "tax"), heatMonthly: nz(f, "heat"), condoFeesMonthly: nz(f, "condo") });
       if (a.error) return err(a.error);
       if (a.note) return err(a.note);
-      var out = '<span class="big">' + money0(a.maxPrice) + "</span>estimated maximum purchase price" + rows([["Maximum mortgage (including any CMHC premium)", money0(a.maxLoan)], ["Maximum monthly mortgage payment", money2(a.maxPayment)], ["Ratio that limits you", a.limitedBy === "GDS" ? "GDS (39%)" : "TDS (44%)"], ["Qualifying rate used", pct(a.qualifyingRate)]]);
+      // Audit Nov 28, 2026: when the minimum down payment caps the price, say so. Before, the result named the income ratio as the limit even when it was the savings.
+      var downCaps = a.maxPrice > 0 && !a.downShort && RM.minDownPayment(a.maxPrice + 1000) > (nz(f, "down") || 0) + 0.005;
+      var out = '<span class="big">' + money0(a.maxPrice) + "</span>estimated maximum purchase price" + rows([[downCaps ? "Mortgage your income could support (including any CMHC premium)" : "Maximum mortgage (including any CMHC premium)", money0(a.maxLoan)], ["Maximum monthly mortgage payment", money2(a.maxPayment)], ["What limits you", downCaps ? "Your down payment (the minimum down rule)" : a.limitedBy === "GDS" ? "GDS (39%)" : "TDS (44%)"], ["Qualifying rate used", pct(a.qualifyingRate)]]);
+      if (downCaps) out += "<p>Your income could carry more, but your savings set the price here. Each extra $1,000 saved raises the price you can reach until the income limit takes over.</p>";
       if (a.downShort) out += "<p class='err'>Your down payment is below the minimum of " + money0(a.downNeeded) + " for a price this high. Saving more would raise the number.</p>";
+      out += "<p class='small'><strong>Cash to close is separate.</strong> On top of the down payment, plan for the BC property transfer tax, legal or notary fees and an inspection. The <a href='/closing-costs-bc/'>closing costs calculator</a> adds them up for your price.</p>";
       return out + "<p class='small'>This is an estimate, not an approval. A lender still verifies your income, credit and the property.</p>";
     },
     downpayment: function (f) {

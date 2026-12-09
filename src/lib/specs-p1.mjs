@@ -30,7 +30,7 @@ export const SPECS_P1 = {
  },
  "/how-mortgage-brokers-get-paid/": {
   "title": "How Mortgage Brokers Get Paid in BC | What It Costs You (Usually $0)",
-  "meta": "On most mortgages the lender pays the broker — you pay nothing. Fees only arise on B and private files. How broker pay works in BC, in plain language.",
+  "meta": "On most mortgages the lender pays the broker and you pay nothing. Fees only arise on B-lender, private and commercial files. How broker pay works in BC, in plain language.",
   "links": [
    "/mortgage-broker-vs-bank/",
    "/b-lender-mortgage-bc/",

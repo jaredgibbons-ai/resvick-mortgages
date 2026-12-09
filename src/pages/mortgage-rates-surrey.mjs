@@ -29,7 +29,7 @@ ${ratesStrip()}
 <p>Many Surrey mortgages started as five-year fixed terms. The renewal letter is when Surrey homeowners most often lose money by default. That letter is one lender's opening offer.</p>
 <p>Renewal pricing for people who switch is often better than the letter. Lenders compete harder for new business than for customers they already have.</p>
 <p>Since late 2024, a straight switch to another lender at maturity usually doesn't need a new stress test. The balance and amortization have to stay the same. The new lender often covers the costs of the switch.</p>
-<p>The <a href="/mortgage-renewal-rates-bc/">renewal rates page</a> explains how switch pricing works and what a switch involves. Credit unions hold many Surrey mortgages. They're provincially regulated and may apply their own rules.</p>
+<p>The <a href="/mortgage-renewal-rates-bc/">renewal rates page</a> explains how switch pricing works and what a switch involves. If your mortgage is with a credit union, note that BC credit unions are provincially regulated and may apply their own rules.</p>
 
 <h2>Compare the whole mortgage, not the rate</h2>
 <p>Once the rate is settled, four things decide what a Surrey mortgage really costs.</p>
@@ -51,15 +51,15 @@ ${ratesStrip()}
 <li><strong>Purpose.</strong> A purchase, a straight switch and a cash-out refinance can each be priced differently at the same lender.</li>
 </ul>
 
-${callout("Why no rate is printed here", `<p>A rate on a page goes out of date within days. A rate that ignores your down payment, credit, property, amortization and purpose isn't your rate. Joshua confirms pricing with lenders on the day you ask. A call gets you the number that applies to you.</p>`)}
+${callout("Why no rate is printed here", `<p>A rate on a page goes out of date within days. A rate that ignores your down payment, credit, property, amortization and purpose isn't your rate. I confirm pricing with lenders on the day you ask. A call gets you the number that applies to you.</p>`)}
 
-${cta({ title: "Want today's Surrey rate for your actual file?", text: "Book a 15-minute call, by phone or at the Surrey office. Joshua will tell you which pricing category you're in and what your real options are." })}
+${cta({ title: "Want the real Surrey rate for your file?", text: "Book a 15-minute call, by phone or at the Surrey office. I'll tell you which pricing category you're in and what your real options are." })}
 <p>For anything else, the <a href="/contact/">contact page</a> has the details.</p>
 `;
 
 export default {
   slug,
-  h1: "Mortgage rates in Surrey: current rates and the local context",
+  h1: "Mortgage rates in Surrey: what sets your rate and how to compare offers",
   lede: "A townhouse with 10 percent down, a suite house with 20 percent down and a City Centre presale are three different prices at the same lender. Here is why, and what to compare beyond the rate.",
   crumbs: [["Home", "/"], ["Rates", "/mortgage-rates-bc/"], ["Surrey rates", slug]],
   nav: "/mortgage-rates-bc/",

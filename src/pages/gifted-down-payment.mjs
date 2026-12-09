@@ -10,7 +10,7 @@ ${short({
 <h2>How a gifted down payment works</h2>
 <p>Lots of first-time buyers in BC buy with help from family. A parent, grandparent or other close relative gives a lump sum toward the down payment. The lender counts it as your money, as long as it's a true gift.</p>
 <p>The key word is <em>true</em>. Lenders and insurers need to see three things. The money isn't a loan. It comes from an acceptable person. And it can be traced from the giver's account to yours.</p>
-<p>Rules vary by lender and insurer. This guide covers how gifts are usually handled, not one universal standard. Where a detail can change from lender to lender, we say so.</p>
+<p>Rules vary by lender and insurer. This guide covers how gifts are usually handled, not one universal standard. Where a detail can change from lender to lender, I say so.</p>
 <p>Here's the order that keeps a file clean. Decide who is giving. Sign the letter. Move the money with a paper trail. Then tell your broker before you apply, not after.</p>
 
 <h2>Who can give the gift</h2>
@@ -44,11 +44,11 @@ ${short({
 <p>Being honest here isn't just a rule. It protects you. A gift called a gift on paper but treated as a loan at home can undo an approval late in the process.</p>
 <p>If the family expects repayment, say so, and a broker will find a structure that fits. Sometimes the better design is a family member acting as a co-signer or co-owner. The <a href="/mortgage-with-a-cosigner/">co-signer guide</a> explains those roles.</p>
 
-${cta({ title: "Planning to use a family gift?", text: "Tell Joshua who is giving, how much and when. He will confirm what your lender needs before the money moves." })}
+${cta({ title: "Planning to use a family gift?", text: "Tell me who is giving, how much and when. I'll confirm what your lender needs before the money moves." })}
 
 <h2>Combining a gift with the FHSA and the Home Buyers' Plan</h2>
 <p>A gift sits alongside your own savings and the federal programs. You aren't limited to one source.</p>
-<p>The First Home Savings Account gives $8,000 of room in the first year you open it, and $40,000 over a lifetime. The Home Buyers' Plan allows up to $60,000 per person from an RRSP. You can combine the two on the same home when each one's conditions are met. A gift can fill whatever's left. Each source gets documented on its own.</p>
+<p>The <a href="/fhsa-bc/">First Home Savings Account</a> gives $8,000 of room in the first year you open it, and $40,000 over a lifetime. The Home Buyers' Plan allows up to $60,000 per person from an RRSP. You can combine the two on the same home when each one's conditions are met. A gift can fill whatever's left. Each source gets documented on its own.</p>
 <p>Timing matters in practice. FHSA and RRSP withdrawals take time to arrive, and the HBP has its own timing rules. So a purchase with three sources needs three separate paper trails.</p>
 <p>The <a href="/first-time-buyer-programs-bc/">first-time buyer programs guide</a> shows how the programs stack. The <a href="/first-time-home-buyer-bc/">first-time home buyer hub</a> puts it all on a buying timeline.</p>
 
@@ -70,7 +70,7 @@ ${cta({ title: "Planning to use a family gift?", text: "Tell Joshua who is givin
 
 ${callout("A word on tax", "<p>A gift can have tax effects for you or the giver, for example if the giver sells an investment to fund it. That depends on your situation. It's a question for an accountant, not a mortgage broker.</p>")}
 
-${cta({ title: "Walk through your plan with Joshua", text: "A 15-minute call will confirm what your lender needs for a gift and how it fits with your other down payment sources.", href: "/contact/", label: "Contact Joshua" })}
+${cta({ title: "Walk through your plan with me", text: "A 15-minute call will confirm what your lender needs for a gift and how it fits with your other down payment sources.", href: "/contact/", label: "Contact me" })}
 `;
 
 export default {

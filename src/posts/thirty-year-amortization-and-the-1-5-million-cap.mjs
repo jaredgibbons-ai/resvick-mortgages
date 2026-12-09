@@ -49,6 +49,9 @@ ${short({
 <p>Before December 15, 2024, a home could only be insured if the price was below $1 million. That cap had not moved in years, and many BC homes sat above it. A buyer in Metro Vancouver or the Fraser Valley with less than 20 percent down had to find the extra cash.</p>
 <p>The cap is now $1.5 million. Put plainly, an insured mortgage is possible on a home priced below $1.5 million.</p>
 <p>This matters in BC. Detached homes in many cities were above $1 million, and a standard condo or townhouse could be close. The higher limit opens the small-down-payment route to more of them.</p>
+<h3>Update: what Budget 2026 proposes</h3>
+<p>Added December 8, 2026. The federal budget on November 5, 2026 proposes a related change for buyers with 20 percent or more down. Those mortgages don't need insurance, but a lender can choose to insure them in bulk. Today that only works on homes under $1 million with a 25-year amortization.</p>
+<p>The budget proposes raising that limit to $1.5 million. It would also allow 30 years when at least one buyer is a first-time buyer or the home is newly built. It's a proposal, not a rule yet, and no start date has been given (Ratehub, Budget 2026 summary, read December 2026). You wouldn't pay a premium for this kind of insurance. The lender would. But insurable mortgages are often priced differently, so lenders vary on how much it could help. Ask me where it stands when you're ready to buy.</p>
 
 <h2>How the minimum down payment works</h2>
 <p>The minimum down payment did not change with these rules. It still works in layers.</p>
@@ -78,6 +81,7 @@ ${short({
 
 <h2>Sources and dates</h2>
 <p>The December 15, 2024 changes were announced by the federal Department of Finance in 2024. The stress test floor and the minimum qualifying rate come from OSFI's Guideline B-20. The insurance premium schedule comes from CMHC. Rules and prices can change. Before you act, confirm the current figures with your broker or the source.</p>
+<p>On a call, I can show you your own numbers at 25 and 30 years side by side, with the insurance premium for each. Then you can see what the extra five years cost before you choose.</p>
 `,
   faqs: [
     { q: "Can anyone get a 30-year amortization on an insured mortgage?", a: "No. As of December 15, 2024, the longer amortization is open to first-time buyers and to buyers of new builds. Other insured buyers are still limited to 25 years. If you put down 20 percent or more, the mortgage is uninsured and the lender sets the options." },

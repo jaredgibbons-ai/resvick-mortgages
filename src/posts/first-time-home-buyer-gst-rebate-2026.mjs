@@ -21,7 +21,7 @@ ${short({
 <p>On the same $800,000 condo, the new rebate returns the full $40,000 to a buyer who qualifies. That's why it matters more in BC than almost anywhere else. It's also why the <a href="/presale-mortgages-bc/">presale mortgage guide</a> treats it as part of the financing plan, not a footnote.</p>
 
 <h2>Who counts as a first-time buyer for this rebate</h2>
-<p>The federal definition is its own test. It isn't the same as the tests for the FHSA, the Home Buyers' Plan or the BC property transfer tax exemption.</p>
+<p>The federal definition is its own test. It isn't the same as the tests for the <a href="/fhsa-bc/">FHSA</a>, the Home Buyers' Plan or the BC property transfer tax exemption.</p>
 <p>For the GST rebate, the buyer must be at least 18. They must be a Canadian citizen or permanent resident. They must not have owned and lived in a home, in Canada or anywhere else, in the current calendar year or the four years before.</p>
 <p>The home must be the buyer's main residence. The buyer must be the first person to live in it. The time limit to apply is generally two years from when ownership transfers or building is finished.</p>
 <p>Those conditions are summarized from the CRA's rebate pages and from professional summaries of Bill C-4, read on October 30, 2026. The CRA's own "who can apply" page is the authority, and the programs guide links to it.</p>
@@ -42,7 +42,7 @@ ${short({
 <ul>
 <li><strong>The First Home Savings Account</strong> allows $8,000 of contributions a year and $40,000 in a lifetime. It's tax-deductible going in and tax-free coming out for a qualifying first home.</li>
 <li><strong>The Home Buyers' Plan</strong> lets each person withdraw up to $60,000 from an RRSP. You pay it back over time.</li>
-<li><strong>The BC first-time home buyers' property transfer tax exemption</strong> removes up to $8,000 of transfer tax on a home worth up to $835,000. It phases out to zero at $860,000. On a newly built home, a separate exemption applies up to $1,100,000, phasing out at $1,150,000. The <a href="/guides/bc-property-transfer-tax-thresholds-2024/">post on the 2024 threshold change</a> records how those figures came about.</li>
+<li><strong>The BC first-time home buyers' property transfer tax exemption</strong> removes up to $8,000 of transfer tax on a home worth up to $835,000. It phases out to zero at $860,000. On a newly built home, a separate exemption applies up to $1,100,000, phasing out at $1,150,000. The <a href="/bc-property-transfer-tax-calculator/">post on the 2024 threshold change</a> records how those figures came about.</li>
 </ul>
 <p>The GST rebate is a different kind of help from the other three. The FHSA and HBP are about the down payment. They're sources of cash before closing. The PTT exemption and the GST rebate are about closing costs. They reduce what you owe at completion or soon after.</p>
 <p>The GST rebate is usually signed over to the builder in the contract. So the buyer pays the net price and never sees the cash. That's worth knowing before you read a presale price sheet. The <a href="/closing-costs-bc/">closing costs guide</a> shows where each one lands in your cash to close. The <a href="/mortgage-calculators/#closing-costs">closing costs calculator</a> runs it with your own numbers.</p>
@@ -59,6 +59,7 @@ ${short({
 ${callout("Sources for this post", "<p>Canada Revenue Agency, First-time home buyers' GST/HST rebate page, last modified June 16, 2026, and the tax tip of March 13, 2026. Canada Revenue Agency, Guide RC4028 on the GST/HST new housing rebate. Bill C-4, Royal Assent March 2026, with eligibility details from professional tax summaries read October 30, 2026. The programs guide carries the current checklist and links to the CRA's eligibility page.</p>")}
 
 ${cta({ title: "Buying new for the first time?", text: "A 15-minute call will sort out which of the four programs you really qualify for and what each is worth on your purchase. It will also cover how the GST rebate is handled in a presale contract." })}
+<p>Buying new for the first time? Send me the purchase contract early. I read how the rebate is set up before we choose a lender, and every client gets the options in a written <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
 `;
 
 export default {
@@ -67,11 +68,11 @@ export default {
   series: "rules",
   title: "First-Time Home Buyer GST Rebate 2026 | What Changed",
   meta: "Bill C-4 became law in March 2026: 100% of GST back on a new home up to $1M, phasing out to $1.5M, for agreements from March 20, 2025. How it stacks.",
-  h1: "The first-time home buyer GST rebate: what Bill C-4 changed in 2026, and how it stacks with the FHSA, HBP and the BC transfer tax exemption",
+  h1: "The first-time buyer GST rebate in 2026: what Bill C-4 changed and how it stacks",
   crumb: "GST rebate, 2026",
   lede: "The old new-housing rebate stopped at $450,000 and was worth nothing in most of BC. The new one covers homes to $1 million in full. The record of the change, the dates and the four separate first-time buyer tests.",
   body,
-  links: ["/first-time-buyer-programs-bc/", "/presale-mortgages-bc/", "/guides/bc-property-transfer-tax-thresholds-2024/", "/closing-costs-bc/", "/mortgage-calculators/#closing-costs", "/how-much-mortgage-can-i-afford/"],
+  links: ["/first-time-buyer-programs-bc/", "/presale-mortgages-bc/", "/bc-property-transfer-tax-calculator/", "/closing-costs-bc/", "/mortgage-calculators/#closing-costs", "/how-much-mortgage-can-i-afford/"],
   faqs: [
     { q: "I signed a presale contract in 2025, before the bill passed. Do I qualify?", a: "If the agreement of purchase and sale was entered into on or after March 20, 2025, and you meet the first-time buyer test, yes. That date is when the measure was announced, and the legislation reaches back to it. An agreement signed before March 20, 2025 does not qualify, whatever the completion date." },
     { q: "Is this the same as the GST new housing rebate my builder mentioned?", a: "No. The older rebate returns 36 percent of the GST to a maximum of $6,300 and phases out between $350,000 and $450,000, which excludes nearly every new home in BC's cities. The first-time buyer rebate is a separate, larger rebate that can be claimed in addition to the old one where both apply, with the new one acting as a top-up." },

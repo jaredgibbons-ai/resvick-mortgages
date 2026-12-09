@@ -46,7 +46,7 @@ ${ratesStrip()}
 
 <h2>Payment shock and the renewal wave</h2>
 <p>Payment shock is the sudden jump in what you pay when a fixed term ends at a higher rate. It's been a big part of the mortgage talk in Canada since the Bank of Canada raised rates.</p>
-<p>The Bank of Canada (2025) looked at this. It found that roughly 60 percent of outstanding mortgages renew in 2025 and 2026. Borrowers coming off a five-year fixed face an average payment increase of roughly 15 to 20 percent.</p>
+<p>The Bank of Canada (2025) looked at this. It found that roughly 60 percent of outstanding mortgages were due to renew in 2025 and 2026. Borrowers coming off a five-year fixed faced an average payment increase of roughly 15 to 20 percent.</p>
 <p>The same analysis looked at variable-rate borrowers whose payments had already adjusted to higher rates. It projected they are expected to see an average decrease of roughly 5 to 7 percent.</p>
 <p>The point isn't that variable is better. It's that where you stand depends on which product you had and when you took it. Rate changes reach different structures at different times.</p>
 <p>If your own mortgage is coming up for renewal, the <a href="/mortgage-renewal-bc/">mortgage renewal guide</a> explains how to compare your options. That includes moving from variable to fixed, or the reverse.</p>
@@ -64,13 +64,13 @@ ${ratesStrip()}
 
 ${callout("Variable and aftercare", "<p>A variable mortgage works best when someone is watching it. Resvick Aftercare includes rate monitoring and plain-language notes after Bank of Canada announcements. So a rate change prompts a talk about converting or renewing. If your mortgage is somewhere else, the free renewal reminder is a good start.</p>")}
 
-<h2>How Joshua approaches the decision</h2>
-<p>Joshua Resvick asks about your budget, your savings and your plans before he talks rates. The structure matters as much as the number.</p>
-<p>He compares variable and fixed options across a wide range of lenders. He looks at the trigger rate, the conversion terms and the penalty on each. Then he puts them in writing in the <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
+<h2>How I approach the decision</h2>
+<p>I ask about your budget, your savings and your plans before I talk rates. The structure matters as much as the number.</p>
+<p>I compare variable and fixed options across a wide range of lenders. I look at the trigger rate, the conversion terms and the penalty on each. Then I put them in writing in the <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
 <p>When a mortgage goes to a mainstream (A) lender, the lender pays the broker. You pay nothing for the service. The wider rate picture is on the <a href="/mortgage-rates-bc/">mortgage rates in BC</a> page.</p>
 
 ${bocDates()}
-${cta({ title: "Check how a variable would behave for you", text: "Bring your numbers. Joshua will show you the payment at several rates, your trigger rate and the conversion terms before you decide.", href: "/contact/", label: "Contact Joshua" })}
+${cta({ title: "Check how a variable would behave for you", text: "Bring your numbers. I'll show you the payment at several rates, your trigger rate and the conversion terms before you decide.", href: "/contact/", label: "Contact me" })}
 `;
 
 export default {

@@ -9,6 +9,7 @@ export function asset(url) {
   const v = VERS.get(url); return v ? url + "?v=" + v : url;
 }
 import { CITY_NAME } from "./nearby.mjs";
+import { mergeLocal } from "./city-facts.mjs";
 
 export const SITE = {
   origin: "https://www.resvickmortgages.com",
@@ -46,16 +47,16 @@ const NAV = [
     ["Cash-out refinance", "/cash-out-refinance-bc/"], ["Home equity line (HELOC)", "/heloc-bc/"], ["Secondary suite refinance", "/secondary-suite-refinance/"]] },
   { label: "Situations", href: "/resources/#your-situation", kids: [
     ["Self-employed", "/self-employed-mortgage-bc/"], ["New to Canada", "/new-to-canada-mortgage/"], ["Separation and divorce", "/mortgages-during-separation-and-divorce/"],
-    ["Behind on payments", "/behind-on-mortgage-payments/"], ["Bad credit", "/bad-credit-mortgage-bc/"], ["Investors", "/investment-property-mortgages-bc/"], ["Cities served", "/mortgage-broker-surrey/"]] },
+    ["Behind on payments", "/behind-on-mortgage-payments/"], ["Bad credit", "/bad-credit-mortgage-bc/"], ["Investors", "/investment-property-mortgages-bc/"], ["Cities served", "/bc-mortgage-broker-service-areas/"]] },
   { label: "Tools", href: "/mortgage-calculators/", kids: [
-    ["Mortgage calculators", "/mortgage-calculators/"], ["Two-minute mortgage check", "/mortgage-check/"], ["Mortgage check-up", "/mortgage-check-up/"],
+    ["Mortgage calculators", "/mortgage-calculators/"], ["Two-minute mortgage check", "/mortgage-check/"], ["Statement check-up", "/mortgage-check-up/"],
     ["BC property transfer tax", "/bc-property-transfer-tax-calculator/"], ["Penalty calculator", "/mortgage-penalty-calculator/"], ["Lender match", "/lender-match/"]] },
   { label: "Learn", href: "/resources/", kids: [
     ["All guides by topic", "/resources/"], ["Mortgage rates explained", "/mortgage-rates-bc/"], ["Fixed vs variable", "/fixed-vs-variable-mortgage/"],
     ["Penalties (IRD)", "/interest-rate-differential/"], ["Broker vs bank", "/mortgage-broker-vs-bank/"], ["News and rule changes", "/guides/"]] },
   { label: "About", href: "/about-joshua-resvick/", kids: [
-    ["About Joshua", "/about-joshua-resvick/"], ["Aftercare program", "/mortgage-aftercare-program/"], ["Lender Comparison Report", "/lender-comparison-report/"],
-    ["How brokers get paid", "/how-mortgage-brokers-get-paid/"], ["Realtors, notaries and lawyers", "/partners/"], ["Refer a friend", "/refer/"], ["Contact", "/contact/"]] }
+    ["About me", "/about-joshua-resvick/"], ["Aftercare program", "/mortgage-aftercare-program/"], ["Lender Comparison Report", "/lender-comparison-report/"],
+    ["How brokers get paid", "/how-mortgage-brokers-get-paid/"], ["REALTORS®, notaries and lawyers", "/partners/"], ["Refer a friend", "/refer/"], ["Contact", "/contact/"]] }
 ];
 
 /** Which top-level nav item to mark current: a page that is listed in a menu marks that menu; city pages sit under Situations ("Cities served"); the Apply page is a button, not a menu item. Otherwise the page's own `nav` hint. */
@@ -79,7 +80,7 @@ export function header(current) {
 <nav class="nav" aria-label="Primary"><ul>${items}</ul></nav>
 <div class="hdr-cta"><a class="hdr-phone" href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a><a class="btn btn-ghost btn-sm" href="/apply/" data-evt="apply_click">Start my application</a><a class="btn btn-ghost btn-sm" href="/mortgage-check-up/" data-evt="checkup_click">Check-up</a><a class="btn btn-sm" href="${SITE.book}" data-evt="book_call_click">Book a call</a></div>
 <details class="mnav"><summary aria-label="Menu"><span></span></summary><div class="mnav-panel"><ul>${NAV.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join("")}</ul>
-<div class="mnav-actions"><a class="btn" href="${SITE.book}" data-evt="book_call_click">Book a 15-minute call</a><a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a><a class="btn btn-ghost" href="/mortgage-check-up/" data-evt="checkup_click">Mortgage check-up</a></div><a class="mnav-phone" href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a></div></details>
+<div class="mnav-actions"><a class="btn" href="${SITE.book}" data-evt="book_call_click">Book a 15-minute call</a><a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a><a class="btn btn-ghost" href="/mortgage-check-up/" data-evt="checkup_click">Statement check-up</a></div><a class="mnav-phone" href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a></div></details>
 </div></header>`;
 }
 
@@ -93,13 +94,13 @@ export function footer() {
 <address class="ftr-addr"><span>Resvick Mortgages, Joshua Resvick, Mortgage Broker, Xeva Mortgage, #106, 2626 Croydon Drive, Surrey, BC</span><span>${SITE.licence}</span><span>Broker Licence #${SITE.brokerLicence}</span></address>
 <ul class="ftr-contact"><li><a href="${SITE.phoneHref}">${SITE.phone}</a></li><li><a href="mailto:${SITE.email}">${SITE.email}</a></li><li><a href="${SITE.whatsappHref}" data-evt="whatsapp_click" rel="noopener">WhatsApp</a></li></ul>
 <p class="small">I work with clients across BC, online and by phone, from my Surrey office. You can check any BC mortgage broker's licence with <a href="https://www.bcfsa.ca/public-resources/mortgage-brokers/find-mortgage-broker" rel="noopener">BCFSA's Find a Mortgage Broker</a>.</p></div>
-<div><p class="ftr-h">Buyers</p><ul><li><a href="/first-time-home-buyer-bc/">First-time buyers</a></li><li><a href="/down-payment-guide-bc/">Down payment guide</a></li><li><a href="/mortgage-pre-approval-bc/">Pre-approval</a></li><li><a href="/closing-costs-bc/">Closing costs</a></li><li><a href="/partners/">Realtors, notaries and lawyers</a></li></ul></div>
+<div><p class="ftr-h">Buyers</p><ul><li><a href="/first-time-home-buyer-bc/">First-time buyers</a></li><li><a href="/down-payment-guide-bc/">Down payment guide</a></li><li><a href="/mortgage-pre-approval-bc/">Pre-approval</a></li><li><a href="/closing-costs-bc/">Closing costs</a></li><li><a href="/partners/">REALTORS®, notaries and lawyers</a></li></ul></div>
 <div><p class="ftr-h">Homeowners</p><ul><li><a href="/mortgage-renewal-bc/">Mortgage renewal</a></li><li><a href="/refinance-mortgage-bc/">Refinancing</a></li><li><a href="/self-employed-mortgage-bc/">Self-employed</a></li><li><a href="/mortgage-aftercare-program/">Aftercare program</a></li></ul></div>
-<div><p class="ftr-h">Tools</p><ul><li><a href="/mortgage-calculators/">Calculators</a></li><li><a href="/bc-property-transfer-tax-calculator/">Property transfer tax</a></li><li><a href="/mortgage-check-up/">Mortgage check-up</a></li><li><a href="/apply/">Start my application</a></li><li><a href="/mortgage-rates-bc/">Rates</a></li><li><a href="/resources/">All guides</a></li><li><a href="/guides/">News and rule changes</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+<div><p class="ftr-h">Tools</p><ul><li><a href="/mortgage-calculators/">Calculators</a></li><li><a href="/bc-property-transfer-tax-calculator/">Property transfer tax</a></li><li><a href="/mortgage-check-up/">Statement check-up</a></li><li><a href="/apply/">Start my application</a></li><li><a href="/mortgage-rates-bc/">Rates</a></li><li><a href="/resources/">All guides</a></li><li><a href="/guides/">News and rule changes</a></li><li><a href="/contact/">Contact</a></li></ul></div>
 <div><p class="ftr-h">Who I help</p><ul><li><a href="/mortgages-for-first-responders/">First responders</a></li><li><a href="/mortgages-for-nurses-and-healthcare-workers/">Nurses and healthcare</a></li><li><a href="/mortgages-for-military-and-veterans/">Military and veterans</a></li><li><a href="/mortgage-for-contractors/">Contractors and trades</a></li><li><a href="/mortgages-for-doctors-and-dentists/">Doctors and dentists</a></li><li><a href="/mortgages-for-real-estate-agents/">Real estate agents</a></li><li><a href="/mortgages-for-lawyers-accountants-and-engineers/">Lawyers, accountants, engineers</a></li><li><a href="/mortgages-for-government-and-city-employees/">Government and city staff</a></li><li><a href="/mortgages-for-teachers-and-school-staff/">Teachers and school staff</a></li><li><a href="/mortgages-for-tech-workers/">Tech workers</a></li><li><a href="/mortgages-for-truckers-and-owner-operators/">Truckers and owner-operators</a></li><li><a href="/mortgages-for-camp-mine-and-shift-workers/">Camp, mine and shift workers</a></li><li><a href="/new-to-canada-mortgage/">New to Canada</a></li><li><a href="/mortgages-for-single-parents/">Single parents</a></li><li><a href="/mortgages-during-separation-and-divorce/">Separation and divorce</a></li><li><a href="/co-buying-a-home/">Co-buying</a></li><li><a href="/downsizing-and-your-mortgage/">Downsizing</a></li><li><a href="/investment-property-mortgages-bc/">Investors</a></li><li><a href="/commercial-mortgages-bc/">Commercial</a></li><li><a href="/condo-and-townhouse-mortgages/">Condos and townhouses</a></li><li><a href="/mobile-home-mortgages-bc/">Mobile and manufactured homes</a></li><li><a href="/leasehold-mortgages-bc/">Leased land</a></li><li><a href="/first-nations-land-mortgages-bc/">First Nations land</a></li><li><a href="/farm-and-alr-mortgages-bc/">Farm and ALR</a></li></ul></div>
-<div><p class="ftr-h"><a href="/bc-mortgage-broker-service-areas/">Cities served</a></p><ul class="ftr-cities"><li><a href="/mortgage-broker-surrey/">Surrey</a></li><li><a href="/mortgage-broker-white-rock/">White Rock</a></li><li><a href="/mortgage-broker-delta/">Delta</a></li><li><a href="/mortgage-broker-langley/">Langley</a></li><li><a href="/mortgage-broker-richmond/">Richmond</a></li><li><a href="/mortgage-broker-vancouver/">Vancouver</a></li><li><a href="/mortgage-broker-north-vancouver/">North Vancouver</a></li><li><a href="/mortgage-broker-burnaby/">Burnaby</a></li><li><a href="/mortgage-broker-new-westminster/">New Westminster</a></li><li><a href="/mortgage-broker-coquitlam/">Coquitlam</a></li><li><a href="/mortgage-broker-port-coquitlam/">Port Coquitlam</a></li><li><a href="/mortgage-broker-port-moody/">Port Moody</a></li><li><a href="/mortgage-broker-maple-ridge/">Maple Ridge</a></li><li><a href="/mortgage-broker-pitt-meadows/">Pitt Meadows</a></li><li><a href="/mortgage-broker-mission/">Mission</a></li><li><a href="/mortgage-broker-abbotsford/">Abbotsford</a></li><li><a href="/mortgage-broker-chilliwack/">Chilliwack</a></li><li><a href="/mortgage-broker-squamish/">Squamish</a></li><li><a href="/mortgage-broker-whistler/">Whistler</a></li><li><a href="/mortgage-broker-victoria/">Victoria</a></li><li><a href="/mortgage-broker-langford/">Langford</a></li><li><a href="/mortgage-broker-saanich/">Saanich</a></li><li><a href="/mortgage-broker-nanaimo/">Nanaimo</a></li><li><a href="/mortgage-broker-courtenay/">Courtenay</a></li><li><a href="/mortgage-broker-kelowna/">Kelowna</a></li><li><a href="/mortgage-broker-west-kelowna/">West Kelowna</a></li><li><a href="/mortgage-broker-penticton/">Penticton</a></li><li><a href="/mortgage-broker-keremeos/">Keremeos</a></li><li><a href="/mortgage-broker-princeton/">Princeton</a></li><li><a href="/mortgage-broker-vernon/">Vernon</a></li><li><a href="/mortgage-broker-invermere/">Invermere</a></li><li><a href="/mortgage-broker-kamloops/">Kamloops</a></li><li><a href="/mortgage-broker-quesnel/">Quesnel</a></li><li><a href="/mortgage-broker-prince-george/">Prince George</a></li><li><a href="/mortgage-broker-terrace/">Terrace</a></li><li><a href="/mortgage-broker-kitimat/">Kitimat</a></li><li><a href="/mortgage-broker-prince-rupert/">Prince Rupert</a></li><li><a href="/mortgage-broker-fort-st-john/">Fort St. John</a></li><li><a href="/mortgage-broker-trail-castlegar/">Trail and Castlegar</a></li><li><a href="/mortgage-broker-fernie/">Fernie</a></li><li><a href="/mortgage-broker-osoyoos-oliver/">Osoyoos and Oliver</a></li><li><a href="/mortgage-broker-revelstoke/">Revelstoke</a></li></ul></div>
+<div><p class="ftr-h"><a href="/bc-mortgage-broker-service-areas/">Cities served</a></p><ul class="ftr-cities"><li><a href="/mortgage-broker-surrey/">Surrey</a></li><li><a href="/mortgage-broker-white-rock/">White Rock</a></li><li><a href="/mortgage-broker-delta/">Delta</a></li><li><a href="/mortgage-broker-langley/">Langley</a></li><li><a href="/mortgage-broker-richmond/">Richmond</a></li><li><a href="/mortgage-broker-vancouver/">Vancouver</a></li><li><a href="/mortgage-broker-north-vancouver/">North Vancouver</a></li><li><a href="/mortgage-broker-burnaby/">Burnaby</a></li><li><a href="/mortgage-broker-new-westminster/">New Westminster</a></li><li><a href="/mortgage-broker-coquitlam/">Coquitlam</a></li><li><a href="/mortgage-broker-port-coquitlam/">Port Coquitlam</a></li><li><a href="/mortgage-broker-port-moody/">Port Moody</a></li><li><a href="/mortgage-broker-maple-ridge/">Maple Ridge</a></li><li><a href="/mortgage-broker-pitt-meadows/">Pitt Meadows</a></li><li><a href="/mortgage-broker-mission/">Mission</a></li><li><a href="/mortgage-broker-abbotsford/">Abbotsford</a></li><li><a href="/mortgage-broker-chilliwack/">Chilliwack</a></li><li><a href="/mortgage-broker-squamish/">Squamish</a></li><li><a href="/mortgage-broker-whistler/">Whistler</a></li><li><a href="/mortgage-broker-vancouver-island/">Vancouver Island</a></li><li><a href="/mortgage-broker-victoria/">Victoria</a></li><li><a href="/mortgage-broker-langford/">Langford</a></li><li><a href="/mortgage-broker-saanich/">Saanich</a></li><li><a href="/mortgage-broker-duncan/">Duncan</a></li><li><a href="/mortgage-broker-nanaimo/">Nanaimo</a></li><li><a href="/mortgage-broker-port-alberni/">Port Alberni</a></li><li><a href="/mortgage-broker-courtenay/">Courtenay</a></li><li><a href="/mortgage-broker-campbell-river/">Campbell River</a></li><li><a href="/mortgage-broker-powell-river/">Powell River</a></li><li><a href="/mortgage-broker-kelowna/">Kelowna</a></li><li><a href="/mortgage-broker-west-kelowna/">West Kelowna</a></li><li><a href="/mortgage-broker-penticton/">Penticton</a></li><li><a href="/mortgage-broker-keremeos/">Keremeos</a></li><li><a href="/mortgage-broker-princeton/">Princeton</a></li><li><a href="/mortgage-broker-vernon/">Vernon</a></li><li><a href="/mortgage-broker-invermere/">Invermere</a></li><li><a href="/mortgage-broker-cranbrook/">Cranbrook</a></li><li><a href="/mortgage-broker-kamloops/">Kamloops</a></li><li><a href="/mortgage-broker-quesnel/">Quesnel</a></li><li><a href="/mortgage-broker-prince-george/">Prince George</a></li><li><a href="/mortgage-broker-terrace/">Terrace</a></li><li><a href="/mortgage-broker-kitimat/">Kitimat</a></li><li><a href="/mortgage-broker-prince-rupert/">Prince Rupert</a></li><li><a href="/mortgage-broker-fort-st-john/">Fort St. John</a></li><li><a href="/mortgage-broker-trail-castlegar/">Trail and Castlegar</a></li><li><a href="/mortgage-broker-nelson/">Nelson</a></li><li><a href="/mortgage-broker-fernie/">Fernie</a></li><li><a href="/mortgage-broker-osoyoos-oliver/">Osoyoos and Oliver</a></li><li><a href="/mortgage-broker-revelstoke/">Revelstoke</a></li></ul></div>
 </div>
-<div class="ftr-legal"><p>© ${new Date().getFullYear()} Resvick Mortgages. Mortgage information on this site is general education, not advice on your file; every approval is subject to lender and insurer underwriting. </p><p class="ftr-links"><a href="/privacy/">Privacy policy</a> <a href="/terms-of-use/">Terms of use</a>${SITE.ga4 ? ' <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>' : ""}</p></div>
+<div class="ftr-legal"><p>© <span data-year>${new Date().getFullYear()}</span> Resvick Mortgages. Mortgage information on this site is general education, not advice on your file; every approval is subject to lender and insurer underwriting. </p><p class="ftr-links"><a href="/privacy/">Privacy policy</a> <a href="/terms-of-use/">Terms of use</a>${SITE.ga4 ? ' <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>' : ""}</p></div>
 </footer>`;
 }
 
@@ -116,21 +117,34 @@ const CLOSE_COPY = {
   situation: ["Let's look at your situation.", "Tell me what's going on. I'll read your file the way a lender will, then tell you what's realistic and what to fix first."],
   tool: ["Got your number? Let's check it against real lenders.", "A calculator gives you a rough answer. A 15-minute call gets you real options."],
   home: ["Let's talk it through.", "One 15-minute call is enough to see where you stand and what to do next. No obligation, and you'll be talking to me, the person who does the work."],
+  rates: ["Want a real rate for your file?", "Rates depend on your income, down payment and property. A 15-minute call is enough to see what lenders would actually offer you."],
+  learn: ["Still have a question?", "Ask me directly. A 15-minute call is free, and you'll get a straight answer for your own situation."],
+  trust: ["Talk to the person who'll do the work.", "Book a 15-minute call. You'll deal with me from the first question to the day your mortgage funds, and after."],
+  legal: ["Questions about this page?", "Call or email me and I'll answer them directly. You can also book a 15-minute call."],
   other: ["Want this run on your numbers?", "Book a 15-minute call and I'll work through your own figures with you. No obligation."]
 };
+const T_RATES = /mortgage-rates|fixed-mortgage-rate|variable-rate|fixed-vs-variable|fixed-or-variable|stress-test-canada|open-vs-closed|bank-of-canada|thirty-year/;
+const T_LEARN = /^\/(mortgage-faq|mortgage-glossary|resources|guides|mortgage-document-checklist|mortgage-application-checklist|what-happens-after-you-apply)\/$/;
+const T_TRUST = /^\/(about-joshua-resvick|partners|refer|lender-comparison-report|mortgage-aftercare-program|how-mortgage-brokers-get-paid|mortgage-broker-vs-bank|bc-mortgage-broker-service-areas|apply|contact)\/$|what-a-mortgage-broker-costs/;
+const T_LEGAL = /^\/(privacy|terms-of-use)\/$/;
 const T_CITY = /^\/mortgage-broker-(?!vs-bank)[a-z-]+\/$/;
 const T_TOOL = /calculator|break-even|equity-estimator|lender-match|mortgage-check|readiness|check-up|-check\/$/;
 const T_RENEW = /renew|switch-mortgage|rate-hold|blend-and-extend|stress-test-exemption|interest-rate-differential|prepayment|penalty|porting|collateral/;
 const T_REFI = /refinanc|cash-out|heloc|second-mortgage|is-it-worth|debt|smith-manoeuvre|readvanceable|reverse-mortgage|equity|consolidat/;
 const T_BUY = /first-time|down-payment|pre-approval|closing-costs|how-much-mortgage|buying-with|accepted-offer|gifted|deposit-loan|presale|foreign-buyers|bridge-financing|downsizing|condo|co-buying|purchase|construction|how-much-suite|pay-off-car|where-can-my-down/;
-const T_SIT = /mortgages-for-|mortgage-for-|self-employed|bad-credit|mortgage-after|behind-on|missed|default|separation|spousal|stated-income|b-lender|private-mortgage|new-to-canada|cosigner|co-sign|student-loans|car-loan|build-credit|camp|first-nations|leasehold|farm|mobile-home|rent-to-own|commercial|investment|airbnb|brrrr|dscr|converting|investor|rental|probation|new-job|without-a-job|appraisal/;
+const T_SIT = /mortgages-for-|mortgage-for-|self-employed|bad-credit|mortgage-after|behind-on|missed|default|separation|spousal|stated-income|no-income|b-lender|private-mortgage|new-to-canada|cosigner|co-sign|student-loans|car-loan|build-credit|camp|first-nations|leasehold|farm|mobile-home|rent-to-own|commercial|investment|airbnb|brrrr|dscr|converting|investor|rental|probation|new-job|without-a-job|appraisal/;
 export function closeType(slug) {
   if (T_CITY.test(slug)) return "city";
+  if (T_LEGAL.test(slug)) return "legal";
+  if (T_TRUST.test(slug)) return "trust";
+  if (T_LEARN.test(slug)) return "learn";
   if (T_TOOL.test(slug)) return "tool";
   if (T_RENEW.test(slug)) return "renew";
   if (T_REFI.test(slug)) return "refi";
   if (T_BUY.test(slug)) return "buy";
   if (T_SIT.test(slug)) return "situation";
+  if (T_RATES.test(slug)) return "rates";
+  if (/fhsa|home-buyers-plan/.test(slug)) return "buy";
   return "other";
 }
 const cityKey = (slug) => slug.replace("/mortgage-broker-", "").replace(/\/$/, "");
@@ -144,7 +158,7 @@ function closeCopy(page) {
 const ctaClose = (o = {}, page = { slug: "" }) => { const [dt, dx] = closeCopy(page); return `<aside class="cta-block" data-cta>
 <p class="close-who" data-nocount><img src="/assets/img/josh-face-360.webp" width="76" height="76" alt="Joshua Resvick, mortgage broker" loading="lazy"><span><b>Joshua Resvick</b>Mortgage broker, Surrey, BC</span></p>
 <h2>${esc(o.title || dt)}</h2><p>${o.text || dx}</p>
-<a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a><a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a></aside>`; };
+<div class="close-btns"><a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a>${(() => { const c = ctaFor(page.slug); return ctaLink(c.alt, "btn btn-ghost", c.key); })()}</div></aside>`; };
 
 export const faq = (items) => `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>${items.map((f) => `<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p></div></details>`).join("")}</section>`;
 
@@ -159,7 +173,7 @@ export function ratesStrip(file = "src/data/rates.json") {
   const rows = (d.rows || []).map((r) => `<tr><th scope="row">${esc(r.term)}</th><td>${r.rate == null ? "Ask for today's rate" : esc(r.rate) + "%"}</td></tr>`).join("");
   return `<section class="rates" data-nocount aria-label="Current rates"><div class="rates-head"><h2>Current rates</h2><p class="small">${d.updated ? "Last updated " + esc(d.updated) + ". " : ""}Rates change — confirm yours. The rate you qualify for depends on your down payment, credit, property and lender.</p></div>
 <table><tbody>${rows}</tbody></table>
-<p class="small">${(d.rows || []).some((r) => r.rate != null) ? "" : "Joshua posts confirmed rates here. Until then, a 15-minute call gets you today's numbers across a wide range of lenders. "}<a href="/mortgage-rates-bc/">How your rate is set</a></p></section>`;
+<p class="small">${(d.rows || []).some((r) => r.rate != null) ? "" : "I post confirmed rates here. Until then, a 15-minute call gets you today's numbers across a wide range of lenders. "}<a href="/mortgage-rates-bc/">How your rate is set</a></p></section>`;
 }
 
 export function reviews(opts = {}) {
@@ -178,7 +192,7 @@ export function reviews(opts = {}) {
 }
 
 // Where reviews appear automatically (all are purchase stories, so they only go on buyer, trust and contact pages).
-const REV_TAG = { "/about-joshua-resvick/": "", "/contact/": "", "/apply/": "", "/refer/": "realtor", "/partners/": "first", "/first-time-home-buyer-bc/": "first", "/mortgage-pre-approval-bc/": "buy", "/first-time-buyer-programs-bc/": "first", "/how-much-mortgage-can-i-afford/": "buy", "/down-payment-guide-bc/": "buy", "/accepted-offer/": "buy", "/mortgage-broker-vs-bank/": "buy", "/how-mortgage-brokers-get-paid/": "buy" };
+const REV_TAG = { "/closing-costs-bc/": "buy", "/cmhc-insurance-bc/": "first", "/gifted-down-payment/": "first", "/deposit-loan-and-borrowed-down-payment/": "first", "/fhsa-bc/": "first", "/buying-with-5-percent-down/": "first", "/mortgage-application-checklist/": "buy", "/presale-mortgages-bc/": "buy", "/about-joshua-resvick/": "", "/contact/": "", "/apply/": "", "/refer/": "realtor", "/partners/": "first", "/first-time-home-buyer-bc/": "first", "/mortgage-pre-approval-bc/": "buy", "/first-time-buyer-programs-bc/": "first", "/how-much-mortgage-can-i-afford/": "buy", "/down-payment-guide-bc/": "buy", "/accepted-offer/": "buy", "/mortgage-broker-vs-bank/": "buy", "/how-mortgage-brokers-get-paid/": "buy" };
 const REV_LIM = { "/contact/": 2, "/apply/": 2 };
 const revFor = (page) => {
   if (page.reviews === false || page.slug === "/") return "";
@@ -228,16 +242,68 @@ export const actionCards = () => `<div class="acts" data-nocount>
 <a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a>
 </div>`;
 const NO_QUICK = new Set(["/apply/", "/accepted-offer/", "/refer/", "/privacy/", "/terms-of-use/", "/mortgage-check/", "/purchase-readiness-check/", "/renewal-check/", "/equity-check/", "/investor-check/", "/self-employed-check/", "/lender-match/", "/thank-you/", "/404.html"]);
-const heroSide = (slug) => NO_QUICK.has(slug) ? "" : `<aside class="hero-side" data-nocount aria-label="Next steps"><a class="btn" href="${SITE.book}" data-evt="book_call_click">Book a 15-minute call</a><a class="btn btn-ghost" href="/apply/" data-evt="apply_click">Start my application</a><p class="side-alt">Not sure yet? <a href="/mortgage-check/" data-evt="checkup_click">Take the two-minute quiz</a>, or call <a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a>.</p></aside>`;
+/**
+ * Decision-matched buttons (audit, Nov 28, 2026). The same "Book a 15-minute call / Start my application" pair ran on 188 pages,
+ * so a renewal reader or a declined borrower was offered an application. Each label says what the 15-minute call is for;
+ * the destination is unchanged (Josh's booking page, the apply form, the reminder form or his phone), and data-cta records the variant.
+ * Returns { key, main: [label, href, evt, stickyLabel], alt: [label, href, evt, stickyLabel] }.
+ */
+const RENEW_CORE = /renew|switch-mortgage|stress-test-exemption|early-renewal-offer/;
+const DECLINED = /bad-credit|mortgage-after-|b-lender|private-mortgage|build-credit|renewal-denied/;
+const DISTRESS = /behind-on|missed-a-mortgage|default-and-foreclosure|payment-deferral/;
+const SELF_EMP = /self-employed|stated-income|no-income|for-contractors|truckers/;
+const REVERSE = /reverse-mortgage/;
+export function ctaFor(slug) {
+  const book = (label, sticky) => [label, SITE.book, "book_call_click", sticky];
+  const apply = ["Start my application", "/apply/", "apply_click", "Start my application"];
+  const call = [`Call ${SITE.phone}`, SITE.phoneHref, "phone_click", "Call me now"];
+  const t = closeType(slug);
+  if (t === "city" || t === "legal") return { key: "default", main: book("Book a 15-minute call", "Book a call"), alt: apply };
+  if (DISTRESS.test(slug)) return { key: "distress", main: book("Get a second opinion this week", "Get a second opinion"), alt: call };
+  if (DECLINED.test(slug)) return { key: "declined", main: book("Talk through why my bank said no", "Why did my bank say no?"), alt: call };
+  if (t === "home" || t === "learn" || t === "trust" || t === "other") return { key: "default", main: book("Book a 15-minute call", "Book a call"), alt: apply };
+  if (t === "renew" && RENEW_CORE.test(slug)) return slug === "/mortgage-renewal-reminder/"
+    ? { key: "renew", main: book("Review my renewal offer", "Review my renewal"), alt: apply }
+    : { key: "renew", main: book("Review my renewal offer", "Review my renewal"), alt: ["Set a renewal reminder", "/mortgage-renewal-reminder/", "reminder_click", "Remind me later"] };
+  if (REVERSE.test(slug)) return { key: "reverse", main: book("Talk through a reverse mortgage", "Book a call"), alt: apply };
+  if (t === "refi") return { key: "refi", main: book("Review my refinance numbers", "Review my numbers"), alt: apply };
+  if (SELF_EMP.test(slug)) return { key: "self-employed", main: book("Check how lenders read my income", "Check my income"), alt: apply };
+  if (t === "buy") return { key: "buy", main: book("Book a 15-minute call", "Book a call"), alt: ["Get pre-approved", "/apply/", "apply_click", "Get pre-approved"] };
+  if (t === "rates" && /rate|fixed|variable|open-vs-closed|bank-of-canada/.test(slug)) return { key: "rates", main: book("Ask about a rate for my file", "Ask about my rate"), alt: apply };
+  if (t === "tool") return { key: "tool", main: book("Go over my result with me", "Go over my result"), alt: apply };
+  if (t === "situation") return { key: "situation", main: book("Talk through my situation", "Book a call"), alt: apply };
+  return { key: "default", main: book("Book a 15-minute call", "Book a call"), alt: apply };
+}
+const ctaLink = (c, cls, i, sticky) => `<a${cls ? ` class="${cls}"` : ""} href="${c[1]}" data-evt="${c[2]}" data-cta="${i}">${esc(sticky ? c[3] : c[0])}</a>`;
+const heroSide = (slug) => { if (NO_QUICK.has(slug)) return ""; const c = ctaFor(slug); return `<aside class="hero-side" data-nocount aria-label="Next steps">${ctaLink(c.main, "btn", c.key)}${ctaLink(c.alt, "btn btn-ghost", c.key)}<p class="side-alt">Not sure yet? <a href="/mortgage-check/" data-evt="checkup_click">Take the two-minute quiz</a>, or call <a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a>.</p></aside>`; };
 
 /** Add ids to h2s and build a "jump to" list for long pages. Returns the new body. */
 // Mid-page "Want to know what you could qualify for?" nudge removed Nov 2026: it repeated word for word on 161 pages.
 function withNudge(page, html) { return html; }
 /** Source notes like "(Statistics Canada, 2021 Census Profile, read October 2026)" read as a smaller, quieter aside so the sentence skims. */
 const wrapCites = (h) => h.replace(/\(([^()<>]{3,200}?, read [A-Z][a-z]+ \d{4})\)/g, '<span class="cite">($1)</span>');
+/**
+ * Calculator-first (audit, Nov 28, 2026): on pages whose purpose is the tool, "The short version" box sat between the hero and the
+ * calculator, so on a phone the form started about 2,000px down. Here the box moves to just after the first calculator, as long as
+ * that calculator is in the first section. Reading order becomes: heading, one intro paragraph, the tool, then the short version.
+ */
+const CALC_FIRST = new Set(["/bc-property-transfer-tax-calculator/", "/how-much-mortgage-can-i-afford/", "/refinance-break-even/", "/mortgage-penalty-calculator/", "/reverse-mortgage-calculator-bc/", "/home-equity-estimator/", "/closing-costs-bc/", "/mortgage-check-up/"]);
+function calcFirst(slug, html) {
+  if (!CALC_FIRST.has(slug)) return html;
+  const s0 = html.indexOf('<aside class="short"'), s1 = html.indexOf("</aside>", s0);
+  const t0 = html.indexOf('<div class="tools">');
+  if (s0 < 0 || s1 < 0 || t0 < 0 || t0 < s1) return html;
+  const h2s = [...html.matchAll(/<h2[\s>]/g)].map((m) => m.index);
+  if (h2s.length > 1 && t0 > h2s[1]) return html; // tool is not in the first section: leave the page alone
+  const re = /<\/?div\b/g; re.lastIndex = t0; let depth = 0, m, t1 = -1;
+  while ((m = re.exec(html))) { depth += m[0] === "<div" ? 1 : -1; if (depth === 0) { t1 = html.indexOf(">", m.index) + 1; break; } }
+  if (t1 < 0) return html;
+  const box = html.slice(s0, s1 + 8);
+  return html.slice(0, s0) + html.slice(s1 + 8, t1) + "\n" + box + html.slice(t1);
+}
 function withTop(page) {
   const t = withToc(page);
-  let html = withNudge(page, wrapCites(t.body));
+  let html = calcFirst(page.slug, withNudge(page, wrapCites(t.body)));
   if (BENCH_PAGES.has(page.slug)) { const box = benchmarksBox(); const i = html.indexOf("</aside>"); if (box) html = i >= 0 ? html.slice(0, i + 8) + "\n" + box + html.slice(i + 8) : box + html; }
   if (page.slug !== "/resources/") return { html, toc: t.toc };
   const blk = latestGuides(4, "Latest guides");
@@ -245,7 +311,8 @@ function withTop(page) {
   return { html: i >= 0 ? html.slice(0, i + 8) + "\n" + blk + html.slice(i + 8) : blk + html, toc: t.toc };
 }
 function withToc(page) {
-  const body = page.body || "";
+  const ck = T_CITY.test(page.slug) ? cityKey(page.slug) : null;
+  const body = ck ? mergeLocal(page.body || "", ck) : (page.body || "");
   if (page.home || NO_QUICK.has(page.slug)) return { body, toc: "" };
   const used = new Set((body.match(/\sid="([^"]+)"/g) || []).map((x) => x.slice(5, -1)));
   const items = [];
@@ -318,22 +385,23 @@ const printRow = (page) => page.print ? `<p class="print-page" data-nocount><but
 
 /** "Rates right now": public benchmark rates on the rate pages (Nov 24, 2026). Data: src/data/benchmarks.json, updated on
  *  Bank of Canada decision days. Hidden at build time once the next decision date is more than 3 days past, so it can't go stale. */
-const BENCH_PAGES = new Set(["/mortgage-rates-bc/", "/variable-rate-mortgage/", "/mortgage-renewal-rates-bc/", "/5-year-fixed-mortgage-rate/", "/3-year-fixed-mortgage-rate/", "/mortgage-rates-vancouver/", "/mortgage-rates-surrey/", "/mortgage-stress-test-canada/"]);
+const BENCH_PAGES = new Set(["/mortgage-rates-bc/", "/bank-of-canada-rate-announcement-dates/", "/variable-rate-mortgage/", "/mortgage-renewal-rates-bc/", "/5-year-fixed-mortgage-rate/", "/3-year-fixed-mortgage-rate/", "/mortgage-rates-vancouver/", "/mortgage-rates-surrey/", "/mortgage-stress-test-canada/"]);
 const longDate = (iso) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 export function benchmarksBox(file = "src/data/benchmarks.json") {
   let d; try { d = JSON.parse(fs.readFileSync(file, "utf8")); } catch { return ""; }
   if (!d.nextDecision || Date.now() > Date.parse(d.nextDecision + "T23:59:00Z") + 3 * 86400000) return "";
-  return `<aside class="bench" data-nocount aria-labelledby="bench-h"><p class="bench-t" id="bench-h">Rates right now</p>
+  const expires = new Date(Date.parse(d.nextDecision + "T23:59:00Z") + 3 * 86400000).toISOString();
+  return `<aside class="bench" data-nocount data-expires="${expires}" aria-labelledby="bench-h"><p class="bench-t" id="bench-h">Rates right now</p>
 <dl class="bench-grid">
 <div><dt>Bank of Canada policy rate</dt><dd>${esc(d.policyRate)}%</dd><p>Set ${longDate(d.policyDate)}</p></div>
 <div><dt>Prime rate at the big banks</dt><dd>${esc(d.prime)}%</dd><p>Since ${longDate(d.primeDate)}. Variable mortgages are priced from prime.</p></div>
 <div><dt>Stress-test floor</dt><dd>${esc(d.qualifyingFloor)}%</dd><p>You qualify at the higher of this or your rate plus 2%.</p></div>
 </dl>
-<p class="small">These are public benchmark rates, not a mortgage quote. Lenders price each mortgage on your down payment, property and term, and fixed rates move with bond yields every day. Next Bank of Canada decision: ${longDate(d.nextDecision)}. ${d.guide ? `What the last decision means: <a href="${d.guide}">read the guide</a>.` : ""}</p></aside>`;
+<p class="small">These are public benchmark rates, not a mortgage quote. Lenders price each mortgage on your down payment, property and term, and fixed rates move with bond yields every day. Next Bank of Canada decision: <a href="/bank-of-canada-rate-announcement-dates/">${longDate(d.nextDecision)}</a>. ${d.guide ? `What the last decision means: <a href="${d.guide}">read the guide</a>.` : ""}</p></aside>`;
 }
 
 /** Sticky bottom bar on phones. */
-const stickyBar = (slug) => NO_QUICK.has(slug) ? "" : `<div class="sticky-cta" data-nocount><a class="sc-main" href="${SITE.book}" data-evt="book_call_click">Book a call</a><a href="/apply/" data-evt="apply_click">${closeType(slug) === "buy" || slug === "/" ? "Get pre-approved" : "Start my application"}</a></div>`;
+const stickyBar = (slug) => { if (NO_QUICK.has(slug)) return ""; const c = ctaFor(slug); const alt = slug === "/" ? ["Get pre-approved", "/apply/", "apply_click", "Get pre-approved"] : c.alt; return `<div class="sticky-cta" data-nocount>${ctaLink(c.main, "sc-main", c.key, true)}${ctaLink(alt, "", c.key, true)}</div>`; };
 
 
 // ---- Internal linking: related guides, page clusters, latest guides (data comes from build.mjs via setLinkData) ----
@@ -341,7 +409,7 @@ let LINK_DATA = { guides: [], labels: {} };
 export function setLinkData(d) { LINK_DATA = { guides: d.guides || [], labels: d.labels || {} }; }
 
 const CLUSTERS = [
-  ["cities", "Other cities Joshua serves", ["/mortgage-broker-surrey/", "/mortgage-broker-white-rock/", "/mortgage-broker-delta/", "/mortgage-broker-langley/", "/mortgage-broker-richmond/", "/mortgage-broker-vancouver/", "/mortgage-broker-north-vancouver/", "/mortgage-broker-burnaby/", "/mortgage-broker-new-westminster/", "/mortgage-broker-coquitlam/", "/mortgage-broker-port-coquitlam/", "/mortgage-broker-port-moody/", "/mortgage-broker-maple-ridge/", "/mortgage-broker-mission/", "/mortgage-broker-abbotsford/", "/mortgage-broker-chilliwack/", "/mortgage-broker-squamish/", "/mortgage-broker-victoria/", "/mortgage-broker-langford/", "/mortgage-broker-saanich/", "/mortgage-broker-nanaimo/", "/mortgage-broker-courtenay/", "/mortgage-broker-kelowna/", "/mortgage-broker-west-kelowna/", "/mortgage-broker-penticton/", "/mortgage-broker-vernon/", "/mortgage-broker-kamloops/", "/mortgage-broker-prince-george/", "/mortgage-broker-pitt-meadows/", "/mortgage-broker-whistler/", "/mortgage-broker-keremeos/", "/mortgage-broker-princeton/", "/mortgage-broker-invermere/", "/mortgage-broker-quesnel/", "/mortgage-broker-terrace/", "/mortgage-broker-kitimat/", "/mortgage-broker-prince-rupert/", "/mortgage-broker-fort-st-john/", "/mortgage-broker-trail-castlegar/", "/mortgage-broker-fernie/", "/mortgage-broker-osoyoos-oliver/", "/mortgage-broker-revelstoke/", "/mortgage-broker-vancouver-island/", "/mortgage-broker-duncan/", "/mortgage-broker-port-alberni/", "/mortgage-broker-campbell-river/", "/mortgage-broker-powell-river/", "/mortgage-broker-cranbrook/", "/mortgage-broker-nelson/"]],
+  ["cities", "Other cities I serve", ["/mortgage-broker-surrey/", "/mortgage-broker-white-rock/", "/mortgage-broker-delta/", "/mortgage-broker-langley/", "/mortgage-broker-richmond/", "/mortgage-broker-vancouver/", "/mortgage-broker-north-vancouver/", "/mortgage-broker-burnaby/", "/mortgage-broker-new-westminster/", "/mortgage-broker-coquitlam/", "/mortgage-broker-port-coquitlam/", "/mortgage-broker-port-moody/", "/mortgage-broker-maple-ridge/", "/mortgage-broker-mission/", "/mortgage-broker-abbotsford/", "/mortgage-broker-chilliwack/", "/mortgage-broker-squamish/", "/mortgage-broker-victoria/", "/mortgage-broker-langford/", "/mortgage-broker-saanich/", "/mortgage-broker-nanaimo/", "/mortgage-broker-courtenay/", "/mortgage-broker-kelowna/", "/mortgage-broker-west-kelowna/", "/mortgage-broker-penticton/", "/mortgage-broker-vernon/", "/mortgage-broker-kamloops/", "/mortgage-broker-prince-george/", "/mortgage-broker-pitt-meadows/", "/mortgage-broker-whistler/", "/mortgage-broker-keremeos/", "/mortgage-broker-princeton/", "/mortgage-broker-invermere/", "/mortgage-broker-quesnel/", "/mortgage-broker-terrace/", "/mortgage-broker-kitimat/", "/mortgage-broker-prince-rupert/", "/mortgage-broker-fort-st-john/", "/mortgage-broker-trail-castlegar/", "/mortgage-broker-fernie/", "/mortgage-broker-osoyoos-oliver/", "/mortgage-broker-revelstoke/", "/mortgage-broker-vancouver-island/", "/mortgage-broker-duncan/", "/mortgage-broker-port-alberni/", "/mortgage-broker-campbell-river/", "/mortgage-broker-powell-river/", "/mortgage-broker-cranbrook/", "/mortgage-broker-nelson/"]],
   ["income", "Mortgages for other jobs and incomes", ["/mortgages-for-first-responders/", "/mortgages-for-military-and-veterans/", "/mortgages-for-nurses-and-healthcare-workers/", "/mortgages-for-single-parents/", "/mortgage-for-contractors/", "/mortgages-for-doctors-and-dentists/", "/mortgages-for-real-estate-agents/", "/mortgages-for-lawyers-accountants-and-engineers/", "/mortgages-for-government-and-city-employees/", "/mortgages-for-teachers-and-school-staff/", "/mortgages-for-retirees-and-seniors/", "/mortgages-for-tech-workers/", "/mortgages-for-truckers-and-owner-operators/", "/mortgages-for-camp-mine-and-shift-workers/", "/new-to-canada-mortgage/", "/newly-self-employed-mortgage/", "/self-employed-mortgage-bc/", "/stated-income-mortgage/"]],
   ["hardship", "If your situation is different", ["/mortgages-during-separation-and-divorce/", "/spousal-buyout-mortgage/", "/mortgage-after-consumer-proposal/", "/mortgage-after-bankruptcy/", "/bad-credit-mortgage-bc/", "/build-credit-for-a-mortgage/", "/missed-a-mortgage-payment/", "/behind-on-mortgage-payments/", "/mortgage-payment-deferral/", "/mortgage-default-and-foreclosure-bc/", "/renewing-mortgage-without-a-job/", "/mortgage-renewal-denied/"]],
   ["property", "Other property types", ["/mobile-home-mortgages-bc/", "/leasehold-mortgages-bc/", "/first-nations-land-mortgages-bc/", "/farm-and-alr-mortgages-bc/", "/commercial-mortgages-bc/", "/condo-and-townhouse-mortgages/", "/airbnb-and-short-term-rental-mortgages/", "/rent-to-own-homes-bc/", "/presale-mortgages-bc/", "/foreign-buyers-bc/", "/brrrr-strategy-canada/", "/converting-your-home-to-a-rental/", "/downsizing-and-your-mortgage/", "/construction-and-self-build-mortgages-bc/", "/second-home-and-vacation-property-mortgages-bc/", "/car-loan-affecting-mortgage/", "/deposit-loan-and-borrowed-down-payment/"]],
@@ -416,6 +484,15 @@ function latestGuides(n, heading) {
   return `<aside class="callout related" data-nocount><p class="callout-t">${esc(heading)}</p><ul>${guides.slice(0, n).map(guideLi).join("")}</ul><p class="small"><a href="/guides/">See all guides</a></p></aside>`;
 }
 
+// Share images: city pages and the cities hub get their own card (made by tools/make-og.py); every other page uses the default.
+const OG_DIR = new URL("../assets/img/og/", import.meta.url);
+function ogImage(slug) {
+  const key = slug === CITIES_HUB ? "cities" : T_CITY.test(slug) ? cityKey(slug) : "";
+  if (key && fs.existsSync(new URL(key + ".jpg", OG_DIR))) return `/assets/img/og/${key}.jpg`;
+  // Topic pages (audit, Nov 28, 2026): a card per page from tools/make-og.py --pages docs/og-page-labels.json, so a shared link names the resource.
+  const pkey = "p-" + (slug === "/" ? "home" : slug.replace(/^\/|\/$/g, "").replace(/\//g, "-"));
+  return fs.existsSync(new URL(pkey + ".jpg", OG_DIR)) ? `/assets/img/og/${pkey}.jpg` : "/assets/img/og-default.jpg";
+}
 /** page: {slug,title,meta,h1,lede,body,faqs,crumbs,schema:[...],home,closing,assets:{calc:bool}} */
 export function render(page) {
   // City pages get the first-time buyer game plan download (email capture) unless they set their own (Nov 25, 2026).
@@ -436,7 +513,10 @@ export function render(page) {
     schemas.push(page.slug === "/contact/" ? { ...biz, "@type": [...biz["@type"]], contactPoint: { "@type": "ContactPoint", contactType: "customer service", telephone: "+1-778-882-5674", email: SITE.email, areaServed: "CA-BC", availableLanguage: "English" } } : biz);
   }
   if (page.faqs && page.faqs.length) schemas.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: page.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/<[^>]+>/g, "") } })) });
-  const hero = page.hero || `<div class="hero-copy"><h1>${page.h1}</h1>${page.lede ? `<p class="lede">${page.lede}</p>` : ""}</div>`;
+  // Calculator pages (audit follow-up, Nov 28, 2026): a jump link under the lede, so the tool is one tap from the first phone screen.
+  const jumpId = CALC_FIRST.has(page.slug) ? ((page.body || "").match(/<section class="tool" id="([^"]+)"/) || [])[1] : null;
+  const jump = jumpId ? `<p class="lede-jump"><a class="btn btn-sm" href="#${jumpId}" data-evt="jump_to_tool">Jump to the calculator</a></p>` : "";
+  const hero = page.hero || `<div class="hero-copy"><h1>${page.h1}</h1>${page.lede ? `<p class="lede">${page.lede}</p>` : ""}${jump}</div>`;
   const top = withTop(page);
   const scripts = (page.calc ? `<script src="${asset("/assets/js/engine.js")}" defer></script><script src="${asset("/assets/js/calc-ui.js")}" defer></script>` : page.quiz ? `<script src="${asset("/assets/js/engine.js")}" defer></script>` : "") + (page.quiz ? `<script src="${asset("/assets/js/quiz.js")}" defer></script>` : "") + ((page.forms || page.calc || page.printable || hasCallback(page)) ? `<script src="${asset("/assets/js/forms.js")}" defer></script>` : "") + (page.print ? `<script src="${asset("/assets/js/print.js")}" defer></script>` : "") + (SITE.turnstileKey && (page.forms || page.quiz || page.calc || page.printable || hasCallback(page)) ? `<script src="${asset("/assets/js/guard.js")}" defer data-key="${SITE.turnstileKey}"></script>` : "") + (SITE.mapsKey && page.slug === "/apply/" ? `<script src="${asset("/assets/js/places.js")}" defer data-key="${SITE.mapsKey}"></script>` : "") + (SITE.ga4 ? `<script src="${asset("/assets/js/consent.js")}" defer data-ga="${SITE.ga4}"></script>` : "");
   return `<!doctype html>
@@ -446,7 +526,7 @@ export function render(page) {
 <link rel="canonical" href="${url}">
 ${page.noindex ? '<meta name="robots" content="noindex,follow">' : ""}
 ${page.alternate ? `<link rel="alternate" hreflang="en-CA" href="${SITE.origin}${page.alternate}"><link rel="alternate" hreflang="${page.lang || "en-CA"}" href="${url}">` : ""}
-<meta property="og:locale" content="en_CA"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(page.title)}"><meta name="twitter:description" content="${esc(page.meta)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Resvick Mortgages"><meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.meta)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE.origin}/assets/img/og-default.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="en_CA"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(page.title)}"><meta name="twitter:description" content="${esc(page.meta)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Resvick Mortgages"><meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.meta)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE.origin}${ogImage(page.slug)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="theme-color" content="#253551">
 
 ${process.env.STAGING ? '<meta name="robots" content="noindex,nofollow">' : ""}
@@ -479,6 +559,7 @@ ${stickyBar(page.slug)}
 ${cookieNotice()}
 ${scripts}
 <script src="${asset("/assets/js/track.js")}" defer></script>
+<script src="${asset("/assets/js/fresh.js")}" defer></script>
 ${(page.scripts || []).map((s) => `<script src="${asset(s)}" defer></script>`).join("")}
 </body></html>`;
 }

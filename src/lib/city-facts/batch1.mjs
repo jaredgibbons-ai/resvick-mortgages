@@ -12,8 +12,8 @@ export default {
     areas: [
       { n: "Metrotown", d: "The City's 2050 plan says new homes here will mostly be high-rise buildings." },
       { n: "Brentwood", d: "The City's 2050 plan expects mostly apartments here, from mid-rise to high-rise." },
-      { n: "Lougheed", d: "The City's 2050 plan expects mostly apartments here, from mid-rise to high-rise." },
-      { n: "Edmonds", d: "The City's 2050 plan expects mostly apartments here, from mid-rise to high-rise." }
+      { n: "Lougheed", d: "Planned mainly for apartments under the 2050 plan, from mid-rise buildings to towers." },
+      { n: "Edmonds", d: "Also set for mostly apartments in the 2050 plan, mid-rise up to high-rise." }
     ],
     mix: "A City report shows 62 percent of Burnaby households owned their home in 2016. It says single-family and two-family homes were 22 percent of housing in 2021.",
     land: "UniverCity, beside SFU on Burnaby Mountain, is on land that SFU still owns. Its site says development parcels are leased for 99 years. Homes there are sold on a prepaid 99-year lease.",
@@ -57,9 +57,9 @@ export default {
     land: "",
     feature: "A single New Westminster lot can legally have both a secondary suite and a laneway or carriage house. To count rental income, expect to show that each unit is authorized. Paying the City's suite utility charge does not make a suite legal.",
     src: [
-      ["City of New Westminster, short-term rentals and bed and breakfasts", "https://www.newwestcity.ca/business_licences/sb_expander_articles/6677.php"],
-      ["City of New Westminster, development projects and infill housing", "https://www.newwestcity.ca/devprojects"],
-      ["City of New Westminster, secondary suite guide (August 2025)", "https://www.newwestcity.ca/database/files/library/Secondary_Suite_Guide_August_2025.pdf"],
+      ["City of New Westminster, short-term rentals and bed and breakfasts", "https://www.newwestcity.ca/business-economy/business-licences-permits/applying-licence"],
+      ["City of New Westminster, Infill Housing Program", "https://www.newwestcity.ca/infillhousing"],
+      ["City of New Westminster, secondary suite guide (August 2025)", "https://www.newwestcity.ca/media/file/secondary-suites-guide"],
       ["City of New Westminster, 2021 Census release findings (council report)", "https://pub-newwestcity.escribemeetings.com/filestream.ashx?DocumentId=15358"],
       ["Province of BC news release on SSMUH extensions", "https://news.gov.bc.ca/releases/2024hous0178-001534"]
     ],
@@ -223,7 +223,7 @@ export default {
 
   "port-coquitlam": {
     str: "Port Coquitlam requires a Short-Term Rental Accommodation business licence application. The bylaw is Business Bylaw 3725. The City's form says the rental address must be the owner's principal residence. That means home for at least 183 days in a calendar year. It also says rented bedrooms cannot have cooking facilities. The form provides for renting one or two bedrooms.",
-    suites: "The City's page says most RS1 to RS4 lots can have 3 to 6 units without rezoning. Its progress report says bylaws were adopted in June 2024. The amending bylaw is No. 4374. Most lots can have up to four units. Lots within 400 metres of a prescribed bus stop can have up to six. A detached coach house can be up to 90 square metres. It cannot contain a secondary suite. The Province's 2024 release gave the Lougheed/Shaughnessy Block area an extension to December 31, 2025. Check the City for where that stands.",
+    suites: "The City's page says most RS1 to RS4 lots can have 3 to 6 units without rezoning. Its progress report says bylaws were adopted in June 2024. The amending bylaw is No. 4374. Most lots can have up to four units. Lots within 400 metres of a prescribed bus stop can have up to six. A detached coach house can be up to 90 square metres. It cannot contain a secondary suite. The Province's 2024 release gave the Lougheed/Shaughnessy Block area a temporary extension, which ran to December 31, 2025. Ask the City which rules apply there now.",
     employers: [
       "Fraser Health, including Foundry Tri-Cities and a planned urgent and primary care centre",
       "School District 43 (Coquitlam), schools in Port Coquitlam",

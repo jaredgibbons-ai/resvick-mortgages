@@ -69,6 +69,7 @@ ${short({
 
 <h2>A note on sources</h2>
 <p>This post describes common lender practice, not a law or a published rule. Each lender sets its own policy on probation and new employment, and policies change. The only way to know for sure is to ask the lender, and your broker can do that for you.</p>
+<p>Before you apply, I read your job letter and pay stubs the way a lender's underwriter would. I did that job for five years. Then I match you with lenders whose rules fit where you are in your new job.</p>
 `,
   faqs: [
     { q: "Can I get a mortgage while on probation?", a: "Often, yes, but lenders vary. Some will approve a buyer on probation if the job is permanent, the pay is clear and the rest of the file is strong. Others want a letter from the employer, or want the probation to finish first. A broker can ask before you apply." },

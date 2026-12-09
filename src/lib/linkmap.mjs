@@ -135,6 +135,7 @@ export const SLUGS = `/
 /mortgage-penalty-calculator/
 /mortgage-pre-approval-bc/
 /mortgage-rate-hold/
+/bank-of-canada-rate-announcement-dates/
 /mortgage-rates-bc/
 /mortgage-rates-surrey/
 /mortgage-rates-vancouver/
@@ -181,12 +182,13 @@ export const SLUGS = `/
 /smith-manoeuvre/
 /spousal-buyout-mortgage/
 /stated-income-mortgage/
+/no-income-verification-mortgage-bc/
 /stress-test-exemption-switching-lenders/
 /switch-mortgage-lenders-at-renewal/
 /variable-rate-mortgage/
 /guides/`.split("\n");
 
-export const ANCHORS = ["payment","affordability","down-payment","closing-costs","cmhc","renewal","penalty","prepayment","compare","offset","consolidation","readvanceable","sale-proceeds","mli","suite-checker","quiz"];
+export const ANCHORS = ["payment","affordability","down-payment","closing-costs","cmhc","renewal","penalty","prepayment","compare","offset","consolidation","readvanceable","sale-proceeds","suite-checker","quiz"];
 
 export const isCanonical = (href) => {
   const [path, hash] = href.split("#");
