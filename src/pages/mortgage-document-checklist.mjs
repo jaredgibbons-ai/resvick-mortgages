@@ -63,6 +63,8 @@ ${form}
 <p>This is where the income documents come in. Ask your employer for the letter early, because some payroll teams take a week or more. Download your tax slips from your CRA account. I'll confirm the exact list for the lender I have in mind, since lenders don't all ask for the same things. The page on <a href="/mortgage-pre-approval-bc/">mortgage pre-approval</a> shows how a checked pre-approval differs from a guess.</p>
 <h3>When your offer is accepted</h3>
 <p>Now the property paper arrives. You'll need the signed contract, and for a condo the strata documents. Gift letters and sale contracts belong here too. Subject dates are short, so having the rest ready lets you spend your time on the property. If you have just had an offer accepted, the <a href="/accepted-offer/">accepted offer page</a> lets me see your dates at once.</p>
+<h3>If your purchase lands near a holiday</h3>
+<p>Banks and other lenders close on statutory holidays, and many people take time off around them. Your subject dates and completion date don't move because of that. If your offer could land near a long weekend or the Christmas break, gather your documents well ahead. Ask for your letter of employment before payroll goes on holiday, and finish any money transfers early.</p>
 <h3>Between approval and closing</h3>
 <p>Keep everything the way it is. Don't open new credit, change jobs, finance a car or move large sums between accounts without calling first. The <a href="/mortgage-application-checklist/">application checklist</a> explains the six problems that sink files at this stage.</p>
 

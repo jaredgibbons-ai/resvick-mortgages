@@ -51,9 +51,14 @@ ${cta({ title: "Want to know your real number before you shop?", text: "Book a 1
 </ul>
 <p>If your credit is the issue, the <a href="/build-credit-for-a-mortgage/">credit building guide</a> shows what to fix first and in what order.</p>
 
+<h2>Why sellers care, and when to get one</h2>
+<p>Get pre-approved before you start viewing homes, not after. It gives you and your REALTOR® a clear price range, so you only look at homes you can actually buy.</p>
+<p>It also helps when you make an offer. When a buyer comes in pre-approved, the deal tends to move faster and with fewer surprises. Some sellers prefer pre-approved buyers, because the sale is less likely to fall apart over money.</p>
+<p>Pre-approval is also the right time to choose the kind of mortgage you want. Fixed or variable, the length of the term and the fine print are all easier to weigh before an offer deadline is ticking. The <a href="/guides/questions-to-ask-before-you-sign-a-mortgage/">questions to ask before you sign</a> are a good place to start. If the home you have in mind needs work, read how <a href="/guides/mortgage-on-a-fixer-upper-bc/">a fixer-upper changes your financing</a> first.</p>
+
 <h2>How long it takes</h2>
 <p>The time depends mostly on how complete your documents are. A buyer with employment income, a clean credit report and statements ready can move quickly. A file with missing documents, explanation letters or unclear income takes longer. Every gap becomes a question the lender needs answered before it will commit. The easiest way to shorten the process is to gather the documents before you ask.</p>
-<p>A lender's pre-approval usually carries an expiry date and a rate hold for a limited period, and the length varies by lender. Ask for the terms in writing. If your shopping takes longer than the hold, the approval can usually be refreshed, but it is another review of your file.</p>
+<p>A lender's pre-approval usually carries an expiry date and a rate hold for a limited period. Many hold for roughly 90 to 120 days, but the length varies by lender. Ask for the terms in writing. If your shopping takes longer than the hold, the approval can usually be refreshed, but it is another review of your file.</p>
 
 <h2>How I approach it</h2>
 <p>My background includes underwriting mortgage files at volume, and I do a pre-approval the way an underwriter would. I read your documents looking for the reasons a lender might hesitate, then fix or explain them before the file goes anywhere. The goal is a pre-approval that holds up when it is tested, not one that merely produces an attractive number.</p>
@@ -75,7 +80,7 @@ export default {
     { q: "What is the difference between pre-approval and pre-qualification?", a: `A pre-qualification is an estimate from numbers you provide, and nothing is checked. A pre-approval means a lender has reviewed your income documents, credit and down payment and has agreed, subject to the property, to lend a stated amount. Only the second is something you can rely on when making an offer.` },
     { q: "Can I get a mortgage pre-approval without a credit check?", a: `A real one needs your credit report, because credit is one of the things being verified. A rate quote or an online estimate can be done without a credit check, but it is not a pre-approval. If someone offers an approval without looking at your credit, treat the number as a guess.` },
     { q: "Does a pre-approval guarantee I will get the mortgage?", a: `No. It is conditional on the property being approved and on your finances staying the same until closing. An appraisal, strata documents, a job change or new debt can all change the outcome, which is why the file is reviewed again before the lender funds.` },
-    { q: "How long does a pre-approval last?", a: `The length varies by lender, and so does the rate hold that comes with it. Ask for the expiry date and the hold period in writing. If you are still shopping when it ends, it can usually be refreshed, though your file will be reviewed again.` },
+    { q: "How long does a pre-approval last?", a: `Many lenders hold a pre-approval for roughly 90 to 120 days, but the length varies by lender, and so does the rate hold that comes with it. Ask for the expiry date and the hold period in writing. If you are still shopping when it ends, it can usually be refreshed, though your file will be reviewed again.` },
     { q: "Which documents should I gather first?", a: `Photo ID, recent pay stubs and a letter of employment if you are employed, tax notices of assessment from CRA, and statements for the account holding your down payment. Self-employed buyers also need tax returns and business financials. I'll confirm the exact list for your situation.` }
   ]
 };

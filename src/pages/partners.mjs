@@ -57,7 +57,7 @@ ${short({ answer: "Buying a home takes a team. A mortgage broker, a REALTOR® an
 <li><strong>The REALTOR®.</strong> Your REALTOR® helps you find a home, writes the offer, and negotiates the price and conditions. A good one also keeps the dates straight.</li>
 <li><strong>The lawyer or notary.</strong> This person handles the legal side of closing. They check the title, prepare the documents, collect the money and register the sale.</li>
 </ul>
-<p>Other people join along the way. A home inspector is one. A strata manager, for condos, is another. But these three are the core. If they talk to each other early, closing day tends to go smoothly.</p>
+<p>Other people join along the way. A home inspector is one. They usually come in once you're serious about a home, during the subject period, before you remove conditions. In BC, home inspectors must be licensed. A strata manager, for condos, is another. But these three are the core. If they talk to each other early, closing day tends to go smoothly.</p>
 
 ${callout("Good to know", "<p>The people below are independent businesses. They are not part of Xeva Mortgage or Resvick Mortgages. You are free to use someone else, and I will work with whoever you choose.</p>")}
 
