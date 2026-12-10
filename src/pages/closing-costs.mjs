@@ -58,6 +58,17 @@ ${cta({ title: "Get your cash-to-close number checked", text: "I'll go through y
 </ul>
 <p>None of these is large alone, but together they can add up. The calculator has an "other" field for them. Put in a figure you are comfortable with, rather than leaving it blank.</p>
 
+<h2>After the keys: the costs that keep coming</h2>
+<p>Closing costs are a one-time hit. A budget also has to cover what owning the home costs every month, beyond the mortgage payment. First-time buyers are often surprised by how many of these there are.</p>
+<ul>
+<li><strong>Property tax.</strong> Billed by your city every year. Some lenders collect it with your mortgage payment, and others leave it to you.</li>
+<li><strong>Heating and utilities.</strong> An older house, or a bigger one, can cost far more to heat than a condo.</li>
+<li><strong>Strata fees.</strong> Due every month on a condo or townhouse, and they can rise.</li>
+<li><strong>Home insurance.</strong> Required by your lender from completion day on.</li>
+<li><strong>Upkeep.</strong> Roofs, furnaces and hot water tanks all wear out. Set something aside each month.</li>
+</ul>
+<p>Lenders count property tax, heating and part of any strata fee when they work out what you can afford. The <a href="/how-much-mortgage-can-i-afford/">affordability calculator</a> includes them, so you see the full monthly cost and not just the loan.</p>
+
 <h2>How the first-time buyer programs reduce the total</h2>
 <p>The programs available to first-time buyers do different jobs. The transfer tax exemption and the GST rebate reduce closing costs directly. The FHSA and the Home Buyers' Plan help fund the down payment. The 30-year insured amortization lowers the monthly payment.</p>
 <p>A buyer can qualify for some and not others, because "first-time buyer" is defined separately in each program. The <a href="/first-time-buyer-programs-bc/">first-time buyer programs guide</a> shows the four tests side by side. The <a href="/first-time-home-buyer-bc/">first-time home buyer hub</a> puts them in order.</p>

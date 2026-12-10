@@ -71,6 +71,11 @@ ${cta({ title: "Run it against your real documents", text: "The calculator uses 
 <h2>What the number is and is not</h2>
 <p>The result is an estimate for planning. A lender confirms your income, credit and the property before any approval, and individual lenders apply their own policies. Use the number to set a search range, but keep your comfort in mind. The most a lender will approve isn't the same as what makes sense for your budget. For the full sequence, read the <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a>, then <a href="/contact/">contact me</a> to review your own file.</p>
 
+<h3>Approved isn't the same as comfortable</h3>
+<p>Being approved for an amount doesn't mean carrying that payment fits your life. Treat the approval as a ceiling, not a target.</p>
+<p>To find your real number, add up the full monthly cost of owning: the mortgage payment, property tax, heating, any strata fee and home insurance. Then compare it with what you spend now on rent and savings. If the total leaves no room for the rest of your life, aim lower. The <a href="/closing-costs-bc/">closing costs guide</a> lists the costs that keep coming after you move in.</p>
+<p>Your budget also protects the deal itself. A lender may refuse to finance a home if the offer price is higher than what you can afford, or higher than the home's appraised value. So narrow your search to homes that fit both your lifestyle and your pre-approved budget, and the financing is far less likely to fall apart after the offer.</p>
+
 ${callout("A practical rule", "<p>Run the calculator three ways: with your best case, your likely case and a case where your income drops a little. If the payment still works in the third, the number is solid.</p>")}
 `;
 
@@ -83,6 +88,7 @@ export default {
   faqs: [
     { q: "How much house can I afford in BC?", a: "It depends on your income, debts, down payment and the stress test. Lenders usually cap housing costs near 39% of gross income and all debts near 44%, at the higher of your rate plus 2% or 5.25%. The affordability calculator on this page turns that into a price range." },
     { q: "How do lenders calculate how much I can borrow?", a: `They test your gross income against two ratios, GDS at 39% and TDS at 44% for insured mortgages, using the qualifying rate, which is the greater of your contract rate plus 2% or 5.25%. The lower result sets your limit, and lender policy on income and debts adjusts it further.` },
+    { q: "If I'm approved for a certain amount, should I spend all of it?", a: "Not necessarily. An approval is the most a lender will lend, not what is comfortable for you. Add up the full monthly cost, including property tax, heating, strata fees and insurance, and make sure it still leaves room for savings and the rest of your life." },
     { q: "Is there a rule that I can borrow 4.5 times my income?", a: `No. That figure comes from a regulator's portfolio limit on how many high loan-to-income mortgages a lender can write each quarter. It is not a cap on borrowers. Your limit comes from the debt service ratios, the qualifying rate and the lender's own policies.` },
     { q: "Do I need to count credit card payments as debt?", a: `Yes. Lenders include a payment for every credit card and line of credit on your report, calculated by their own method. Paying off a card before applying removes its payment from your ratios, which helps most when total debt service is the ratio limiting you.` },
     { q: "Why does my bank's number differ from this calculator?", a: `Lenders differ in how they count income, rental income and debts, and some use different limits for uninsured mortgages. This tool uses the standard insured ratios. A broker can show you how several lenders would treat your file, and which gives the highest approval.` },

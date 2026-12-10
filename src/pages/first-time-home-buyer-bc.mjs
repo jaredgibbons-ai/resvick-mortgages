@@ -36,6 +36,16 @@ ${cta({ title: "Not sure which number to start with?", text: "Book a 15-minute c
 <p>A pre-approval is the point where a lender actually reads your file. It isn't a rate quote. It isn't a prequalification either, which is often just math on numbers you typed in yourself. A proper pre-approval checks your income documents, your credit and where your down payment came from. Then it tells you the price range you can shop in. It doesn't guarantee the final mortgage, because the property still has to pass the lender's review.</p>
 <p>Why do it before you start viewing homes? Knowing your real number changes which homes you look at. It also lets you move fast when the right one shows up. <a href="/mortgage-pre-approval-bc/">The pre-approval guide</a> explains what gets verified, what doesn't, and which documents to bring. The <a href="/mortgage-application-checklist/">application checklist</a> covers the six problems that most often sink applications. Check your own file before anyone else does.</p>
 
+<h2>Build your team before you browse</h2>
+<p>You don't buy a house alone. Four people usually do the heavy lifting, and it helps to line them up before you fall for a listing.</p>
+<ul>
+<li><strong>A mortgage specialist, first.</strong> The earlier, the better. I'll explain the process, show you what you can realistically afford, walk you through your options and set up your pre-approval. Once you find the home, I design the mortgage around that purchase.</li>
+<li><strong>A REALTOR®.</strong> They bring local market knowledge, access to listings and negotiating experience.</li>
+<li><strong>A home inspector.</strong> Once you're serious about a home, a licensed inspector checks its condition before you commit. In BC, home inspectors must be licensed.</li>
+<li><strong>A lawyer or notary.</strong> They handle the legal side: the contract review, the title transfer and the closing itself.</li>
+</ul>
+<p>The <a href="/partners/">partners page</a> explains who does what and lists people I know, though you're free to use anyone licensed. Before your first lender meeting, save the list of <a href="/guides/questions-to-ask-before-you-sign-a-mortgage/">questions to ask before you sign</a>. Then gather your paperwork with the free <a href="/mortgage-document-checklist/">document checklist</a>.</p>
+
 <h2>The buying timeline</h2>
 <p>The exact calendar depends on your situation, but the order is almost always the same:</p>
 <ol>
@@ -55,6 +65,7 @@ ${cta({ title: "Not sure which number to start with?", text: "Book a 15-minute c
 <li><strong>Forgetting a debt.</strong> Car loans, lines of credit and even the minimum payment on a credit card all count in your ratios.</li>
 <li><strong>Moving money around.</strong> Big unexplained deposits in the months before you apply create questions, and questions take time to answer.</li>
 <li><strong>Changing jobs or taking on new credit mid-process.</strong> The lender looks at your file again before funding, so a change between approval and closing can matter more than you'd think.</li>
+<li><strong>Falling for a project home before checking the financing.</strong> A lender approves the house as well as you. See how <a href="/guides/mortgage-on-a-fixer-upper-bc/">fixer-uppers change your financing</a> before you write the offer.</li>
 <li><strong>Getting only one quote.</strong> One lender's offer can't show you what the market is offering. See how a broker compares in <a href="/mortgage-broker-vs-bank/">mortgage broker versus bank</a>.</li>
 </ul>
 
