@@ -20,7 +20,7 @@ ${short({
 <li><strong>They look at outbuildings and farm infrastructure differently.</strong> Barns, workshops, greenhouses, irrigation and fencing may get modest value, or none. Specialized facilities may be a reason to send the file to a commercial or agricultural desk.</li>
 <li><strong>They ask what the property is used for.</strong> A home with a hobby garden is residential. A property with meaningful farm income and farm status for property tax is a working farm. Many residential lenders will not finance that as a residence at all. The line is drawn on use, income and zoning, not on acreage alone.</li>
 </ul>
-<p>The practical result is simple. Expect a larger down payment than on a city house. Expect a longer appraisal process and a smaller set of lenders.</p>
+<p>The practical result is simple. Expect a larger down payment than on a city house. Expect a longer appraisal process and a smaller set of lenders. For local examples, see the <a href="/mortgage-broker-delta/">Delta page</a> on Ladner farmland and the <a href="/mortgage-broker-mission/">Mission page</a> on rural lots near Hatzic and Dewdney.</p>
 <p>Mortgage insurance is available on some acreages with a modest land component. The insurer's rules on acreage, outbuildings and use apply. So 5 percent down is possible on a residential acreage, but not on a farm. Run the numbers in the <a href="/mortgage-calculators/#affordability">affordability calculator</a> with the down payment the lender will require, not the one the price suggests.</p>
 
 <h2>The ALR, and what it does to a mortgage</h2>

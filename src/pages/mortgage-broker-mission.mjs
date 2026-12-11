@@ -3,8 +3,9 @@ import { short } from "../lib/short.mjs";
 import { censusTable } from "../lib/city-census.mjs";
 import { nearbyCallout } from "../lib/nearby.mjs";
 import { cityFacts } from "../lib/city-facts.mjs";
+import { costToBuy } from "../lib/cost-to-buy.mjs";
 
-const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-mission/#service", url: SITE.origin + "/mortgage-broker-mission/", areaServed: [{ "@type": "City", name: "Mission", containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } }, { "@type": "AdministrativeArea", name: "Fraser Valley" }] };
+const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-mission/#service", url: SITE.origin + "/mortgage-broker-mission/", areaServed: [{ "@type": "City", name: "Mission", containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } }, { "@type": "Place", name: "Hatzic", containedInPlace: { "@type": "City", name: "Mission" } }, { "@type": "Place", name: "Silverdale", containedInPlace: { "@type": "City", name: "Mission" } }, { "@type": "AdministrativeArea", name: "Fraser Valley" }] };
 
 const body = `
 ${short({
@@ -26,6 +27,9 @@ ${ratesStrip()}
 <p>Mission's median household income was $98,000 for 2020, and 16.5 percent of workers were self-employed. Construction was the biggest industry, then retail and health care. (Statistics Canada, 2021 Census Profile, read October 2026). A construction-led city means many buyers have trades pay or run their own crew. Others commute west on the train or the highway for wages from a bigger employer. Each group gets read differently, so tell me how you are paid and for how long.</p>
 ${censusTable("mission")}
 
+${costToBuy("Mission", [["Typical house", 993000]], "Lower Mainland")}
+<p>That typical value was down 4 percent from the year before. (BC Assessment, Lower Mainland 2026 Property Assessments, January 2, 2026, read December 2026). It sits above the $860,000 point where the first-time buyer transfer tax exemption ends. So a first-time buyer at that price pays the full tax. Buyers moving up the valley often cover the down payment with equity from a sale. First-time buyers more often look at townhouses or a house with a legal suite to make the numbers work.</p>
+
 <h2>Silverdale, Cedar Valley and new construction</h2>
 <p>Silverdale and Cedar Valley are two of Mission's longtime localities, and new building has reached Silverdale in particular. A large master-planned community at Silverdale broke ground in late 2020, starting with a townhouse phase (Business in Vancouver, December 2020, read October 2026).</p>
 <p>New builds come with their own mortgage steps. A presale may complete a year or more after you sign. A new home may carry GST, and the first-time buyer rebate has its own rules. Some builders offer a price that depends on using their lender or lawyer. Compare that against your own options before you agree.</p>
@@ -42,6 +46,17 @@ ${censusTable("mission")}
 <p>Registered status could only be gained in an initial enrollment window. The City's current page says that window closed on May 16, 2024. Earlier City notices named April 2, 2024. A later City news item says Council extended the window to May 16 (City of Mission, Secondary Suites Program Initial Enrollment Window Extended, April 17, 2024, read October 2026). To add or recommission a suite now, you apply to the City's Building Division for a permit (City of Mission, Secondary Suites Program page, read October 2026).</p>
 <p>Provincial rules also changed what lots can hold. The City says it must allow up to four units on most single-family lots inside its urban growth boundary. A building permit is still needed for any new unit (City of Mission, Provincial Housing Targets page, read October 2026). Zoning differs by lot. If a suite matters to your purchase, confirm its status and the lot's rules with the City.</p>
 <p>For a lender, status matters. A certified suite is the easiest to document, and many lenders count a share of the rent. A registered or unregistered suite is a harder case. Ask the seller which status the suite has and ask for the paperwork. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> explains how lenders count rent.</p>
+
+<h2>Construction, private and commercial mortgages in Mission</h2>
+<p>Construction is Mission's biggest industry, and the city still has room to build. That shapes the files I see here as much as the buyers moving in.</p>
+<h3>Building or adding units on a Mission lot</h3>
+<p>Inside the urban growth boundary, the City says most single-family lots with water and sewer can hold up to four units. Land outside that line is not covered, so check servicing and zoning early. (City of Mission, Small-Scale Multi-Unit Housing, read October 2026). Building loans are paid in draws as stages are finished and inspected, so keep cash on hand to pay trades in between. If you will build a new home yourself, BC Housing's owner builder rules also apply. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> covers both.</p>
+<h3>Self-employed trades</h3>
+<p>One Mission worker in six was self-employed in 2021, many of them in the trades. Expect a lender to ask for two years of returns, plus financial statements for an incorporated business. When write-offs shrink your taxable income, a B lender may read your business another way, for a higher rate. Start with the <a href="/mortgage-for-contractors/">contractor page</a>.</p>
+<h3>Private mortgages in Mission</h3>
+<p>Private money is short-term lending secured mostly by equity. In Mission it tends to bridge a move, when the new home closes before the old one sells. It can also cover a rural property no bank will take as it stands. The cost is higher, and fees appear on BCFSA's Form 1A before you commit. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>, and compare it with a regular <a href="/bridge-financing/">bridge loan</a>.</p>
+<h3>Commercial property in Mission</h3>
+<p>Trades owners often want their own shop or yard instead of renting one. I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a> to buy or refinance a shop, a yard or a mixed-use building. The lender reviews the property and the business behind it. On commercial work the borrower pays my fee, which I disclose in writing before you sign.</p>
 
 <h2>What I do for Mission clients</h2>
 <ol>
@@ -71,7 +86,7 @@ ${cta({ title: "Talk to a broker who serves Mission", text: "Book a 15-minute ca
 
 export default {
   slug: "/mortgage-broker-mission/",
-  h1: "Mortgage broker serving Mission, BC",
+  h1: "Mortgage broker in Mission, BC: moving up the valley, building and buying",
   lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Mission from my Surrey office by phone and video. Buyers moving up the valley, new construction, rural land and suites, handled the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Mission", "/mortgage-broker-mission/"]],
   nav: "/about-joshua-resvick/",
@@ -82,6 +97,8 @@ export default {
     { q: "Will a lender count the rent from a suite in a Mission home?", a: "Often, if the suite is certified through a building permit. Many lenders count a share of documented rent. A registered suite, or one with no paperwork, is harder to count, and the share varies by lender. The City says its registration window closed in 2024, so ask the seller for the suite's status and the paperwork before you offer." },
     { q: "Can I get a mortgage on a rural property near Hatzic or Dewdney?", a: "Often, but not with every lender. Many ask for a water test and a septic inspection, and some limit how much land value they count. They may decline where the land is mainly a business. Identify the property type with me before the offer is written." },
     { q: "Do builders in Mission require me to use their lender?", a: "Usually not. Builders may offer a price or incentive that depends on using their lender or lawyer, so compare it with your other options first. A presale also needs a rate hold and final approval at completion. I compare both paths in writing." },
-    { q: "Do I have to travel to Surrey to work with you?", a: "No. Most files are done by phone, video and secure document exchange, and your appraiser and lawyer are local to you. If you'd rather meet in person, ask on the first call. My office is in Surrey, and there's no Mission branch." }
+    { q: "Do I have to travel to Surrey to work with you?", a: "No. Most files are done by phone, video and secure document exchange, and your appraiser and lawyer are local to you. If you'd rather meet in person, ask on the first call. My office is in Surrey, and there's no Mission branch." },
+    { q: "How much do I need to buy a typical house in Mission?", a: "At BC Assessment's typical 2026 value of $993,000, the minimum down payment is $74,300. The mortgage is insured below 20 percent down, so a CMHC premium is added to the loan. The price is above the first-time buyer transfer tax limit, so plan for the full tax plus legal fees." },
+    { q: "Can I get a construction mortgage to build in Mission?", a: "Often, yes. A construction mortgage pays out in stages as the work is checked, so you need cash for the gaps between draws. Lots inside the urban growth boundary with water and sewer can often hold up to four units. Confirm your lot's zoning and servicing with the City first." }
   ]
 };
