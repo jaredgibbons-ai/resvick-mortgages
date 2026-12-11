@@ -11,6 +11,7 @@ ${short({ answer: "The Bank of Canada announces its policy rate eight times a ye
 <p>Here's the schedule. Each row disappears once the date has passed, so the top row is always the next announcement.</p>
 ${bocTable()}
 <p>The Bank publishes the full year's schedule in advance, usually the summer before. It rarely moves a date. When it does, it says so on its website. If a date ever matters to a decision you're making, like when to lock a rate, check it there too.</p>
+<p>Before each decision I post a preview, and on the day I post what the Bank decided. The next one is the <a href="/guides/bank-of-canada-january-2027-preview/">January 27, 2027 preview</a>.</p>
 
 <h2>What happens on announcement day</h2>
 <p>Here's how the morning usually goes, in BC time.</p>
