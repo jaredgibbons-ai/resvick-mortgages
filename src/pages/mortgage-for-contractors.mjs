@@ -46,6 +46,7 @@ ${short({ answer: "Contractors and tradespeople can get a mortgage, but lenders 
 <h2>Seasonal income and the stress test</h2>
 <p>Seasonal work isn't a problem in itself. A lender averages it across the year and across two years. A roofer who works April to November every year is a predictable borrower. What lenders dislike is a gap with no explanation, or income that's trending down.</p>
 <p>The <a href="/mortgage-calculators/#affordability">affordability calculator</a> applies the qualifying rate and standard ratios to any income you enter. So run it twice. First, use the net figure from your return. Then use the figure a stated-income or add-back lender might use. The gap between the two is what depends on lender choice and how the file is put together.</p>
+<p>Contract work tied to big northern projects has its own wrinkles, from camp allowances to contracts that renew each season. My <a href="/mortgage-broker-terrace/">Terrace</a> and <a href="/mortgage-broker-fort-st-john/">Fort St. John</a> pages cover how lenders read that pay in those towns.</p>
 
 <h2>My process for a contractor file</h2>
 <ol>

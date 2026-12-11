@@ -10,6 +10,7 @@ ${short({
 <h2>A strata purchase is two files, not one</h2>
 <p>When you buy a detached house, the lender looks at you and the house. When you buy a condo or a townhouse in British Columbia, the lender looks at three things. They are you, the unit, and the strata corporation that owns the building around it. That third file is the one most buyers have never seen before. It's also the one that most often changes an approval late in the process.</p>
 <p>Some stratas have a thin contingency reserve, a looming special levy, a lawsuit over the building envelope, or a depreciation report full of deferred work. Any of these can turn a clean personal application into a decline. Or you may get an approval with a smaller mortgage than you planned.</p>
+<p>For many first-time buyers, a strata home is the first step in. In Delta, for example, BC Assessment's typical 2026 condo or townhouse value is under the first-time buyer transfer tax limit, while the typical house is not. The <a href="/mortgage-broker-delta/">Delta page</a> shows the numbers side by side.</p>
 
 <h2>The strata documents a lender expects to see</h2>
 <p>Under the BC Strata Property Act, a strata corporation must provide a set of documents on request. A buyer's offer is usually made subject to reviewing them. Lenders ask for the same set, either directly or through the appraiser. An underwriter reads them for different reasons than you do.</p>

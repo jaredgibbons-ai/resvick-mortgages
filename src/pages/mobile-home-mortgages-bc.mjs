@@ -38,6 +38,7 @@ ${short({
 <p>The other insurers have similar programs. Their appetite for older homes and rural locations varies.</p>
 <p>On owned land, lenders focus on a few things. They look at the home's age and condition, the foundation and whether the home is permanently fixed. They check the land's zoning and access. And they rely on the appraisal. In rural areas that can take longer, and may give less weight to the home than to the land.</p>
 <p>Run your numbers through the <a href="/mortgage-calculators/#affordability">affordability calculator</a>. The <a href="/down-payment-guide-bc/">down payment guide</a> explains how the 5 percent minimum works and where the money can come from.</p>
+<p>Local zoning can add its own rules. Fort St. John, for example, limits how old a manufactured home can be in some zones when the building permit is issued. The <a href="/mortgage-broker-fort-st-john/">Fort St. John page</a> has the details.</p>
 
 ${cta({ title: "Looking at a manufactured home and not sure how it will finance?", text: "Tell me three things: owned or rented land, the home's year and label, and the park. I'll tell you which lenders are realistic and what terms to expect, before you write an offer." })}
 

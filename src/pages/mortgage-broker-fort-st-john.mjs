@@ -4,7 +4,7 @@ import { censusTable } from "../lib/city-census.mjs";
 import { nearbyCallout } from "../lib/nearby.mjs";
 import { cityFacts } from "../lib/city-facts.mjs";
 
-const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-fort-st-john/#service", url: SITE.origin + "/mortgage-broker-fort-st-john/", areaServed: [{ "@type": "City", name: "Fort St. John", containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } }, { "@type": "City", name: "Taylor" }, { "@type": "AdministrativeArea", name: "Peace River Regional District" }] };
+const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-fort-st-john/#service", url: SITE.origin + "/mortgage-broker-fort-st-john/", areaServed: [{ "@type": "City", name: "Fort St. John", containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } }, { "@type": "City", name: "Taylor" }, { "@type": "Place", name: "Charlie Lake", containedInPlace: { "@type": "AdministrativeArea", name: "Peace River Regional District" } }, { "@type": "AdministrativeArea", name: "Peace River Regional District" }] };
 
 const body = `
 ${short({
@@ -32,6 +32,17 @@ ${ratesStrip()}
 <li><strong>Truckers and owner-operators.</strong> Lenders usually want two years of returns and look at net income. See the <a href="/mortgages-for-truckers-and-owner-operators/">trucker page</a> and the <a href="/self-employed-mortgage-bc/">self-employed hub</a>.</li>
 <li><strong>If a job just ended.</strong> A recent layoff changes the file. Tell me early, because lenders judge new work, severance and gaps in different ways.</li>
 </ul>
+
+<h2>Getting pre-approved before you start work in Fort St. John</h2>
+<p>Many Fort St. John buyers line up the mortgage before they arrive. Some are moving from Alberta or the Lower Mainland for a new job. Others already work a rotation here and are ready to stop renting. Either way, a pre-approval sets your price range before you book a trip to look at homes.</p>
+<p>Here is what a lender will want to see:</p>
+<ul>
+<li><strong>Your job in writing.</strong> A signed offer or an employer letter with your start date, pay rate, hours and rotation schedule. If you are on probation, say so up front.</li>
+<li><strong>Your pay history.</strong> Recent pay stubs, plus two years of T4s if overtime or premiums are part of your pay.</li>
+<li><strong>Your down payment.</strong> About 90 days of statements for the account it sits in, or a signed gift letter if family is helping.</li>
+<li><strong>Your debts.</strong> Every monthly payment counts against you. Hold off on a new truck or quad until after you close.</li>
+</ul>
+<p>A pre-approval usually holds a rate for a set time, and the length varies by lender. Lenders care about your income, credit and down payment, not your current address. So you can start from Grande Prairie, Kelowna or a camp. The <a href="/mortgage-pre-approval-bc/">pre-approval guide</a> covers the rest, and the <a href="/mortgage-document-checklist/">document checklist</a> lists the paperwork.</p>
 
 <h2>Incomes in Fort St. John</h2>
 <p>Fort St. John's median household income was $102,000 for 2020. About 9.5 percent of workers were self-employed, or 1,195 of 12,600 in the labour force. Construction was the biggest industry with about 1,580 workers, close to retail at about 1,505. Mining, quarrying, and oil and gas extraction came third at about 1,350. (Statistics Canada, 2021 Census Profile, read October 2026). Oil and gas is a big employer here, and the census is from 2021, so it does not show the job losses described below. Most files are wage files, and many include shift work, rotations or contract pay. A lender will want to see how long that pay has lasted and how steady it is. A mine or camp worker on a rotation should read the page on <a href="/mortgages-for-camp-mine-and-shift-workers/">mortgages for camp, mine and shift workers</a>.</p>
@@ -64,6 +75,17 @@ ${censusTable("fort-st-john")}
 <h2>How far everything is</h2>
 <p>The City lists Dawson Creek 75 km south, Grande Prairie 215 km east and Prince George 475 km away (City of Fort St. John, Move Here, read October 2026). Many Fort St. John buyers compare the <a href="/mortgage-broker-prince-george/">Prince George market</a>. Alberta buyers and workers are also common in this region. Plan an inspection trip around those distances, or sign from where you live.</p>
 
+<h2>Lenders, refinancing and private options in Fort St. John</h2>
+<p>Fort St. John has bank branches, and some buyers start there. Through a broker you can also reach lenders with no branch in the Peace, including monoline lenders that deal mainly through brokers. For a rotation or contract file, that wider list matters. Each lender sets its own rules on overtime, probation and manufactured homes. The best fit for a camp worker is often not the bank down the street. The guide to <a href="/guides/bank-credit-union-or-monoline-lender/">banks, credit unions and monoline lenders</a> explains the difference.</p>
+<h3>Refinancing a Fort St. John home</h3>
+<p>A refinance can pay off a truck loan or credit cards, fund a renovation or build a suite. Most lenders stop at 80 percent of the appraised value, counting what you still owe. If your income dropped after a project ended, the lender reads the income you have now. Price the penalty on your current term before you commit. The <a href="/refinance-mortgage-bc/">refinance guide</a> walks through the math.</p>
+<h3>Private mortgages in the Peace</h3>
+<p>Private lenders lend mostly on equity, for a short term. In the Peace they can help after a layoff, while new work builds a track record. They can also take an acreage or an older manufactured home that banks pass on. Rates and fees are higher, and BCFSA's Form 1A spells out every fee before you sign. Plan your move back to a regular lender from day one. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Building a detached suite or a new home</h3>
+<p>With up to four units allowed on many serviced lots, some owners add a detached suite for rent or for family. Others build on an acreage outside the city. The lender advances funds stage by stage, after each one is inspected, so budget to carry the trades between advances. Rural builds also need well, septic and regional district approvals lined up. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> walks through the draws.</p>
+<h3>Shops, yards and commercial property</h3>
+<p>Energy, trades and trucking businesses here often own a shop or a yard. I place <a href="/commercial-mortgages-bc/">commercial mortgages</a> to buy or refinance those properties. The lender studies the business's statements and the site, not just your T4. On these files you, the borrower, pay my fee, and it is disclosed in writing before signing.</p>
+
 <h2>How I work with Fort St. John clients</h2>
 <ol>
 <li><strong>I ask how you are paid first.</strong> Salary, rotation, contract work, a business or a pension each point to different lenders.</li>
@@ -75,7 +97,7 @@ ${censusTable("fort-st-john")}
 ${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Fort St. John files, such as pad homes, new self-employed income or recent job changes, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
 
 
-<p>Before we talk, it can help to read the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> and the <a href="/mortgage-pre-approval-bc/">pre-approval guide</a>.</p>
+<p>Before we talk, it can help to read the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a>.</p>
 ${cityFacts("fort-st-john")}
 ${nearbyCallout("fort-st-john", callout)}
 
@@ -92,10 +114,13 @@ export default {
   schema: [schema],
   faqs: [
     { q: "Can I buy a home in Fort St. John before I move there?", a: "Often, yes. Many buyers get pre-approved by phone or video, then make an offer through a REALTOR®. Lenders look at your income, credit and down payment, not where you live today. Ask for a closing date that fits your move, and plan one trip for the inspection." },
+    { q: "How do I get pre-approved for a mortgage in Fort St. John?", a: "Start with a call and your documents: an offer or employer letter showing your rotation, recent pay stubs, two years of T4s if you earn overtime, and statements for your down payment. I compare lenders whose rules fit your pay type. You don't need to live in Fort St. John yet to start." },
     { q: "How does a lender count rotation, camp or overtime pay?", a: "It depends on the lender and on how steady the hours are. Many average your income over two years, and some count overtime only if it is regular. A steady schedule helps. I check lender rules for your pay type before you apply." },
     { q: "I was laid off or my project ended. Can I still get a mortgage?", a: "Sometimes. Lenders look at your new job or contract, your history and your savings. A gap in pay makes the file harder, and some lenders wait for a probation period to end. Tell me early so I can match the file to a lender." },
     { q: "Can I get a mortgage on a manufactured home?", a: "In many cases. A home on land you own is far easier than one on a rented pad. Fort St. John limits the age of homes in some zones to 10 years at permit. Pad homes often have fewer lenders and age limits. I check the land and the home first." },
     { q: "Can a suite help me qualify for a Fort St. John mortgage?", a: "It can, if the suite is legal and the rent is documented. The City allows one secondary suite and up to two detached suites on many lots, but suites cannot be strata titled. Confirm the limits with the City before you plan a build." },
+    { q: "Do you arrange private mortgages in Fort St. John?", a: "Sometimes it is the right tool. After a layoff, or on a property banks pass on, a short private loan based on equity can buy time. It costs more than a bank mortgage. Every fee is listed on BCFSA's Form 1A before you agree to anything." },
+    { q: "Where can I read reviews of your work?", a: "My reviews are on my Google Business Profile, from clients across BC. A few are quoted on this page, shown by initials. Read them, then book a 15-minute call. You will know how I work and whether your file fits before you share any documents." },
     { q: "Can I buy acreage near Fort St. John with a regular mortgage?", a: "Sometimes. A home on a few acres can finance like a house, but lenders often count only part of the land. Farm land in the Agricultural Land Reserve limits what you can build. Share the listing with me before you offer." }
   ]
 };

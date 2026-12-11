@@ -4,7 +4,7 @@ import { censusTable } from "../lib/city-census.mjs";
 import { nearbyCallout } from "../lib/nearby.mjs";
 import { cityFacts } from "../lib/city-facts.mjs";
 
-const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-terrace/#service", url: SITE.origin + "/mortgage-broker-terrace/", areaServed: [{ "@type": "City", name: "Terrace", containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } }, { "@type": "AdministrativeArea", name: "Regional District of Kitimat-Stikine" }] };
+const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-terrace/#service", url: SITE.origin + "/mortgage-broker-terrace/", areaServed: [{ "@type": "City", name: "Terrace", containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } }, { "@type": "Place", name: "Thornhill", containedInPlace: { "@type": "AdministrativeArea", name: "Regional District of Kitimat-Stikine" } }, { "@type": "AdministrativeArea", name: "Regional District of Kitimat-Stikine" }] };
 
 const body = `
 ${short({
@@ -85,6 +85,19 @@ ${censusTable("terrace")}
 <p>Forestry has had a rough stretch in the area. Skeena Sawmills was reported closed and in receivership in 2023. (Wood Business, Offers now open for closed Skeena sawmill and pellet plant, November 14, 2023, read October 2026). Current mill status may have changed, so check local news.</p>
 <p>If you left a long job and started a new one, a lender looks at the gap and the new pay. Keep your layoff or severance papers, plus your new offer. A broker can explain the break in the story before the lender asks. The <a href="/mortgage-renewal-bc/">renewal guide</a> also covers renewing when income has changed.</p>
 
+<h2>Refinance, private, construction and commercial mortgages in Terrace</h2>
+<p>Most Terrace files are purchases. These are the next most common, and each one tends to go to a different kind of lender.</p>
+<h3>Refinancing a Terrace home</h3>
+<p>Many Terrace owners have built equity in an older house. A refinance can turn some of it into cash for a roof, a furnace, windows or a suite. It can also roll high-interest debt into the mortgage. On a refinance, most regular lenders cap the new mortgage at 80 percent of what the home is worth. Breaking a fixed rate early can carry a penalty, so do the break-even math first. The <a href="/refinance-mortgage-bc/">refinance guide</a> walks through it.</p>
+<h3>Self-employed and incorporated contractors</h3>
+<p>About one Terrace worker in eight was self-employed in 2021. Many run a crew, a hauling outfit or a one-person company that bids on work around the region. Lenders read your last two years of personal returns, and company statements if you are incorporated. A long run in the same trade helps, even if the company itself is new. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains the routes, including when a B lender makes sense.</p>
+<h3>Private mortgages in Terrace</h3>
+<p>Private lenders lend mostly on a property's equity, for a short term. In Terrace they can fill a gap. You might buy before a sale elsewhere closes, have income too new for a bank, or want a home a bank won't take as it stands. Expect a higher rate, and often a lender fee and a broker fee. You see each one in writing on BCFSA's Form 1A before anything is signed. Go in with a plan to move to a regular lender at renewal. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Building a second unit or a new home</h3>
+<p>The 2024 zoning change allows up to four units on most low-density lots in Terrace. That opens the door to a garden suite, a duplex or a small rental build on land you already own. Construction lenders release money in draws, each after an inspector confirms the stage is done. Keep cash or a line of credit ready to pay trades while you wait. Lots without City water or sewer may be held to fewer units, so check your lot with the planning office first. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> covers the draws and the paperwork.</p>
+<h3>Commercial mortgages in Terrace</h3>
+<p>As the service hub for the northwest, Terrace has plenty of businesses that own a shop, a yard or a building. I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a> to buy or refinance them. The lender weighs the building and what it earns as much as your own income. Unlike a home purchase, a commercial deal means you pay my fee. You see the amount in writing before you sign.</p>
+
 <h2>How I work with Terrace clients</h2>
 <ol>
 <li><strong>I ask about your arrival date first.</strong> Probation, your last job and your pay type decide which lenders to approach.</li>
@@ -130,6 +143,9 @@ export default {
     { q: "How will a lender count overtime, camp pay or travel allowances?", a: "Base wage is usually counted once employment is confirmed. Overtime, premiums and bonuses are variable, so many lenders average them over two years. Allowances may or may not count. Policies vary by lender, and I show you the file with and without the extras." },
     { q: "Can I get a mortgage on a manufactured home in Terrace?", a: "Yes, in some cases, but the land decides. A manufactured home on land you own is a far easier file. A home on a rented pad has fewer lenders, shorter terms and age limits. Pad rent and park rules also affect the file. I check this before you make an offer." },
     { q: "Does a house built in the 1960s or 1970s cause problems with a lender?", a: "Not by itself. Lenders and insurers focus on the roof, wiring, plumbing and heating, and on the condition of the home. A good inspection helps. Ask your insurer about the home before you remove conditions, and speak to me if the repairs need to be funded." },
+    { q: "Can I refinance my Terrace home to renovate or pay off debt?", a: "Often, yes. Most regular lenders will refinance up to 80 percent of the value, minus your balance. That can pay for a roof, a furnace or a suite, or clear high-interest debt. If you have a fixed rate, price the penalty for breaking it first, then compare the savings." },
+    { q: "Do you arrange private mortgages in Terrace?", a: "I can, for the right case. A private loan runs a year or two, rests mostly on your equity and costs more than a bank loan. In Terrace it often bridges a move or covers income too new for a bank. Any fee appears on BCFSA's Form 1A before you agree." },
+    { q: "Do you arrange commercial mortgages in Terrace?", a: "Yes. Shops, yards and other commercial buildings around Terrace can be bought or refinanced with a commercial mortgage. Lenders judge the property and its income alongside you. You pay my fee on a commercial file, and you get it in writing first." },
     { q: "Can I add a suite or a second unit to a Terrace home?", a: "Possibly. The City's older fact sheet allows one suite per lot, and a 2024 zoning change allows up to four units on most low-density lots. Lots without municipal water or sewer may be limited. Confirm your lot with the City's planning office. A legal, documented unit can help you qualify." }
   ]
 };

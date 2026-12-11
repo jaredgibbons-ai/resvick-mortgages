@@ -7,8 +7,8 @@ export default {
     links: [...common, "/mortgage-broker-surrey/", "/mortgage-broker-langley/"]
   },
   "/mortgage-broker-delta/": {
-    title: "Mortgage Broker in Delta, BC | Ladner & Tsawwassen",
-    meta: "Delta mortgage broker service from Joshua Resvick (Xeva Mortgage): North Delta suites, Ladner farmland, Tsawwassen leasehold, renewals and refinances.",
+    title: "Mortgage Broker Delta, BC | Ladner, Tsawwassen, North Delta",
+    meta: "Delta mortgage broker for North Delta and South Delta (Ladner, Tsawwassen): first-time buyers, suites, farmland, leasehold, private and construction.",
     links: [...common, "/mortgage-broker-surrey/", "/mortgage-broker-richmond/"]
   }
 };
