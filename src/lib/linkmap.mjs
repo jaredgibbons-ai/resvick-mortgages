@@ -147,6 +147,7 @@ export const SLUGS = `/
 /mortgage-with-a-cosigner/
 /mortgages-during-separation-and-divorce/
 /mortgages-for-first-responders/
+/mortgages-for-police-officers/
 /mortgages-for-military-and-veterans/
 /mortgages-for-nurses-and-healthcare-workers/
 /mortgages-for-single-parents/
