@@ -7,7 +7,7 @@ ${short({ answer: "Every lender counts your base pay in full. Overtime, premiums
 <p>You work a rotating schedule. Your pay stubs never look the same twice. A good part of your income comes as overtime, shift premiums, on-call pay or acting pay.</p>
 <p>You may also have a second stream. Maybe it's paid-duty work, a training contract or a side business run through a corporation.</p>
 <p>When you walked into a bank branch, the software averaged the wrong numbers and ignored the rest. It gave you a figure that didn't match the life you actually live.</p>
-<p>Are you a police officer, firefighter, paramedic, dispatcher or corrections officer in BC? This page covers how a lender really reads your file and what to gather. It also shows how I put it together so the lender counts what it should. I spent five years as a mortgage underwriter before I became a broker.</p>
+<p>Are you a police officer, firefighter, paramedic, dispatcher or corrections officer in BC? If you're a police officer, my page on <a href="/mortgages-for-police-officers/">police officer mortgages</a> goes deeper on RCMP postings, pay steps and court time. This page covers how a lender really reads your file and what to gather. It also shows how I put it together so the lender counts what it should. I spent five years as a mortgage underwriter before I became a broker.</p>
 
 <h2>How lenders see first-responder income</h2>
 <p>Lenders split pay into two groups.</p>
