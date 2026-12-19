@@ -83,7 +83,7 @@ ${callout("What it costs", "<p>On a mortgage placed with an A lender, the lender
 
 export default {
   slug: "/lender-comparison-report/",
-  h1: "The Lender Comparison Report",
+  h1: "The Lender Comparison Report: BC mortgage lenders side by side",
   lede: "A written, side-by-side look at real lender options before you decide: rate, term, penalties, prepayment and portability.",
   crumb: "Lender Comparison Report", nav: "/about-joshua-resvick/", body,
   faqs: [

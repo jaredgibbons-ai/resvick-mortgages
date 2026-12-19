@@ -136,7 +136,7 @@ ${cta({ title: "Your employer is solid. Let's make the file read that way.", tex
 
 export default {
   slug: "/mortgages-for-government-and-city-employees/",
-  h1: "Mortgage for government employees in BC: a public sector mortgage guide",
+  h1: "Mortgages for government and city employees in BC",
   lede: "A mortgage for city workers and other public employees depends on status, start date and variable pay. Here is how lenders read a public sector mortgage file in BC.",
   crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Government and city employees", "/mortgages-for-government-and-city-employees/"]],
   nav: "/first-time-home-buyer-bc/",

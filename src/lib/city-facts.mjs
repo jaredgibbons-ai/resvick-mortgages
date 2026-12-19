@@ -53,18 +53,18 @@ export const cityFacts = (k) => {
   h += `\n<!--fk:str--><h3>Short-term rentals in ${esc(name)}</h3><p>${esc(strLead(k))}</p>`;
   if (d.str) h += `\n<p>${esc(dot(d.str))}</p>`;
   h += `<!--/fk-->`;
-  h += `\n<!--fk:suites--><h3>Suites and small multi-unit housing</h3><p>${esc(dot(d.suites))}</p><!--/fk-->`;
-  h += `\n<h3>Empty-home tax</h3><p>${esc(svtLine(k))}</p>`;
+  h += `\n<!--fk:suites--><h3>Suites and small multi-unit housing in ${esc(name)}</h3><p>${esc(dot(d.suites))}</p><!--/fk-->`;
+  h += `\n<h3>Empty-home tax in ${esc(name)}</h3><p>${esc(svtLine(k))}</p>`;
   if (d.employers && d.employers.length) h += `\n<!--fk:jobs--><h3>Who employs people in ${esc(name)}</h3><ul>${d.employers.map((e) => `\n<li>${esc(dot(e))}</li>`).join("")}</ul><!--/fk-->`;
   if ((d.areas && d.areas.length) || d.mix) {
-    h += `\n<!--fk:areas--><h3>Neighbourhoods and the homes in them</h3>`;
+    h += `\n<!--fk:areas--><h3>${esc(name)} neighbourhoods and the homes in them</h3>`;
     if (d.mix) h += `\n<p>${esc(dot(d.mix))}</p>`;
     if (d.areas && d.areas.length) h += `<ul>${d.areas.map((a) => `\n<li><strong>${esc(a.n)}.</strong> ${esc(dot(a.d))}</li>`).join("")}</ul>`;
     h += `<!--/fk-->`;
   }
-  if (d.land) h += `\n<h3>Leased, treaty and reserve land</h3><p>${esc(dot(d.land))}</p>`;
+  if (d.land) h += `\n<h3>Leased, treaty and reserve land near ${esc(name)}</h3><p>${esc(dot(d.land))}</p>`;
   if (d.lenders) h += `\n<h3>Lenders based in ${esc(name)}</h3><p>${esc(dot(d.lenders))} I compare these with the banks and other lenders, since each one sets its own rules.</p>`;
-  if (d.feature) h += `\n<h3>One thing that changes mortgage files here</h3><p>${esc(dot(d.feature))}</p>`;
+  if (d.feature) h += `\n<h3>What changes a mortgage file in ${esc(name)}</h3><p>${esc(dot(d.feature))}</p>`;
   const extra = k === "vancouver" ? [["City of Vancouver: Empty Homes Tax FAQ", "https://vancouver.ca/home-property-development/empty-homes-tax-frequently-asked-questions.aspx"]] : [];
   const src = (d.src || []).concat(extra, [["Province of BC: short-term rental rule", PROV_STR_URL], ["Province of BC: Speculation and Vacancy Tax areas", PROV_SVT_URL]]);
   h += `\n<details class="small"><summary>Where I read this</summary><ul>${src.map((s) => `<li><a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a></li>`).join("")}</ul></details>`;

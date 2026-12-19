@@ -2,7 +2,7 @@
 // versions (title <= 60, meta <= 155, keyword first, BC where local) per Jared's Oct 30 instruction.
 export default {
   "/mortgages-for-first-responders/": {
-    title: "Mortgages for First Responders in BC | Police, Fire, EMS",
+    title: "First Responder Mortgage BC | Police, Fire, EMS, Corrections",
     meta: "Shift work, overtime and on-call pay change how your income counts. Mortgage guidance for BC police, firefighters and paramedics from an ex-underwriter.",
     specTitle: "Mortgages for First Responders in BC | Police, Fire & Paramedics",
     specMeta: "Shift work, overtime and on-call pay change how your income counts. Mortgage guidance for BC police officers, firefighters and paramedics — from an ex-underwriter.",

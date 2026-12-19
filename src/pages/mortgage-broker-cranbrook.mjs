@@ -75,7 +75,7 @@ export default {
   slug: "/mortgage-broker-cranbrook/",
   h1: "Mortgage broker in Cranbrook, BC: buying a home in the East Kootenay",
   lede: "Buying in Cranbrook or Kimberley, or moving to the East Kootenay for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the region by phone and video from my Surrey office. Shift pay, suites, pad homes and rural lots, explained the way a lender reads them.",
-  crumbs: [["Home", "/"], ["Cities served", "/bc-mortgage-broker-service-areas/"], ["Serving Cranbrook", "/mortgage-broker-cranbrook/"]],
+  crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Serving Cranbrook", "/mortgage-broker-cranbrook/"]],
   nav: "/about-joshua-resvick/",
   body,
   schema: [schema],
