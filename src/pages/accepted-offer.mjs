@@ -99,7 +99,7 @@ ${cta({ title: "Deadline in the next few days?", text: "Phone first, form second
 
 export default {
   slug: "/accepted-offer/",
-  h1: "I have an accepted offer. What now?",
+  h1: "Accepted offer in BC? Your mortgage steps before subject removal",
   lede: "You've got a subject-removal deadline. Here's what to send today, how the next week usually runs, and a 45-minute call to get the file moving. Deadline in the next few days? Call me now at <a href=\"tel:+17788825674\" data-evt=\"phone_click\">778.882.5674</a>.",
   crumb: "Accepted offer", nav: "/first-time-home-buyer-bc/", forms: true, body,
   faqs: [

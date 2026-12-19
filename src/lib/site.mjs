@@ -107,7 +107,7 @@ export function footer() {
 export const proofStrip = () => `<ul class="proof" data-nocount aria-label="At a glance"><li><strong>1,000+</strong><span>mortgages funded</span></li><li><strong>Xeva Mortgage</strong><span>brokerage</span></li><li><strong>BC-wide</strong><span>online and by phone</span></li><li><strong>Former underwriter</strong><span>five years at a lender</span></li></ul>`;
 
 export const cta = (o = {}) => `<aside class="cta-block${o.dark ? " cta-dark" : ""}" data-cta>
-<div><h2>${esc(o.title || "Want this run on your numbers?")}</h2><p>${o.text || "Book a 15-minute call and I'll work through your own figures with you. No obligation."}</p></div>
+<div><p class="cta-t">${esc(o.title || "Want this run on your numbers?")}</p><p>${o.text || "Book a 15-minute call and I'll work through your own figures with you. No obligation."}</p></div>
 <a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a></aside>`;
 /** Closing-block wording by page type (Nov 2026 voice pass: one block repeated on 193 pages). First person, plain. */
 const CLOSE_COPY = {
@@ -157,7 +157,7 @@ function closeCopy(page) {
 }
 const ctaClose = (o = {}, page = { slug: "" }) => { const [dt, dx] = closeCopy(page); return `<aside class="cta-block" data-cta>
 <p class="close-who" data-nocount><img src="/assets/img/josh-face-360.webp" width="76" height="76" alt="Joshua Resvick, mortgage broker" loading="lazy"><span><b>Joshua Resvick</b>Mortgage broker, Surrey, BC</span></p>
-<h2>${esc(o.title || dt)}</h2><p>${o.text || dx}</p>
+<p class="cta-t">${esc(o.title || dt)}</p><p>${o.text || dx}</p>
 <div class="close-btns"><a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a>${(() => { const c = ctaFor(page.slug); return ctaLink(c.alt, "btn btn-ghost", c.key); })()}</div></aside>`; };
 
 export const faq = (items) => `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2>${items.map((f) => `<details><summary>${esc(f.q)}</summary><div><p>${f.a}</p></div></details>`).join("")}</section>`;
@@ -333,7 +333,7 @@ function withToc(page) {
 
 /** Short "call me back" form at the foot of every content page. Name and phone only; posts to /api/lead as form "callback". */
 const hasCallback = (page) => !(NO_QUICK.has(page.slug) || page.forms);
-const callbackInner = () => `<aside class="callback" data-nocount aria-labelledby="cb-h"><div class="cb-copy"><h2 id="cb-h">Rather get a call?</h2><p>Leave your name and number, and tell me when's best. I'll phone you then.</p></div>
+const callbackInner = () => `<aside class="callback" data-nocount aria-labelledby="cb-h"><div class="cb-copy"><p class="cb-t" id="cb-h">Rather get a call?</p><p>Leave your name and number, and tell me when's best. I'll phone you then.</p></div>
 <form data-lead="callback" novalidate data-success="Thank you. I'll call you back."><div class="cb-row"><div class="fld"><label for="cb-name">Your name</label><input id="cb-name" name="name" type="text" autocomplete="name" required></div><div class="fld"><label for="cb-phone">Phone</label><input id="cb-phone" name="phone" type="tel" autocomplete="tel" required></div><div class="fld"><label for="cb-when">Best time</label><select id="cb-when" name="x_best_time"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Any time</option></select></div></div>
 <div class="hp" aria-hidden="true"><label for="cb-web">Leave this field empty</label><input id="cb-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
 <p class="small">By sending this you agree that Joshua Resvick may phone you about your request. See the <a href="/privacy/">privacy policy</a>.</p>
@@ -510,7 +510,7 @@ export function render(page) {
   }
   if (page.slug === "/contact/" || page.slug === "/about-joshua-resvick/") {
     const biz = businessSchema();
-    schemas.push(page.slug === "/contact/" ? { ...biz, "@type": [...biz["@type"]], contactPoint: { "@type": "ContactPoint", contactType: "customer service", telephone: "+1-778-882-5674", email: SITE.email, areaServed: "CA-BC", availableLanguage: "English" } } : biz);
+    schemas.push(page.slug === "/contact/" ? { ...biz, contactPoint: { "@type": "ContactPoint", contactType: "customer service", telephone: "+1-778-882-5674", email: SITE.email, areaServed: "CA-BC", availableLanguage: "English" } } : biz);
   }
   if (page.faqs && page.faqs.length) schemas.push({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: page.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/<[^>]+>/g, "") } })) });
   // Calculator pages (audit follow-up, Nov 28, 2026): a jump link under the lede, so the tool is one tap from the first phone screen.

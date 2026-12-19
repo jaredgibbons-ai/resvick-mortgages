@@ -74,7 +74,7 @@ ${cta({ title: "Rather talk it through first?", text: "If you're not sure whethe
 
 export default {
   slug: "/refer/",
-  h1: "Refer a friend",
+  h1: "Refer a friend to a BC mortgage broker",
   lede: "Know someone who could use straight answers about a mortgage? Send them my way. No fees, no incentives, and I only get in touch once they've said yes.",
   crumb: "Refer a friend", nav: "/about-joshua-resvick/", forms: true, body,
   faqs: [

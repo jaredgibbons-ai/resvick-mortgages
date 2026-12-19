@@ -1,6 +1,6 @@
 // Quiz pages (Jared, Oct 30: "buttons like White Ridge, made our own"). Titles/metas authored for SEO (no prompt spec): provisional.
 export default {
-  "/mortgage-check/": { title: "Mortgage Check BC | Two-Minute Self-Assessment, No Email", meta: "Two questions send you to the right check: buying, renewing, equity, investing or self-employed. Your result shows on the page first. Any form is optional.", provisional: true,
+  "/mortgage-check/": { title: "Which Mortgage Check Do You Need? | 2-Minute Quiz, No Email", meta: "Two questions send you to the right check: buying, renewing, equity, investing or self-employed. Your result shows on the page first. Any form is optional.", provisional: true,
     links: ["/purchase-readiness-check/", "/renewal-check/", "/equity-check/", "/investor-check/", "/self-employed-check/", "/lender-match/", "/first-time-home-buyer-bc/", "/mortgage-renewal-bc/", "/refinance-mortgage-bc/", "/investment-property-mortgages-bc/", "/self-employed-mortgage-bc/", "/mortgage-calculators/", "/contact/"] },
   "/purchase-readiness-check/": { title: "Purchase Readiness Check BC | Are You Ready to Buy?", meta: "Four numbers and ten questions score how ready you are to buy a home in BC. Affordability figures and a band on the page, before any form.", provisional: true,
     links: ["/mortgage-check/", "/first-time-home-buyer-bc/", "/mortgage-pre-approval-bc/", "/first-time-buyer-programs-bc/", "/buying-with-5-percent-down/", "/mortgage-calculators/", "/how-mortgage-brokers-get-paid/", "/contact/"] },

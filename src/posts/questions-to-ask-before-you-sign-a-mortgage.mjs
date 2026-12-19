@@ -6,7 +6,7 @@ export default {
   series: "questions",
   title: "6 Questions to Ask Before You Sign a Mortgage in BC",
   meta: "The rate is only one line of the deal. Six questions to ask your mortgage broker or bank before you sign: penalties, prepayments, porting and more.",
-  h1: "Don't just ask about the rate: 6 questions to ask before you sign",
+  h1: "6 questions to ask before you sign a mortgage (beyond the rate)",
   crumb: "Questions to ask before you sign",
   lede: "Most people walk into a mortgage meeting with one question: what's the rate? Here are the six that decide what the mortgage is like to live with, and what it costs if life changes.",
   links: ["/interest-rate-differential/", "/mortgage-penalty-calculator/", "/prepayment-privileges-and-penalties/", "/porting-your-mortgage/", "/lender-comparison-report/", "/mortgage-aftercare-program/", "/guides/early-renewal-offer-questions-to-ask/", "/contact/"],

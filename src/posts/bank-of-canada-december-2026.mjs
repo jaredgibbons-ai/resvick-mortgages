@@ -10,7 +10,7 @@ ${short({
 })}
 <h2>What the Bank decided</h2>
 <p>The Bank of Canada's December 2026 rate decision came on Wednesday, December 9. The Bank raised its target for the overnight rate by 25 basis points, from 2.50 percent to 2.75 percent. The Bank Rate is now 3 percent, and the deposit rate is 2.70 percent (Bank of Canada, December 9, 2026).</p>
-<p>It's the second increase in a row. The <a href="/guides/bank-of-canada-october-2026/">previous decision, on October 28, 2026</a>, raised the rate from 2.25 to 2.50 percent. My <a href="/guides/bank-of-canada-december-2026-preview/">December preview</a> set out what a hike or a hold would mean. This post covers what actually happened.</p>
+<p>It's the second increase in a row. The <a href="/guides/bank-of-canada-october-2026/">previous decision, on October 28, 2026</a>, raised the rate from 2.25 to 2.50 percent. Before the decision, economists were split between another quarter-point increase and a pause. This post covers what actually happened.</p>
 <p>Why did the Bank move? In its own words, the economy has been resilient while "inflation is too high and cost pressures are still elevated." The Bank said the increase takes away the extra support the economy needed earlier. It also lowers the risk that rising costs spread and turn into lasting inflation.</p>
 <p>On prices, inflation was 3.1 percent in October. That was close to what the Bank expected. Leaving out gasoline, inflation was 2.2 percent, and the Bank's core measures were little changed. Lower energy prices have helped the near-term outlook. But the Bank expects higher producer and import prices to push consumer prices up in the months ahead.</p>
 <p>On growth, the economy grew 2.2 percent in the third quarter, in line with the Bank's projection. With revised figures, growth over the first three quarters of 2026 was 2.4 percent. That's well above earlier estimates. The Bank said this means there is less slack in the economy than it had thought.</p>
@@ -69,14 +69,15 @@ ${cta({ title: "Want this applied to your own mortgage?", text: "A 15-minute cal
 export default {
   slug: "/guides/bank-of-canada-december-2026/",
   date: "2026-12-09",
+  updated: "2026-12-19",
   series: "boc",
   title: "Bank of Canada December 2026 Rate Decision | What It Means",
   meta: "The Bank of Canada raised its policy rate to 2.75% on December 9, 2026. What it means for variable-rate holders, renewals in the next year and fixed rates.",
-  h1: "Bank of Canada raises its rate to 2.75 percent on December 9, 2026: what it means for your mortgage",
+  h1: "Bank of Canada raises its rate to 2.75 percent: what it means for your mortgage",
   crumb: "Bank of Canada, December 2026",
   lede: "The Bank of Canada interest rate decision for December 2026 is a second quarter-point increase in a row. What the Bank said, why, where prime stands, and what it changes for variable-rate holders, upcoming renewals and anyone shopping for a fixed rate.",
   body,
-  links: ["/guides/bank-of-canada-october-2026/", "/guides/bank-of-canada-december-2026-preview/", "/bank-of-canada-rate-announcement-dates/", "/variable-rate-mortgage/", "/fixed-vs-variable-mortgage/", "/stress-test-exemption-switching-lenders/", "/mortgage-renewal-bc/", "/early-mortgage-renewal/", "/mortgage-rate-hold/", "/5-year-fixed-mortgage-rate/", "/3-year-fixed-mortgage-rate/", "/mortgage-calculators/#payment", "/mortgage-calculators/#renewal", "/interest-rate-differential/"],
+  links: ["/guides/bank-of-canada-october-2026/", "/bank-of-canada-rate-announcement-dates/", "/variable-rate-mortgage/", "/fixed-vs-variable-mortgage/", "/stress-test-exemption-switching-lenders/", "/mortgage-renewal-bc/", "/early-mortgage-renewal/", "/mortgage-rate-hold/", "/5-year-fixed-mortgage-rate/", "/3-year-fixed-mortgage-rate/", "/mortgage-calculators/#payment", "/mortgage-calculators/#renewal", "/interest-rate-differential/"],
   faqs: [
     { q: "Did my variable mortgage rate go up because of this decision?", a: "If your rate is set as prime minus a discount, it goes up when your lender raises its prime rate, by the same amount. BMO moved its prime rate from 4.70 to 4.95 percent effective December 10, 2026, and other large banks announced the same figure, so a mortgage at prime minus 0.90 goes from 3.80 to 4.05 percent. Whether your payment changes depends on whether your mortgage is adjustable or has a static payment, which your mortgage documents or your lender can confirm." },
     { q: "Does this mean fixed rates will go up too?", a: "Not automatically. Fixed rates are priced from bond yields, which move on expectations rather than on the announcement itself. The Bank noted that government bond yields have been volatile since October. Where fixed rates go from here depends on the data and the market's reading of the Bank's guidance, and that cannot be forecast reliably." },

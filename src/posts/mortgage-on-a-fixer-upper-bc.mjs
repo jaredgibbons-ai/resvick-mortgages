@@ -6,7 +6,7 @@ export default {
   series: "questions",
   title: "Can You Get a Mortgage on a Fixer-Upper in BC?",
   meta: "Often, yes, but the lender approves the house as well as you. How condition affects BC financing, when Purchase Plus Improvements fits, and what to ask.",
-  h1: "Fixer-upper or move-in ready? Your financing cares which one",
+  h1: "Can you get a mortgage on a fixer-upper in BC?",
   crumb: "Mortgages on fixer-uppers",
   lede: "A home that needs work can look like a bargain. But a lender looks at the house as closely as it looks at you. Here's how a home's condition changes your financing, and what to sort out before you write an offer.",
   links: ["/purchase-plus-improvements/", "/guides/what-happens-if-the-appraisal-comes-in-low/", "/construction-and-self-build-mortgages-bc/", "/mobile-home-mortgages-bc/", "/mortgage-pre-approval-bc/", "/private-mortgage-lending-bc/", "/closing-costs-bc/", "/contact/"],
