@@ -70,7 +70,7 @@ export default {
   slug: "/new-to-canada-mortgage/",
   h1: "New to Canada? Your mortgage guide for PRs and work permit holders in BC",
   lede: "Canada's insured newcomer programs accept international credit and alternative proof, with a down payment from 5 percent. Who qualifies, what to gather and how the file is built.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["New to Canada mortgage", "/new-to-canada-mortgage/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["New to Canada mortgage", "/new-to-canada-mortgage/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

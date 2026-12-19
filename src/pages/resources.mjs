@@ -24,7 +24,7 @@ const GROUPS = [
     "/behind-on-mortgage-payments/", "/missed-a-mortgage-payment/", "/mortgage-payment-deferral/", "/mortgage-default-and-foreclosure-bc/", "/bad-credit-mortgage-bc/",
     "/build-credit-for-a-mortgage/", "/mortgage-after-bankruptcy/", "/mortgage-after-consumer-proposal/"]],
   ["Your situation", "Your job, your household or your stage of life can change how a lender reads your file.", [
-    "/mortgages-for-first-responders/", "/mortgages-for-police-officers/", "/mortgages-for-nurses-and-healthcare-workers/", "/mortgages-for-military-and-veterans/", "/new-to-canada-mortgage/", "/foreign-buyers-bc/",
+    "/mortgages-by-profession/", "/mortgages-for-first-responders/", "/mortgages-for-police-officers/", "/mortgages-for-nurses-and-healthcare-workers/", "/mortgages-for-military-and-veterans/", "/new-to-canada-mortgage/", "/foreign-buyers-bc/",
     "/mortgages-during-separation-and-divorce/", "/mortgages-for-single-parents/",
     "/mortgages-for-doctors-and-dentists/", "/mortgages-for-real-estate-agents/", "/mortgages-for-lawyers-accountants-and-engineers/", "/mortgages-for-government-and-city-employees/", "/mortgages-for-teachers-and-school-staff/", "/mortgages-for-retirees-and-seniors/", "/mortgages-for-tech-workers/", "/mortgages-for-truckers-and-owner-operators/", "/mortgages-for-camp-mine-and-shift-workers/"]],
   ["Property types", "Strata, manufactured homes and farmland each have their own lender rules.", [

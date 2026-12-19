@@ -60,7 +60,7 @@ export default {
   slug: "/reverse-mortgage-calculator-bc/",
   h1: "Reverse mortgage calculator for BC homeowners 55 and older",
   lede: "See the most you could get at the 55% most lenders advertise, after your current mortgage is paid off, and how the balance grows when you make no payments.",
-  crumbs: [["Home", "/"], ["Calculators", "/mortgage-calculators/"], ["Reverse mortgage calculator", "/reverse-mortgage-calculator-bc/"]],
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Reverse mortgage calculator", "/reverse-mortgage-calculator-bc/"]],
   nav: "/mortgage-calculators/",
   calc: true,
   body,

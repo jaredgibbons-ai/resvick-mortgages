@@ -66,6 +66,7 @@ ${callout("A note on scope", "<p>You confirm the details with me when you become
 
 export default {
   slug: "/mortgage-aftercare-program/",
+  crumbs: [["Home", "/"], ["About Joshua Resvick", "/about-joshua-resvick/"], ["Resvick Aftercare", "/mortgage-aftercare-program/"]],
   h1: "Resvick Aftercare: your mortgage, actively managed",
   lede: "After funding, the work continues: annual reviews, rate monitoring, Bank of Canada updates and a renewal plan six months early.",
   crumb: "Resvick Aftercare", nav: "/about-joshua-resvick/", body,

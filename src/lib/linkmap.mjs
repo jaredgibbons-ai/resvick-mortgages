@@ -148,6 +148,7 @@ export const SLUGS = `/
 /mortgages-during-separation-and-divorce/
 /mortgages-for-first-responders/
 /mortgages-for-police-officers/
+/mortgages-by-profession/
 /mortgages-for-military-and-veterans/
 /mortgages-for-nurses-and-healthcare-workers/
 /mortgages-for-single-parents/

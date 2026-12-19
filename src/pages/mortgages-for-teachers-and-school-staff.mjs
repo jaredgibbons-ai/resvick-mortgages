@@ -138,7 +138,7 @@ export default {
   slug: "/mortgages-for-teachers-and-school-staff/",
   h1: "Mortgage for teachers in BC: ten-month pay, TOC work and contracts",
   lede: "A teacher mortgage in BC comes down to your contract and your pay history. Here is how lenders read ten-month pay, a teaching on call mortgage file and term contracts.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for teachers and school staff", "/mortgages-for-teachers-and-school-staff/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for teachers and school staff", "/mortgages-for-teachers-and-school-staff/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

@@ -77,6 +77,7 @@ ${cta({ title: "Want a second pair of eyes on the result?", text: "Book a 15-min
 
 export default {
   slug: "/mortgage-check-up/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Mortgage check-up", "/mortgage-check-up/"]],
   h1: "Mortgage Check-Up: where your mortgage stands, in ten minutes",
   lede: "Type in what's on your statement and see your renewal window, what the rest of the term costs, what leaving early would cost, and what to do next. No email needed to see the result.",
   crumb: "Mortgage check-up", nav: "/mortgage-calculators/", calc: true, forms: true, body,

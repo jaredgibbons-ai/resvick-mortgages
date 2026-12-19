@@ -73,7 +73,7 @@ export default {
   slug: "/mortgages-for-single-parents/",
   h1: "Mortgages for single parents in BC: qualifying on one income",
   lede: "One income, full approval. How lenders count child support and benefits, which programs stack to cut your cash to close, and what a co-signer does and does not solve.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for single parents", "/mortgages-for-single-parents/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Mortgages for single parents", "/mortgages-for-single-parents/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

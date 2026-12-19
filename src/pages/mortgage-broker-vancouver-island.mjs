@@ -96,7 +96,7 @@ export default {
   slug: "/mortgage-broker-vancouver-island/",
   h1: "Mortgage broker on Vancouver Island: comparing towns from Victoria to Campbell River",
   lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve the whole Island by phone and video from my Surrey office. Assessed values, the empty-home tax, rental rules and suites, town by town, with a page for each.",
-  crumbs: [["Home", "/"], ["Cities served", "/bc-mortgage-broker-service-areas/"], ["Vancouver Island", "/mortgage-broker-vancouver-island/"]],
+  crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Vancouver Island", "/mortgage-broker-vancouver-island/"]],
   nav: "/about-joshua-resvick/",
   body,
   schema: [schema],

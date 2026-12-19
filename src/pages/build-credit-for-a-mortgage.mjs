@@ -64,7 +64,7 @@ export default {
   slug: "/build-credit-for-a-mortgage/",
   h1: "How to build credit for a mortgage: the 2/2/2 rule",
   lede: "Two trades, two years, limits around $2,000. That is the rule of thumb brokers use to judge built or rebuilt credit. Here is a practical plan to meet it in 12 to 24 months.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["Build credit", "/build-credit-for-a-mortgage/"]],
+  crumbs: [["Home", "/"], ["Bad credit", "/bad-credit-mortgage-bc/"], ["Build credit", "/build-credit-for-a-mortgage/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

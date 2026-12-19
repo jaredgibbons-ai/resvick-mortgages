@@ -78,7 +78,7 @@ export default {
   slug: "/mobile-home-mortgages-bc/",
   h1: "Mobile and manufactured home mortgages in BC: pad rent changes everything",
   lede: "Owned land or a rented pad, CSA Z240 or A277, the Manufactured Home Registry, and what the insurers cover. How manufactured homes are financed in BC, and why the land question comes first.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mobile and manufactured home mortgages", "/mobile-home-mortgages-bc/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Mobile and manufactured home mortgages", "/mobile-home-mortgages-bc/"]],
   nav: "/first-time-home-buyer-bc/", body,
   faqs: [
     { q: "Can I get a regular mortgage on a mobile home in BC?", a: "If the home is on land you own, sits on a permanent foundation and carries a current CSA label, usually yes, including an insured mortgage with as little as 5 percent down through programs such as CMHC's Prefab Plus. If the home is on a rented pad in a park, the loan is a chattel loan secured on the home, with fewer lenders, shorter amortizations and higher rates." },

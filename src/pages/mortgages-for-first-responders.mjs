@@ -73,7 +73,7 @@ export default {
   slug: "/mortgages-for-first-responders/",
   h1: "Mortgages for first responders in BC: police, fire and paramedics",
   lede: "Shift work, overtime and on-call pay change how your income counts. Here is how lenders read a first-responder file, and how to make sure yours is read correctly.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for first responders", "/mortgages-for-first-responders/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for first responders", "/mortgages-for-first-responders/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

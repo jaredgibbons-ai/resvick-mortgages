@@ -22,19 +22,33 @@ fs.mkdirSync(dist, { recursive: true });
 const dir = path.join(root, "src/pages");
 const built = [];
 // Sitemap lastmod = date of the last commit that touched the page module, so it stays stable between builds.
+// Cloudflare Pages builds from a shallow clone, where `git log -- <file>` returns the newest commit for every file, so every
+// page got the same lastmod (SEO audit, Dec 2026). Fix: fetch full history when the clone is shallow; if that fails, use the
+// dates recorded in src/data/lastmod.json, which every full-history build keeps up to date.
+const git = (args) => execFileSync("git", args, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+let shallow = false;
+try { shallow = git(["rev-parse", "--is-shallow-repository"]) === "true"; } catch {}
+if (shallow) { try { git(["fetch", "--unshallow", "--quiet"]); shallow = git(["rev-parse", "--is-shallow-repository"]) === "true"; } catch {} }
+const LASTMOD_FILE = path.join(root, "src/data/lastmod.json");
+let lastmodSaved = {};
+try { lastmodSaved = JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")); } catch {}
+const lastmodSeen = {};
 function fileDate(file) {
-  try { return execFileSync("git", ["log", "-1", "--format=%cs", "--", file], { cwd: root, encoding: "utf8" }).trim() || undefined; } catch { return undefined; }
+  const key = file.split(path.sep).join("/");
+  if (shallow) return lastmodSaved[key] || undefined;
+  try { const d = git(["log", "-1", "--format=%cs", "--", file]) || undefined; if (d) lastmodSeen[key] = d; return d; } catch { return lastmodSaved[key] || undefined; }
 }
 for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".mjs")).sort()) {
   const mod = (await import(pathToFileURL(path.join(dir, f)).href)).default;
   for (const page of Array.isArray(mod) ? mod : [mod]) {
     const spec = SPECS[page.slug];
     if (!spec) throw new Error(`No spec registered for ${page.slug} (${f})`);
-    const full = withAutoTool({ ...page, title: spec.title, meta: spec.meta, noindex: spec.noindex });
+    const lastmod = fileDate(path.join("src/pages", f));
+    const full = withAutoTool({ ...page, title: spec.title, meta: spec.meta, noindex: spec.noindex, updated: lastmod });
     const out = path.join(dist, page.slug === "/" ? "" : page.slug, "index.html");
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, render(full));
-    built.push({ slug: page.slug, noindex: !!spec.noindex, lastmod: fileDate(path.join("src/pages", f)) });
+    built.push({ slug: page.slug, noindex: !!spec.noindex, lastmod });
   }
 }
 // 1b. Guides posts (src/posts/*.mjs -> /guides/<slug>/)
@@ -63,12 +77,18 @@ const nf = render({ slug: "/404.html", title: "Page not found | Resvick Mortgage
   body: `<p>Try one of these: <a href="/first-time-home-buyer-bc/">first-time home buyers</a>, <a href="/mortgage-renewal-bc/">mortgage renewals</a>, <a href="/refinance-mortgage-bc/">refinancing</a>, <a href="/mortgage-calculators/">calculators</a>, or <a href="/contact/">contact Joshua</a> directly.</p>` });
 fs.writeFileSync(path.join(dist, "404.html"), nf);
 const today = new Date().toISOString().slice(0, 10);
+// Keep the saved dates current whenever full history is available (a new, uncommitted page has no date yet and is left out).
+if (!shallow && Object.keys(lastmodSeen).length) {
+  const next = JSON.stringify(Object.fromEntries(Object.entries(lastmodSeen).sort()), null, 1) + "\n";
+  let prev = ""; try { prev = fs.readFileSync(LASTMOD_FILE, "utf8"); } catch {}
+  if (next !== prev) fs.writeFileSync(LASTMOD_FILE, next);
+}
 fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${built.filter((b) => !b.noindex).map((b) => `<url><loc>${SITE.origin}${b.slug}</loc><lastmod>${b.lastmod || today}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /search\nDisallow: /thank-you/\nDisallow: /api/\n\nSitemap: ${SITE.origin}/sitemap.xml\n`);
 // /reviews -> Josh's Google review link, taken from src/data/reviews.json "writeLink" (Open Item 7). Until it is set, /reviews goes to the contact page.
 let reviewsLink = "/contact/";
 try { const rj = JSON.parse(fs.readFileSync(path.join(root, "src/data/reviews.json"), "utf8")); if (rj.writeLink) reviewsLink = rj.writeLink; } catch {}
-fs.writeFileSync(path.join(dist, "_redirects"), `/home / 301\n/new-page / 301\n/about /about-joshua-resvick/ 301\n/contact /contact/ 301\n/mortgage-rates /mortgage-rates-bc/ 301\n/mortgage-rates/ /mortgage-rates-bc/ 301\n/rates /mortgage-rates-bc/ 301\n/rates/ /mortgage-rates-bc/ 301\n/mortgage-calculator /mortgage-calculators/ 301\n/mortgage-calculator/ /mortgage-calculators/ 301\n/calculators /mortgage-calculators/ 301\n/calculators/ /mortgage-calculators/ 301\n/cities /bc-mortgage-broker-service-areas/ 301\n/cities/ /bc-mortgage-broker-service-areas/ 301\n/guides/stress-test-exemption-switching-lenders-2024/ /stress-test-exemption-switching-lenders/ 301\n/guides/stress-test-exemption-switching-lenders-2024 /stress-test-exemption-switching-lenders/ 301\n/guides/how-much-suite-income-counts/ /how-much-suite-income-will-a-lender-count/ 301\n/guides/how-much-suite-income-counts /how-much-suite-income-will-a-lender-count/ 301\n/guides/secondary-suite-refinance-program-2025/ /secondary-suite-refinance/ 301\n/guides/secondary-suite-refinance-program-2025 /secondary-suite-refinance/ 301\n/guides/bc-property-transfer-tax-thresholds-2024/ /bc-property-transfer-tax-calculator/ 301\n/guides/bc-property-transfer-tax-thresholds-2024 /bc-property-transfer-tax-calculator/ 301\n/guides/when-to-start-your-renewal/ /early-mortgage-renewal/ 301\n/guides/when-to-start-your-renewal /early-mortgage-renewal/ 301\n/reviews ${reviewsLink} 302\n`);
+fs.writeFileSync(path.join(dist, "_redirects"), `/home / 301\n/new-page / 301\n/about /about-joshua-resvick/ 301\n/contact /contact/ 301\n/mortgage-rates /mortgage-rates-bc/ 301\n/mortgage-rates/ /mortgage-rates-bc/ 301\n/rates /mortgage-rates-bc/ 301\n/rates/ /mortgage-rates-bc/ 301\n/mortgage-calculator /mortgage-calculators/ 301\n/mortgage-calculator/ /mortgage-calculators/ 301\n/calculators /mortgage-calculators/ 301\n/calculators/ /mortgage-calculators/ 301\n/cities /bc-mortgage-broker-service-areas/ 301\n/cities/ /bc-mortgage-broker-service-areas/ 301\n/guides/stress-test-exemption-switching-lenders-2024/ /stress-test-exemption-switching-lenders/ 301\n/guides/stress-test-exemption-switching-lenders-2024 /stress-test-exemption-switching-lenders/ 301\n/guides/how-much-suite-income-counts/ /how-much-suite-income-will-a-lender-count/ 301\n/guides/how-much-suite-income-counts /how-much-suite-income-will-a-lender-count/ 301\n/guides/secondary-suite-refinance-program-2025/ /secondary-suite-refinance/ 301\n/guides/secondary-suite-refinance-program-2025 /secondary-suite-refinance/ 301\n/guides/bc-property-transfer-tax-thresholds-2024/ /bc-property-transfer-tax-calculator/ 301\n/guides/bc-property-transfer-tax-thresholds-2024 /bc-property-transfer-tax-calculator/ 301\n/guides/when-to-start-your-renewal/ /early-mortgage-renewal/ 301\n/guides/when-to-start-your-renewal /early-mortgage-renewal/ 301\n/guides/bank-of-canada-december-2026-preview/ /guides/bank-of-canada-december-2026/ 301\n/guides/bank-of-canada-december-2026-preview /guides/bank-of-canada-december-2026/ 301\n/reviews ${reviewsLink} 302\n`);
 fs.writeFileSync(path.join(dist, "_headers"), `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/css/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/js/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/img/*\n  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400\n/assets/downloads/*\n  Cache-Control: public, max-age=86400\n/assets/*.png\n  Cache-Control: public, max-age=2592000\n/assets/*.svg\n  Cache-Control: public, max-age=2592000\n`);
 
 // 4. Cache-busting: CSS and JS are cached for a year, so every page links them with ?v=<content hash>. A changed file gets a new URL.

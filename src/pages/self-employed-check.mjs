@@ -51,6 +51,7 @@ ${cta({ title: "Three routes is a lot to weigh on your own", text: "Fifteen minu
 
 export default {
   slug: "/self-employed-check/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Self-employed check", "/self-employed-check/"]],
   h1: "Self-employed check: which lending route fits your business?",
   lede: "Six questions, then four numbers. The result previews three lending routes side by side, on the page, before any form.",
   crumb: "Self-employed check", nav: "/mortgage-check/", quiz: true, body,

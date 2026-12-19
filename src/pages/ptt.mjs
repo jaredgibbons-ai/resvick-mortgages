@@ -71,7 +71,7 @@ export default {
   slug: "/bc-property-transfer-tax-calculator/", printable: "closing-costs-worksheet",
   h1: "BC property transfer tax calculator",
   lede: "Work out the tax on your purchase, with the first-time buyers' and newly built home exemptions built in, and see the rules behind the number.",
-  crumbs: [["Home", "/"], ["Calculators", "/mortgage-calculators/"], ["BC property transfer tax calculator", "/bc-property-transfer-tax-calculator/"]],
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["BC property transfer tax calculator", "/bc-property-transfer-tax-calculator/"]],
   nav: "/mortgage-calculators/", calc: true, body,
   faqs: [
     { q: "What is the first-time home buyer exemption in BC?", a: "Eligible first-time buyers pay no transfer tax on the first $500,000 of value, worth up to $8,000, on homes up to $835,000. It phases out and ends at $860,000. You must be a citizen or permanent resident who has never owned a principal residence anywhere." },

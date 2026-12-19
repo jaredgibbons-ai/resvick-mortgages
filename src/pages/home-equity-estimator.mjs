@@ -81,7 +81,7 @@ export default {
   slug: "/home-equity-estimator/",
   h1: "Home equity estimator for BC homeowners",
   lede: "See your equity and how much a regulated lender could allow you to borrow against it, from the figures you type. Nothing is looked up or sent.",
-  crumbs: [["Home", "/"], ["Calculators", "/mortgage-calculators/"], ["Home equity estimator", "/home-equity-estimator/"]],
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Home equity estimator", "/home-equity-estimator/"]],
   nav: "/mortgage-calculators/", calc: true, forms: true, body,
   faqs: [
     { q: "How much equity can I actually borrow?", a: "For a refinance with a federally regulated lender the limit is 80 percent of the home's appraised value, less what you already owe. A line of credit on its own is limited to 65 percent of value. Other lenders follow different rules, and any lender may approve less after reviewing your income and credit." },
