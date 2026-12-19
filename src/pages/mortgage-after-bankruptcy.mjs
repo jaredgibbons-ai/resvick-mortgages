@@ -66,7 +66,7 @@ export default {
   slug: "/mortgage-after-bankruptcy/",
   h1: "Getting a mortgage after bankruptcy in Canada: the re-establishment rules",
   lede: "Discharged and rebuilding? Lenders want time, two clean accounts and a story that adds up. Here is how mortgages after bankruptcy work in BC, including the interim routes.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["After bankruptcy", "/mortgage-after-bankruptcy/"]],
+  crumbs: [["Home", "/"], ["Bad credit", "/bad-credit-mortgage-bc/"], ["After bankruptcy", "/mortgage-after-bankruptcy/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

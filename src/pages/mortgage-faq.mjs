@@ -33,7 +33,7 @@ export default {
   slug: "/mortgage-faq/",
   h1: "Mortgage questions answered: a BC broker's FAQ",
   lede: "The questions BC buyers, renewers and refinancers ask most, answered in plain language by a licensed broker who used to work as an underwriter.",
-  crumbs: [["Home", "/"], ["Mortgage FAQ", "/mortgage-faq/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Mortgage FAQ", "/mortgage-faq/"]],
   nav: "/resources/",
   body,
   faqs: [

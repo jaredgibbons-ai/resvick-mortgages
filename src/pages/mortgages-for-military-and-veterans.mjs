@@ -67,7 +67,7 @@ export default {
   slug: "/mortgages-for-military-and-veterans/",
   h1: "Mortgages for military members and veterans in BC: postings and relocations",
   lede: "Posted to BC, or leaving the Forces and settling here? How lenders read military and pension income, how the relocation timeline fits a mortgage, and how to make the dates line up.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for military and veterans", "/mortgages-for-military-and-veterans/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for military and veterans", "/mortgages-for-military-and-veterans/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

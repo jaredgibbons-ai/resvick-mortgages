@@ -76,7 +76,7 @@ export default {
   slug: "/bad-credit-mortgage-bc/",
   h1: "Bad credit mortgages in BC: what is possible at every score",
   lede: "Bruised credit does not end the conversation. It changes the lender, the down payment and the plan. Here is what each credit range can do in BC, and how long the road back usually takes.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["Bad credit", "/bad-credit-mortgage-bc/"]],
+  crumbs: [["Home", "/"], ["Bad credit mortgages", "/bad-credit-mortgage-bc/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

@@ -46,6 +46,7 @@ ${cta({ title: "Got your result?", text: "Bring it to a 15-minute call. I'll tel
 
 export default {
   slug: "/purchase-readiness-check/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Purchase readiness check", "/purchase-readiness-check/"]],
   h1: "Purchase readiness check: how ready are you to buy in BC?",
   lede: "Three numbers and seven questions. You get a score, a band and your affordability figures on the page, before any form. The written version with my notes is optional.",
   crumb: "Purchase readiness check", nav: "/mortgage-check/", quiz: true, body,

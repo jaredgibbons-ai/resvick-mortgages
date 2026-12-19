@@ -67,7 +67,7 @@ export default {
   slug: "/b-lender-mortgage-bc/",
   h1: "B lender mortgages in BC: the bridge between the bank and private lending",
   lede: "B lenders exist for sound files that miss A-lender rules: bruised credit, stated income, tight ratios. Here is how they price, what the fees are, and the plan to get back to A.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["B lenders", "/b-lender-mortgage-bc/"]],
+  crumbs: [["Home", "/"], ["B lender mortgages", "/b-lender-mortgage-bc/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

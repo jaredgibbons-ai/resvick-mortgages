@@ -43,11 +43,12 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".mjs")).sort()) {
   for (const page of Array.isArray(mod) ? mod : [mod]) {
     const spec = SPECS[page.slug];
     if (!spec) throw new Error(`No spec registered for ${page.slug} (${f})`);
-    const full = withAutoTool({ ...page, title: spec.title, meta: spec.meta, noindex: spec.noindex });
+    const lastmod = fileDate(path.join("src/pages", f));
+    const full = withAutoTool({ ...page, title: spec.title, meta: spec.meta, noindex: spec.noindex, updated: lastmod });
     const out = path.join(dist, page.slug === "/" ? "" : page.slug, "index.html");
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, render(full));
-    built.push({ slug: page.slug, noindex: !!spec.noindex, lastmod: fileDate(path.join("src/pages", f)) });
+    built.push({ slug: page.slug, noindex: !!spec.noindex, lastmod });
   }
 }
 // 1b. Guides posts (src/posts/*.mjs -> /guides/<slug>/)

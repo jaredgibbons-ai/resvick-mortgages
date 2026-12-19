@@ -59,6 +59,7 @@ ${cta({ title: "Rather just talk it through?", text: "Skip the quiz. Fifteen min
 
 export default {
   slug: "/mortgage-check/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Mortgage check", "/mortgage-check/"]],
   h1: "Mortgage check: a two-minute quiz to find where you stand",
   lede: "Two questions send you to the check that fits: buying, renewing, using equity, investing or self-employed. You see your result first. The form afterwards is optional.",
   crumb: "Mortgage check", nav: "/mortgage-check/", quiz: true, body,

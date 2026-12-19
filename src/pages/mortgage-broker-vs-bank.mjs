@@ -59,6 +59,7 @@ ${callout("A fair way to decide", "<p>Get the bank's offer in writing. Ask a bro
 
 export default {
   slug: "/mortgage-broker-vs-bank/",
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Broker vs bank", "/mortgage-broker-vs-bank/"]],
   h1: "Mortgage broker vs bank in BC: an honest comparison",
   lede: "A bank sells its own mortgages. A broker can compare many lenders and costs you nothing on most deals. Here is how the two really differ for BC buyers.",
   crumb: "Broker vs bank", nav: "/first-time-home-buyer-bc/", body,

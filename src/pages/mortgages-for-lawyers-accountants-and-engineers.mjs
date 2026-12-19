@@ -114,7 +114,7 @@ export default {
   slug: "/mortgages-for-lawyers-accountants-and-engineers/",
   h1: "Mortgages for lawyers, accountants and engineers in BC",
   lede: "A mortgage for lawyers in BC, a mortgage for accountants or a mortgage for engineers depends on how you are paid. Here is how lenders read salary, draws, bonuses and your own firm.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for lawyers, accountants and engineers", "/mortgages-for-lawyers-accountants-and-engineers/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for lawyers, accountants and engineers", "/mortgages-for-lawyers-accountants-and-engineers/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

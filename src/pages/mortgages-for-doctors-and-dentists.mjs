@@ -130,7 +130,7 @@ export default {
   slug: "/mortgages-for-doctors-and-dentists/",
   h1: "Mortgage for doctors in BC: dentists, new doctors and residents",
   lede: "A mortgage for doctors in BC works differently from a standard file. Here is how lenders read student debt, locum work and corporations for a mortgage for dentists, health professionals, and new doctors and residents.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for doctors and dentists", "/mortgages-for-doctors-and-dentists/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for doctors and dentists", "/mortgages-for-doctors-and-dentists/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

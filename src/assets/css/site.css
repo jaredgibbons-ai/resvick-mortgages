@@ -439,3 +439,5 @@ details.small>summary{min-height:24px;padding:3px 0;cursor:pointer}
 .cta-block .cta-t,.callback .cb-t{letter-spacing:-.02em;text-wrap:balance;color:var(--ink)}
 .close .cta-block .cta-t,.close .callback .cb-t{color:#fff;letter-spacing:normal}
 .close .cta-block .cta-t{max-width:16ch}
+.hero .byline{font:400 15px/1.45 var(--ui);color:var(--muted);margin:14px 0 0}
+.hero .byline a{color:inherit;text-decoration:underline;text-underline-offset:2px}

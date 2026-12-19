@@ -138,7 +138,7 @@ export default {
   slug: "/mortgages-for-government-and-city-employees/",
   h1: "Mortgages for government and city employees in BC",
   lede: "A mortgage for city workers and other public employees depends on status, start date and variable pay. Here is how lenders read a public sector mortgage file in BC.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Government and city employees", "/mortgages-for-government-and-city-employees/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Government and city employees", "/mortgages-for-government-and-city-employees/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

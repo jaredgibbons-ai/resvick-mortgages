@@ -143,7 +143,7 @@ export default {
   slug: "/mortgages-for-truckers-and-owner-operators/",
   h1: "Mortgages for truck drivers and owner-operators in BC",
   lede: "A trucker mortgage depends on how you're paid, how long you've done it and what your truck costs. Here is how lenders read company driver and owner operator mortgage files, and how to apply from the road.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["Mortgages for truckers and owner-operators", "/mortgages-for-truckers-and-owner-operators/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for truckers and owner-operators", "/mortgages-for-truckers-and-owner-operators/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

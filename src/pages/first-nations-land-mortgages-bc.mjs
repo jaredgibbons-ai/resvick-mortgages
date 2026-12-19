@@ -79,7 +79,7 @@ export default {
   slug: "/first-nations-land-mortgages-bc/",
   h1: "Mortgages on First Nations and reserve land in BC",
   lede: "Certificates of possession, ministerial loan guarantees, long leases and Nation-run housing, and what a lender asks for in each case.",
-  crumbs: [["Home", "/"], ["First Nations land mortgages", "/first-nations-land-mortgages-bc/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["First Nations land mortgages", "/first-nations-land-mortgages-bc/"]],
   nav: "/leasehold-mortgages-bc/",
   body,
   faqs: [
