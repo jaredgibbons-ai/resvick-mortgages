@@ -41,6 +41,17 @@ ${censusTable("victoria")}
 <p>New construction is a big part of the regional market, both downtown and on the West Shore. A presale is financed differently from a resale. The rate that counts is the one when the building is finished, which may be years away. Your approval has to still hold then.</p>
 <p>The <a href="/presale-mortgages-bc/">presale mortgage guide</a> walks through the deposits, the completion date and how to protect yourself.</p>
 
+<h2>Self-employed, construction, reverse and private mortgages in Victoria</h2>
+<p>Public servants, military families, trades and retirees make up much of the Victoria market. These four services come up most often.</p>
+<h3>Self-employed mortgages in Victoria</h3>
+<p>About 15.7 percent of Victoria workers were self-employed in the 2021 Census, and many tradespeople here work for themselves. A lender reads two years of tax returns, after expenses, not your invoices. Low declared income after write-offs? A few lenders look past it, at a higher rate. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain them.</p>
+<h3>Building a garden suite in Victoria</h3>
+<p>The City of Victoria allows secondary suites and detached garden suites as long-term rentals. Under the zoning bylaw as amended October 2, 2025, a garden suite and a secondary suite can both be on one lot. On land you already own, it's a staged construction loan or a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction guide</a> covers the draws, and the <a href="/secondary-suite-refinance/">suite refinance page</a> covers adding a unit.</p>
+<h3>Reverse mortgages in Victoria</h3>
+<p>Many retirees move to Victoria from across the country. From age 55, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> turns home equity into cash with no monthly payments. It's repaid when the home sells. Interest builds up over time, so it suits some households and not others. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<h3>Private mortgages in Victoria</h3>
+<p>Private lending here usually comes up for a leasehold or co-op home few lenders take, a buyer closing before a sale completes, or income too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. Any fee is in writing, on BCFSA's Form 1A, before you sign. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
+
 <h2>Who I work with in Victoria</h2>
 <ul>
 <li><strong>First-time buyers.</strong> Three programs matter most on the Island: the property transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan. Start with the <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a>.</li>

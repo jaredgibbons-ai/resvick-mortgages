@@ -60,6 +60,17 @@ ${costToBuy("Campbell River", [["Typical house", 680000], ["Typical strata home"
 <h2>Retirees and downsizers</h2>
 <p>Campbell River draws retirees who want the water and a lower price. Many come with cash from selling a home on the mainland. Lenders commonly count pensions, CPP, OAS and registered income, and a large down payment can offset a smaller income. The <a href="/downsizing-and-your-mortgage/">downsizing page</a> covers timing, and the <a href="/mortgages-for-retirees-and-seniors/">retirees page</a> covers how income is counted.</p>
 
+<h2>Self-employed, reverse, private and refinance mortgages in Campbell River</h2>
+<p>Aquaculture, forestry, mining, trades and retirees shape most Campbell River files. These four services come up most.</p>
+<h3>Self-employed mortgages in Campbell River</h3>
+<p>If you own the truck, the boat or the business, lenders want your tax returns and look at net income after expenses. Two years of history is the usual starting point, and seasonal work gets averaged across the year. Low declared income after write-offs? A few lenders look past it, at a higher rate. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgages-for-truckers-and-owner-operators/">owner-operator page</a> explain them.</p>
+<h3>Reverse mortgages in Campbell River</h3>
+<p>Campbell River draws retirees who want the water and a lower price. From age 55, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> turns home equity into cash with no monthly payments. It's repaid when the home sells. Interest builds up over time, so it isn't right for everyone. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<h3>Private mortgages in Campbell River</h3>
+<p>Industry towns can see layoffs and closures, and a gap in work can push a renewal or a purchase outside what a bank will do. Private lending can bridge that for a year or two at a higher cost, with a plan back to a regular lender. Any fee is disclosed on BCFSA's Form 1A first. More on how they work: <a href="/private-mortgage-lending-bc/">private mortgages in BC</a>.</p>
+<h3>Refinancing a Campbell River home</h3>
+<p>A refinance can fund a legal suite, clear debt or pay for repairs. The ceiling is usually 80 percent of value. Short-term rentals aren't a permitted use in the city, so plan a suite around long-term tenants. Mid-term, the prepayment penalty decides whether it's worth doing. The <a href="/refinance-mortgage-bc/">refinancing guide</a> and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explain both.</p>
+
 <h2>Working with me from up the Island</h2>
 <p>Pay comes first. Rotation work, base pay plus overtime, a pension and an owner-operator business each fit different lenders, and a lender that suits one can turn down another. Then I check the home. A strata, a suite, a Quadra Island well or reserve land all change who will lend.</p>
 <p>I lay out the choices in a written <a href="/lender-comparison-report/">Lender Comparison Report</a> with each term, penalty method and portability option. Once you're in, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> gives you a review every year and a heads-up call about six months before renewal. The <a href="/mortgage-renewal-bc/">renewal guide</a> has the full timeline.</p>

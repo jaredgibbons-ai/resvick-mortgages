@@ -52,6 +52,17 @@ ${censusTable("port-moody")}
 <p>The City of Port Moody allows one secondary suite in a single detached home. Its guide limits a suite to 90 square metres and 40 percent of the building's floor space. A suite cannot be stratified. A building permit is required. The suite needs one extra off-street parking space and fire separation from the main home. The City adds a utility fee for the extra water and sewer use. Renting the suite needs a home-based business licence (City of Port Moody, A Guide to Secondary Suites, read October 2026). The City's suite page also says suites are allowed in the duplex zone.</p>
 <p>A permitted suite lets many lenders count part of the rent. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> shows how the offset and add-back methods work.</p>
 
+<h2>Self-employed, refinance, private and construction mortgages in Port Moody</h2>
+<p>Most Port Moody files are strata condos and townhomes near the water, with detached houses up the hill. These come up right after.</p>
+<h3>Self-employed mortgages in Port Moody</h3>
+<p>About 16.2 percent of Port Moody workers were self-employed in the 2021 Census. A lender reads your last two years of tax returns, after write-offs, not your revenue. If those write-offs have pulled your declared income down, a few lenders offer other routes at a higher cost. Incorporated owners may also be asked for the company's financial statements. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains each route.</p>
+<h3>Refinancing a Port Moody home</h3>
+<p>A refinance can fund a suite or a laneway home, clear debt, or release equity for a move from a condo to a house on the hill. You can typically borrow up to 80 percent of what the home is worth. Inside a term, start with the penalty, then the rate. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
+<h3>Private mortgages in Port Moody</h3>
+<p>Private lending in Port Moody usually comes up in three cases. A presale completes before the old home sells, debts need clearing while credit recovers, or income is too new to document. It's short and costs more, and the plan back to a regular lender matters as much as the rate. The BCFSA Form 1A lists any fee before you agree. More on how they work: <a href="/private-mortgage-lending-bc/">private mortgages in BC</a>.</p>
+<h3>Building a laneway or coach house in Port Moody</h3>
+<p>Port Moody lots of 280 to 4,050 square metres can have up to four units, and laneway or coach houses are allowed. A single detached home can have one secondary suite, and renting it needs a home-based business licence. Builds are funded in stages, and the lender inspects before each draw. For a whole build, read the <a href="/construction-and-self-build-mortgages-bc/">self-build guide</a>. For one unit, the <a href="/secondary-suite-refinance/">suite refinance program</a> may fit.</p>
+
 <h2>What I do for Port Moody clients</h2>
 <ol>
 <li><strong>Reads the building first.</strong> If you are buying a strata home, I look at the strata package with your pre-approval in mind.</li>

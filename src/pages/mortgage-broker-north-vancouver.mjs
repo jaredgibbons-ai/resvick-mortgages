@@ -55,6 +55,17 @@ ${censusTable("north-vancouver")}
 </ul>
 <p>The break-even math comes first in all three cases. A good move on paper can lose money once the penalty and fees are counted.</p>
 
+<h2>Self-employed, construction, refinance and private mortgages in North Vancouver</h2>
+<p>North Vancouver is two municipalities with different rules, and many purchases sit above the insured limit. These four services come up often.</p>
+<h3>Self-employed mortgages in North Vancouver</h3>
+<p>The District had the highest median household income of any area on this site in the 2021 Census, and 22.2 percent of its workers were self-employed. In the City it was 17.4 percent. Incorporated professionals, consultants and trades are read through two years of tax returns, and some lenders also read the company's statements. Big deductions save tax but cut what lenders count. Some work around that, at a premium. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> compares them.</p>
+<h3>Building a coach house in North Vancouver</h3>
+<p>Both the City and the District let a coach house share a lot with a suite. In the City, the owner must live on the property, and a coach house needs a development permit and a building permit and can't be stratified. Money for a build comes in draws tied to progress on site. See <a href="/construction-and-self-build-mortgages-bc/">construction and self-build mortgages</a> for a build, or the <a href="/secondary-suite-refinance/">secondary suite refinance</a> for one unit.</p>
+<h3>Refinancing a North Vancouver home</h3>
+<p>A refinance can fund a coach house, clear debt or release equity for a move. Lenders usually stop at 80 percent of the home's value. If you're mid-term, the penalty comes first in the math, and on a large balance it can be big. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Private mortgages in North Vancouver</h3>
+<p>Private lending on the North Shore usually comes up in three cases. A buyer closes before a sale completes, a tax bill or debts need clearing while credit recovers, or business income is too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. Any fee is disclosed on BCFSA's Form 1A first. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
+
 <h2>What I do for North Shore clients</h2>
 <ol>
 <li><strong>Checks the property first.</strong> Price against the insured limit, strata documents, suite status. Problems surface before you are committed.</li>

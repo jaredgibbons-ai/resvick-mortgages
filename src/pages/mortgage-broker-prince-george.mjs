@@ -50,6 +50,17 @@ ${censusTable("prince-george")}
 
 ${callout("What a broker costs in Prince George", "<p>The same as anywhere in BC. On a mortgage placed with an A lender, the lender pays the broker, and you pay nothing for the service. Fees come up only on some B-lender, private and commercial files. BC rules require those fees in writing, on BCFSA's Form 1A, before you commit. Some contract-income and rural files need those lenders. If yours does, you'll know the cost up front.</p>")}
 
+<h2>Refinance, construction, private and self-employed mortgages in Prince George</h2>
+<p>Prince George is a wage city, built on health care, the university, mills and government. These four services cover the files that need more than a salary.</p>
+<h3>Refinancing a Prince George home</h3>
+<p>A refinance can fund a suite, clear debt or pay for repairs. Most lenders cap it at 80 percent of the home's value, and on acreage in the regional district many count only part of the land. If your work involves a mill, a lender may ask about layoffs or recalls. If your term isn't up, price the penalty before anything else. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Building a suite or small multiplex in Prince George</h3>
+<p>Under the Province's 2023 housing law, most Prince George lots under 280 square metres can hold up to three units. That's usually a construction mortgage paid in draws, or a refinance for something smaller. My <a href="/construction-and-self-build-mortgages-bc/">construction mortgage guide</a> and <a href="/secondary-suite-refinance/">suite refinance page</a> walk through the money side.</p>
+<h3>Private mortgages in Prince George</h3>
+<p>Private lending here usually comes up in three cases. A rural property isn't valued fully, a mill layoff leaves a gap in work, or a buyer closes before a sale completes. Expect a higher rate and a term of a year or two, with an exit planned from day one. You see any fee on BCFSA's Form 1A before you commit. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
+<h3>Self-employed mortgages in Prince George</h3>
+<p>Only 9.8 percent of Prince George workers were self-employed in the 2021 Census, the lowest share among the larger cities I cover. If you're one of them, a lender reads two years of tax returns, after expenses. Owner-operators and contractors can start with the <a href="/mortgages-for-truckers-and-owner-operators/">owner-operator page</a>, and the <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains the rest.</p>
+
 <h2>How the process works at a distance</h2>
 <ol>
 <li><strong>A 15-minute call</strong> by phone or video, at a time that suits your shift. I ask how you're paid, what you're buying or renewing, and when. Then I tell you what's realistic.</li>

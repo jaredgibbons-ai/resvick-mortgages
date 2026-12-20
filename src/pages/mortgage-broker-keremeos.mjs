@@ -79,6 +79,17 @@ ${censusTable("keremeos")}
 <p>Many searches say Keremeos but mean the wider valley. Cawston sits about five minutes away on Highway 3A and calls itself the Organic Farming Capital of Canada. (Similkameen Valley, Cawston community page, read October 2026). Rural Keremeos, Hedley and Olalla together make up Electoral Area G. (Regional District of Okanagan-Similkameen, Housing Needs Report 2024, read October 2026).</p>
 <p>I serve all of them. The first question on a rural property is which government's rules apply, the Village or the regional district. Many buyers also price homes in other towns. The <a href="/mortgage-broker-penticton/">Penticton page</a> covers the South Okanagan, and the <a href="/mortgage-broker-princeton/">Princeton page</a> covers the town about a 40-minute drive west. (Village of Keremeos, Area Attractions, read October 2026).</p>
 
+<h2>Reverse, self-employed, private and construction mortgages in Keremeos</h2>
+<p>Most Keremeos buyers are retirees, farm families and orchard and vineyard workers. These four services fit those files.</p>
+<h3>Reverse mortgages in Keremeos</h3>
+<p>Retirees are one of the biggest groups buying in the Lower Similkameen. If you're 55 or over and own your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when the home is sold. Interest builds up over time, so it isn't right for everyone. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<h3>Self-employed mortgages in Keremeos</h3>
+<p>About 16.8 percent of Keremeos workers were self-employed in the 2021 Census, or 90 of 535. Orchard, vineyard and farm work is common here. A lender reads two years of tax returns, after expenses, and averages the season across the year. Farm income on land you also live on can narrow the lender list. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a> explain both.</p>
+<h3>Private mortgages in Keremeos</h3>
+<p>In a small market, appraisals can be harder to support, and orchard land narrows the lender list further. Private lending can fill that gap for a year or two at a higher cost, with a plan back to a regular lender. No fee is charged unless it's first on a signed BCFSA Form 1A. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
+<h3>Adding a suite or carriage house in Keremeos</h3>
+<p>In 2024 the Village moved to bring its bylaws in line with the Province's small-scale housing rules. Its zoning allows secondary suites and carriage houses on some lots, but only one of the two on those parcels. Check the lot with the Village first. Building on land you own usually means a construction mortgage paid out in stages, or a refinance. My <a href="/construction-and-self-build-mortgages-bc/">construction mortgage guide</a> shows how the stages work.</p>
+
 <h2>How I work with Keremeos clients</h2>
 <ol>
 <li><strong>I ask how you are paid first.</strong> Wages, seasonal work, a farm, a pension or sale proceeds all point to different lenders.</li>

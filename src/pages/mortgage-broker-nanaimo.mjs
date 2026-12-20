@@ -59,6 +59,17 @@ ${censusTable("nanaimo")}
 </ul>
 <p>Moving here for one of these jobs? A signed offer letter is usually enough to start. You can get pre-approved before you leave the mainland.</p>
 
+<h2>Self-employed, construction, refinance and reverse mortgages in Nanaimo</h2>
+<p>Ferry commuters, hospital staff, families and retirees all buy in Nanaimo. These four services come up most after a plain purchase.</p>
+<h3>Self-employed mortgages in Nanaimo</h3>
+<p>About 16.3 percent of Nanaimo workers were self-employed in the 2021 Census, and construction was one of the top three industries. A lender reads two years of tax returns, after expenses, and averages a busy year with a slow one. Low declared income after write-offs? A few lenders look past it, at a higher rate. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain them.</p>
+<h3>Building a suite or carriage house in Nanaimo</h3>
+<p>Nanaimo council adopted its small-scale multi-unit housing zoning on June 17, 2024. The City's suite guide sets out the building code and zoning rules for adding a unit. That's usually a construction mortgage paid in draws, or a refinance for something smaller. The draw schedule is explained in the <a href="/construction-and-self-build-mortgages-bc/">self-build guide</a>.</p>
+<h3>Refinancing a Nanaimo home</h3>
+<p>A refinance can fund a suite, clear debt or release equity for a move. The usual limit is 80 percent of what the home appraises at. The <a href="/secondary-suite-refinance/">secondary suite refinance program</a> lets some owners borrow against the value after the work is done. Breaking a term early costs a penalty, so that's the first number I check. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Reverse mortgages in Nanaimo</h3>
+<p>Retirees are one of the groups moving to Nanaimo. If you're at least 55, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> can free up equity while you stay put, with repayment when you sell. Interest builds up over time, so it suits some households and not others. HomeEquity Bank is the lender I use, and the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a> shows a rough amount.</p>
+
 <h2>Who I help in Nanaimo</h2>
 <p><strong>First-time buyers.</strong> For many households priced out of the coast, a first home in Nanaimo is within reach. The same programs apply here as anywhere in BC. That means the property transfer tax exemption, the First Home Savings Account, the Home Buyers' Plan and the GST rebate on new homes. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains the order to use them in. The <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a> gives the exact tax at any price.</p>
 <p><strong>Families and retirees moving here.</strong> Many arrive from the mainland or another province. They often bring equity from a sale and a pension or a new job. Lenders document pension and investment income differently from a salary. And a signed job offer can often stand in for a start date that hasn't come yet.</p>

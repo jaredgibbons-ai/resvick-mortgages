@@ -58,6 +58,17 @@ ${censusTable("vancouver")}
 <p>The <a href="/mortgage-rates-vancouver/">Vancouver mortgage rates page</a> adds that local context. The <a href="/mortgage-rates-bc/">BC rates hub</a> explains how a rate is set in the first place.</p>
 <p>In Vancouver's condo market, selling within five years is common. If that might be you, the penalty to leave matters as much as the rate. So do prepayment privileges and portability.</p>
 
+<h2>Self-employed, construction, private and commercial mortgages in Vancouver</h2>
+<p>Most Vancouver files are condos and townhouses. These four services cover the owners, builders and investors behind the rest.</p>
+<h3>Self-employed mortgages in Vancouver</h3>
+<p>About 17.7 percent of Vancouver workers were self-employed in the 2021 Census, one of the higher shares in Metro Vancouver. Contractors, consultants and incorporated professionals are read through two years of tax returns, after expenses. Write-offs lower the figure lenders use. Other routes exist, but they cost more. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them, and the <a href="/mortgages-for-tech-workers/">tech workers page</a> covers stock and contract pay.</p>
+<h3>Building a laneway house or multiplex in Vancouver</h3>
+<p>A Vancouver detached house can have one secondary suite plus a laneway house. On an R1-1 lot, the City's schedule allows a multiplex of up to six units. A laneway house or a small build usually means a construction mortgage paid out in stages, or a refinance. A bigger multiplex built to rent moves toward commercial or specialty lending. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explain the options.</p>
+<h3>Private mortgages in Vancouver</h3>
+<p>Private lending here usually comes up for a leasehold or co-op unit few lenders take, a buyer closing before a sale completes, or income too new to document. Rates are higher and terms short, so the way back to a bank is part of the plan. BCFSA's Form 1A shows any fee up front. Read <a href="/private-mortgage-lending-bc/">how private mortgages work</a> before you sign one.</p>
+<h3>Commercial mortgages in Vancouver</h3>
+<p>If you want to buy your business premises, a storefront with homes above or a rental building, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. A commercial lender reads the property's income and the business as well as you, and usually wants more down than a home loan. On a commercial file the borrower pays my fee, and it's written down before you sign.</p>
+
 <h2>What working together looks like</h2>
 <ol>
 <li><strong>A 15-minute call.</strong> Your goals, numbers and timeline. You get an honest first read on what's realistic in the part of the city you want.</li>

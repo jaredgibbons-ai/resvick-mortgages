@@ -42,6 +42,17 @@ ${censusTable("port-coquitlam")}
 <p>Port Coquitlam has its own West Coast Express station. TransLink lists weekday rush-hour service, with trains going west to Waterfront in the morning and east in the afternoon. Coquitlam Central and Moody Centre are the next stops toward Vancouver (TransLink, West Coast Express, read October 2026). Check the current timetable before you plan a daily commute around it.</p>
 <p>A lender does not price your commute. It looks at income, debts, credit and the source of your down payment. Your own budget is another matter, since fuel, passes and parking all come out of the same pay.</p>
 
+<h2>Refinance, construction, private and self-employed mortgages in Port Coquitlam</h2>
+<p>Most PoCo files are move-ups, suites and renewals with trade, rail or shift pay. These four services come up often enough to plan for.</p>
+<h3>Refinancing a Port Coquitlam home</h3>
+<p>Owners here refinance to build a suite or a coach house, clear debt, or fund a move from a townhome to a detached house. The ceiling is usually 80 percent of value. If you're mid-term, the penalty comes first in the math, ahead of any talk about rates. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
+<h3>Construction mortgages in Port Coquitlam</h3>
+<p>Most PoCo lots can now hold up to four units, but suites are only permitted in the RS-1 to RS-4 zones, and coach houses follow their own rules. Check the zone first. The financing is either a draw-based construction mortgage or a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers adding a unit.</p>
+<h3>Private mortgages in Port Coquitlam</h3>
+<p>Private lending in PoCo usually comes up in three cases. A buyer closes before a sale completes, debts or a tax bill need clearing while credit recovers, or a property doesn't suit most lenders. It's a short loan at a higher cost, and it needs a clear plan back to a regular lender. No fee is charged unless it's first on a signed BCFSA Form 1A. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
+<h3>Self-employed mortgages in Port Coquitlam</h3>
+<p>About 13.5 percent of Port Coquitlam workers were self-employed in the 2021 Census, and construction was one of the top three industries. Trades who invoice are read as self-employed, even with one main customer. A lender usually works from two years of tax returns, after expenses. If your return understates what you earn, a few alternative programs exist, for a price. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain them.</p>
+
 <h2>How I help Port Coquitlam clients</h2>
 <ol>
 <li><strong>Looks at the address and the income together.</strong> I check the zone, the suite status and your pay documents before an offer, so there is no surprise in the financing condition.</li>

@@ -46,6 +46,17 @@ ${censusTable("kamloops")}
 <p>Outside the city, acreages and ranch properties in the Thompson-Nicola are financed differently from a city lot. Many residential lenders limit the land value they'll count. They won't lend where the property is mainly a business.</p>
 <p>Properties at Sun Peaks are often second homes or rentals, with their own rules. In both cases, the property type needs to be identified before the offer is written.</p>
 
+<h2>Refinance, construction, private and self-employed mortgages in Kamloops</h2>
+<p>Kamloops is mostly a wage town, built on the hospital, the university, rail, trades and government. These four services cover the files that go beyond a salary and a purchase.</p>
+<h3>Refinancing a Kamloops home</h3>
+<p>A refinance can fund a suite, clear debt or pay for a renovation. Total borrowing usually tops out at 80 percent of value. On an acreage or ranch property outside the city, many lenders count only part of the land. Your current lender's penalty is the first cost to know. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
+<h3>Building a garden or carriage suite in Kamloops</h3>
+<p>Basement suites are common in Kamloops, and the City recognizes three suite types: secondary, garden and carriage. Each has size limits and parking rules, and each needs a building permit. On land you already own, it's a staged construction loan or a refinance. My <a href="/construction-and-self-build-mortgages-bc/">construction mortgage guide</a> and <a href="/secondary-suite-refinance/">suite refinance page</a> walk through the money side.</p>
+<h3>Private mortgages in Kamloops</h3>
+<p>Private lending here usually comes up for a rural or ranch property most lenders won't value fully, a buyer closing before a sale completes, or income too new to document. Expect a higher rate and a term of a year or two, with an exit planned from day one. BCFSA's Form 1A shows any fee up front. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
+<h3>Self-employed mortgages in Kamloops</h3>
+<p>About 12.0 percent of Kamloops workers were self-employed in the 2021 Census, a lower share than in most cities I cover. Construction was one of the top three industries. A ticketed trade on a company payroll is read as an employee, but a trade who invoices is self-employed. A lender then reads two years of tax returns, after expenses. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
+
 <h2>What I do for Kamloops clients</h2>
 <ol>
 <li><strong>Reads the income like an underwriter.</strong> Before anything is sent, I work out which lender's policy suits your income documents. I also work out what that lender will ask for, so the questions are answered in advance.</li>

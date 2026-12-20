@@ -56,6 +56,19 @@ ${censusTable("coquitlam")}
 <p>The <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a> explains add-backs, two-year averaging and stated-income programs. It also covers when a fee can apply.</p>
 <p>On a mortgage with a mainstream lender, the lender pays the broker and you pay nothing for the service. Fees only come up on some B-lender, private and commercial files, with written disclosure first.</p>
 
+<h2>Construction, private, self-employed, refinance and reverse mortgages in Coquitlam</h2>
+<p>Family purchases and presales make up most Coquitlam files. Five other services come up often, and people search for each of them by name.</p>
+<h3>Construction mortgages in Coquitlam</h3>
+<p>Council adopted Coquitlam's small-scale housing rules in June 2025. On lots of 280 square metres or smaller, up to three units are allowed. Permitted forms run from duplexes and fourplexes to secondary suites, carriage houses and garden cottages. Adding a carriage house behind a plateau home is a different loan from tearing down for a fourplex. The first is often handled by refinancing. The second needs a builder's budget, permits and a lender who releases money as each stage passes inspection. My <a href="/construction-and-self-build-mortgages-bc/">self-build mortgage page</a> sets out that draw schedule.</p>
+<h3>Private mortgages in Coquitlam</h3>
+<p>Tri-Cities families sometimes find the right house before the old one sells. Others are clearing a tax bill, or waiting out a credit rebuild. A private lender looks mainly at equity, so it can step in where a bank says not yet. You pay a higher rate for a term of a year or two, and we agree the route back to a bank before you sign. BCFSA's Form 1A lists any fee in advance. Read <a href="/private-mortgage-lending-bc/">private lending in BC</a> for how the exit works.</p>
+<h3>Self-employed mortgages in Coquitlam</h3>
+<p>Coquitlam had 13,350 self-employed workers in the 2021 Census, about 16.4 percent of its labour force, and professional services ranked in the top three industries. Lenders size your mortgage from the net income on two years of returns. A consultant who writes off a home office and a car may show far less than they earn. Several lenders gross that figure back up, and a few accept stated income at a higher rate. My <a href="/self-employed-mortgage-bc/">guide for business owners</a> compares them.</p>
+<h3>Refinancing a Coquitlam home</h3>
+<p>Owners on the plateau and in the older neighbourhoods refinance to build a suite, consolidate debt or fund the next move up the hill. Lenders top out at 80 percent of appraised value. Breaking a fixed term early can cost thousands, so the penalty quote comes before any rate shopping. The <a href="/refinance-mortgage-bc/">refinance guide</a> runs the break-even, and the <a href="/secondary-suite-refinance/">suite refinance program</a> may cover a new rental unit.</p>
+<h3>Reverse mortgages in Coquitlam</h3>
+<p>Long-time Coquitlam owners often hold most of their wealth in the house. From age 55, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> converts part of that equity into cash, and nothing is due until you sell or move out. Because interest compounds on the balance, I run it against downsizing and a line of credit before you choose. HomeEquity Bank is the lender I use for these, and its <a href="/reverse-mortgage-calculator-bc/">calculator page</a> gives a quick estimate.</p>
+
 <h2>How it works from Coquitlam</h2>
 <ol>
 <li><strong>A 15-minute call</strong> on your goals, your numbers and your dates.</li>

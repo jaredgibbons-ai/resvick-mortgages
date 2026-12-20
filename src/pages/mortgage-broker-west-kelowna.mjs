@@ -45,6 +45,17 @@ ${censusTable("west-kelowna")}
 <h2>Peachland</h2>
 <p>Peachland is its own municipality, the District of Peachland. It requires suites to be registered. The District's page lists a registration form, a building permit, an annual suite licence and added water or sewer charges. It also says a grace period for unregistered suites ended in December 2019. (District of Peachland, Suites page, read October 2026.) A suite that is not registered may not count with a lender, and it can also cause trouble at resale.</p>
 
+<h2>Self-employed, construction, refinance and private mortgages in West Kelowna</h2>
+<p>Leased land, hillside lots and winery-country acreage already set the Westside apart. Four other services are common.</p>
+<h3>Self-employed mortgages in West Kelowna</h3>
+<p>West Kelowna had a 19.4 percent self-employed share in the 2021 Census, the highest of the Okanagan cities I cover. A lender reads two years of tax returns, after expenses, and averages a busy year with a slow one. When write-offs pull the number down, a handful of lenders offer other programs, priced higher. See <a href="/self-employed-mortgage-bc/">self-employed mortgages in BC</a> for the details.</p>
+<h3>Building a suite or carriage house in West Kelowna</h3>
+<p>Council adopted small-scale multi-unit zoning on May 21, 2024. Lots under 280 square metres can have up to three units, and larger lots four, such as a house with a suite and a carriage house. In Hillside, Wildfire and some environmental areas, a development permit may be needed on top of the building permit. Building on a lot you own usually means a construction mortgage paid out in stages. See <a href="/construction-and-self-build-mortgages-bc/">how construction mortgages pay out</a>.</p>
+<h3>Refinancing a West Kelowna home</h3>
+<p>A refinance can fund a suite, a renovation or debt repayment. Most lenders lend up to 80 percent of value on a refinance. On Westbank First Nation leased land, fewer lenders refinance, and the length of the lease matters. Your current lender's penalty is the first cost to know. The <a href="/refinance-mortgage-bc/">refinancing guide</a> and the <a href="/leasehold-mortgages-bc/">leasehold mortgage page</a> explain both.</p>
+<h3>Private mortgages in West Kelowna</h3>
+<p>Private lending here usually comes up in three cases. A hillside or acreage property is hard to value, a buyer closes before a sale completes, or income is too new to document. Think of it as a year or two at a higher rate while the file gets fixed. No fee is charged unless it's first on a signed BCFSA Form 1A. For how the exit works, see <a href="/private-mortgage-lending-bc/">private mortgage lending in BC</a>.</p>
+
 <h2>What I do for Westside clients</h2>
 <ol>
 <li><strong>Checks the title before the price.</strong> A freehold house, a leasehold home and a strata townhouse each have different lenders. I confirm which one you have before you commit.</li>

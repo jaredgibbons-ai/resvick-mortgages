@@ -96,6 +96,17 @@ ${censusTable("invermere")}
 <p>Buyers search the whole valley. Radium Hot Springs, Windermere, Fairmont Hot Springs and Panorama Mountain Resort all come up in listings. Radium is its own village. The others generally sit outside the District of Invermere, many under the RDEK. Zoning, rental rules and water systems can differ from one to the next, so I start with the street address.</p>
 <p>If you are comparing resort towns, the <a href="/mortgage-broker-whistler/">Whistler page</a> covers a market with nightly-rental condos. The <a href="/mortgage-broker-princeton/">Princeton page</a> covers another small BC town with lake cabins and acreages.</p>
 
+<h2>Self-employed, private, construction and reverse mortgages in Invermere</h2>
+<p>Many Invermere homes aren't lived in all year, and some buyers come from Alberta or other provinces. These four services cover the files beyond that.</p>
+<h3>Self-employed mortgages in Invermere</h3>
+<p>About 21.0 percent of Invermere workers were self-employed in the 2021 Census, or 425 of 2,025. Construction and hospitality were among the top industries. A lender reads two years of tax returns, after expenses, and averages a busy summer with a quiet winter. Some lenders add back certain expenses, and others offer programs that cost more. See <a href="/self-employed-mortgage-bc/">self-employed mortgages in BC</a> for the details.</p>
+<h3>Private mortgages in Invermere</h3>
+<p>Private lending here usually comes up in three cases. A recreational or acreage property isn't valued fully, seasonal income is too new to document, or a purchase closes before a sale elsewhere. Short terms and higher rates mean the exit plan comes first. Any fee is disclosed on BCFSA's Form 1A first. <a href="/private-mortgage-lending-bc/">How private mortgages work</a> is worth a read first.</p>
+<h3>Adding a secondary suite in Invermere</h3>
+<p>Invermere's 2026 zoning change allows one secondary suite per lot. A permitted suite with documented rent can help a local buyer carry a mortgage. Building one on a home you own usually means a refinance, or a construction mortgage paid out in stages for a bigger project. For a whole build, read the <a href="/construction-and-self-build-mortgages-bc/">self-build guide</a>. For one unit, the <a href="/secondary-suite-refinance/">suite refinance program</a> may fit.</p>
+<h3>Reverse mortgages in Invermere</h3>
+<p>Some buyers come to Invermere to retire near the lake. If you're 55 or over and own your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when the home is sold. Interest builds up over time, so it isn't right for everyone. My reverse mortgages are with HomeEquity Bank. Start with the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+
 <h2>What I do for Columbia Valley clients</h2>
 <ol>
 <li><strong>Asks about use first.</strong> Main home, second home, rental or suite. That choice shapes the lender list.</li>
