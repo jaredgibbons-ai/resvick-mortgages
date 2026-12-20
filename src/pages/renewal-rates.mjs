@@ -28,7 +28,7 @@ ${cta({ title: "Bring your renewal letter", text: "Share the rate and term your 
 <p>Some websites advertise an average saving from switching. Those figures describe somebody else's mortgage. The only number that matters is yours. It takes four inputs. Those are your balance, the years left on your amortization, the rate you've been offered and the rate you could get elsewhere.</p>
 <p>The calculator below compares staying, switching and refinancing side by side over one term. It includes any costs you enter.</p>
 <div class="tools">${TOOLS.renewal()}</div>
-<p>You can also run it from the main <a href="/mortgage-calculators/#renewal">renewal calculator</a> page. Here's an illustration. Take a $500,000 balance with 20 years of amortization left. Compare two five-year fixed rates, which are only examples, not quotes: 5.00 percent and 4.50 percent.</p>
+<p>The <a href="/mortgage-renewal-calculator/">mortgage renewal calculator</a> page explains every box and adds a worked example. Here's an illustration. Take a $500,000 balance with 20 years of amortization left. Compare two five-year fixed rates, which are only examples, not quotes: 5.00 percent and 4.50 percent.</p>
 <div class="table-wrap"><table>
 <thead><tr><th></th><th>5.00%</th><th>4.50%</th></tr></thead>
 <tbody>

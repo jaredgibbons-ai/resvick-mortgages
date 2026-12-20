@@ -133,6 +133,7 @@ export const SLUGS = `/
 /mortgage-for-contractors/
 /mortgage-payment-deferral/
 /mortgage-penalty-calculator/
+/mortgage-renewal-calculator/
 /mortgage-pre-approval-bc/
 /mortgage-rate-hold/
 /bank-of-canada-rate-announcement-dates/

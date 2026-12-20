@@ -35,6 +35,13 @@ ${short({ answer: "BRRRR means buy, renovate, rent, refinance, repeat. In Canada
 </ul>
 <p>Put those together and the cash you can pull out is often less than the American model promises. A worked example makes this concrete.</p>
 
+<h2>BC's home flipping tax: what a quick exit costs</h2>
+<p>BRRRR is a strategy for holding. But plans change. The appraisal comes in low, the refinance doesn't close, and selling starts to look like the way out. In BC, a quick sale now carries its own tax.</p>
+<p>The BC home flipping tax took effect on January 1, 2025. It applies to the profit on residential property you sell within 730 days of buying it. Sell within 365 days and the rate is 20 percent of the taxable profit. After that, the rate shrinks day by day until it reaches zero at 730 days (Province of BC, BC home flipping tax, read December 2026).</p>
+<p>It also covers assigning a presale contract. There are exemptions, including some life events and some building or renovation work. Most of them only apply if you file a return, so don't assume you're exempt. Ask your accountant which ones fit before you plan around them.</p>
+<p>The federal rule sits on top of it. Since January 1, 2023, profit on residential property owned for less than 365 days is treated as fully taxable business income, with no capital gains treatment (Canada Revenue Agency, Residential property flipping rule, read December 2026). The Province says its tax is separate from that federal rule.</p>
+<p>So build every BRRRR plan around a hold of at least two years. If the numbers only work on a fast sale, they don't work in BC.</p>
+
 <h2>A worked example, with the discipline the strategy needs</h2>
 <p>The figures below are illustrative and chosen for the example, not drawn from any market data.</p>
 <p>Suppose you buy a dated house for $700,000 with 20 percent down, which is $140,000. You spend $60,000 on renovation and a legal suite. That is $200,000 of your own cash, plus closing costs. After the work, the appraisal comes in at $850,000. An 80 percent refinance gives a new mortgage of $680,000. The purchase mortgage was $560,000, so the refinance releases $120,000 before costs.</p>

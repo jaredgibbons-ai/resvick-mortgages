@@ -62,6 +62,11 @@ ${tool}
 <p>Thinking about your first rental? The two-minute <a href="/investor-check/">investor check</a> shows how ready you are.</p>
 ${cta({ title: "Planning a first rental, or a fifth?", text: "A 15-minute call is enough to work out the down payment, how your rent will count and which lender tier fits your portfolio. No documents needed for the first talk." })}
 
+<h2>Selling early: BC's home flipping tax</h2>
+<p>Most of this page assumes you'll hold. If there's any chance you'll sell within two years, know this rule first.</p>
+<p>Since January 1, 2025, BC taxes the profit on residential property sold within 730 days of purchase. The rate is 20 percent of the taxable profit for a sale within 365 days. It then falls each day until it reaches zero at 730 days. It covers presale assignments too (Province of BC, BC home flipping tax, read December 2026).</p>
+<p>A federal rule also applies. Profit on residential property owned for under 365 days is taxed as business income, so it gets no capital gains treatment (Canada Revenue Agency, Residential property flipping rule, read December 2026). Both rules have exemptions, and many need a return filed to claim. Your accountant should run the numbers before you list. The <a href="/brrrr-strategy-canada/">BRRRR guide</a> shows how this changes a buy, renovate and refinance plan.</p>
+
 <h2>Renewals and refinances for landlords</h2>
 <p>Rental mortgages don't stand still. Each renewal is a chance to compare lenders, and rental renewals have their own wrinkles.</p>
 <p>Lenders may want current leases and rent deposits before they'll renew or take a switch. Portfolio rules apply again. And a rental often can't use some of the shortcuts open to owner-occupied switches. The page on <a href="/rental-property-mortgage-renewal/">rental property mortgage renewal</a> covers the process and the paperwork.</p>

@@ -18,6 +18,17 @@ ${short({ answer: "Every lender counts your base pay in full. Overtime, premiums
 <p>The most common surprise is a cap. A lender may limit variable income to a share of base pay. It may also ignore a spike year caused by something unusual, like a wildfire season or a big investigation.</p>
 <p>The second surprise is a good one. Union base pay with a published pay grid is seen as strong income, and that's worth using. A lender that understands your employer and agreement will usually count more of your pay. That's why the choice of lender matters more than the posted rate.</p>
 
+<h2>Corrections officers: provincial and federal</h2>
+<p>Corrections officers get their own section, because who you work for shapes the file. In BC there are two employers.</p>
+<p>BC Corrections runs 10 provincial correctional centres. Its officers are peace officers in the BC Public Service. New hires start as security officers and reach full correctional officer status through training over about their first 18 months (Province of BC, BC Corrections careers, read December 2026). The federal side is Correctional Service Canada, which runs the federal institutions, several of them in the Fraser Valley.</p>
+<p>Either way, a lender sees a government employer, a set pay scale and 24-hour shift work. That's a strong file. The questions are about timing and the extras.</p>
+<ul>
+<li><strong>Training and probation.</strong> Some lenders will lend once you're on the job with a letter of employment. Others want probation or the training period finished first. Tell me where you are in it.</li>
+<li><strong>Overtime and shift premiums.</strong> As for police and nurses, these usually count once two years of them show on your T4s. Lenders average them or use the lower year.</li>
+<li><strong>Not yet permanent.</strong> If you're on a call-in list, lenders look at your hours history and how long you've been with the employer.</li>
+<li><strong>Transfers.</strong> A federal officer can move between institutions. If a move is likely, pick a mortgage you can take with you. My page on <a href="/porting-your-mortgage/">porting your mortgage</a> explains how that works.</li>
+</ul>
+
 <h2>The documents that prove it</h2>
 <p>A first-responder file is approved on paper, so the paper has to be complete. The <a href="/mortgage-application-checklist/">mortgage application checklist</a> covers the general list. These items are specific to you.</p>
 <ul>
@@ -81,6 +92,7 @@ export default {
     { q: "Is there a special mortgage program for first responders in Canada?", a: "No government or insurer program exists specifically for first responders. Some lenders or brokers advertise first-responder offers, which are ordinary mortgages with marketing attached. The real advantage is a lender that reads shift income correctly and counts your variable pay, which is a matter of lender policy, not a program." },
     { q: "Can I get a mortgage while on probation with my department?", a: "Often, yes. Many lenders accept a probationary officer, firefighter or paramedic with a strong offer letter from a municipal or provincial employer, because the base pay is on a published grid. Others require probation to be complete. Tell your broker your status so the file goes to a lender that accepts it." },
     { q: "Does paid-duty or off-duty business income count?", a: "It can, if it has a history. Paid-duty income with two years on your T4s is treated like other variable pay. Income from a side business run through a corporation is self-employment income and needs two years of tax returns, and lenders use the net figure after expenses rather than the gross." },
-    { q: "What does a broker cost a first responder?", a: "On a mortgage placed with an A lender, which is where most first-responder files land, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files, and BC rules require written disclosure on Form 1A before you commit to anything." }
+    { q: "What does a broker cost a first responder?", a: "On a mortgage placed with an A lender, which is where most first-responder files land, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files, and BC rules require written disclosure on Form 1A before you commit to anything." },
+    { q: "Can a corrections officer get a mortgage while still in training?", a: "Often, once you're working with a letter of employment, but lenders differ. Some lend during probation or the training period with BC Corrections or Correctional Service Canada, and others want it finished. Overtime usually counts only after two years of it shows on your T4s." }
   ]
 };
