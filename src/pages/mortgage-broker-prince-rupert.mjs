@@ -63,6 +63,17 @@ ${censusTable("prince-rupert")}
 <h2>Booms, busts and your plan</h2>
 <p>Prince Rupert has seen big project talk before. A 2016 letter from the local MLA said LNG speculation tightened the rental market, while no LNG project had yet been built (Jennifer Rice MLA, MLA Rice Advocates for Provincial Investment in Prince Rupert Housing Infrastructure, September 19, 2016, read October 2026). Some projects now move ahead and some wait. For example, in late October 2026 the Ksi Lisims LNG partners said they aimed to make a final investment decision by the end of 2026. No decision had been announced at that point (BNN Bloomberg, Ksi Lisims finalizes supply deal with German utility SEFE, October 26, 2026, read October 2026). A sound plan does not depend on any one project. Choose a payment you could carry on today's income, with room if hours change.</p>
 
+<h2>Self-employed, private, construction and commercial mortgages in Prince Rupert</h2>
+<p>Most Prince Rupert files are wage files: port, rail, health care and shift pay. These four come up often enough to plan for too.</p>
+<h3>Self-employed mortgages in Prince Rupert</h3>
+<p>About 11.5 percent of Prince Rupert workers were self-employed in the 2021 Census, or 780 people. Contract, construction and trucking work all show up in files here. Lenders usually read your last two years of tax returns, after write-offs, not your gross billings. If those write-offs have pulled your income down, a few lenders have other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them, and the <a href="/mortgage-for-contractors/">contractor page</a> covers trades who invoice.</p>
+<h3>Private mortgages in Prince Rupert</h3>
+<p>On the North Coast, a private mortgage usually comes up for one of three reasons. The house needs more work than a bank will finance, the income is too new to show a history, or the home sits on leased land. A private loan is short, often a year or two, and costs more. What matters most is the plan to move back to a regular lender. Any fee is set out in writing on BCFSA's Form 1A before you agree to anything. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Building a suite or a new home in Prince Rupert</h3>
+<p>The City's 2024 zoning change allows up to four units on most residential lots, including garden suites of up to 90 square metres. Accessory units can't be strata titled. Building on a lot you own usually means a refinance or a construction mortgage that pays out in stages as the work is done. Get the site checked first, because wet ground changes what a build costs. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers adding a unit to a home you own.</p>
+<h3>Commercial mortgages in Prince Rupert</h3>
+<p>If you want to buy the property your business operates from, or a mixed-use building downtown, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. The lender looks at the business and the building as well as you. On a commercial file the borrower pays my fee, and you see it in writing before you sign.</p>
+
 <h2>How I work with Prince Rupert clients</h2>
 <ol>
 <li><strong>I ask how you are paid first.</strong> Salary, union hours, contract work, shift pay or a business each point to different lenders.</li>

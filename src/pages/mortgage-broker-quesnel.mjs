@@ -76,6 +76,17 @@ ${censusTable("quesnel")}
 <p>If a suite already exists, call the City first. The guide says the building department can inspect it, and the owner can then apply to legalize it. Rules change, so confirm with the City before you plan a build.</p>
 <p>For a lender, the unit must be legal, and the rent must be documented. Many lenders then count part of the rent. An unpermitted unit usually counts for nothing. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> shows the two methods.</p>
 
+<h2>Refinance, private, construction and self-employed mortgages in Quesnel</h2>
+<p>Mill, mine and hospital pay cover most Quesnel files. These four come up when the file is less simple.</p>
+<h3>Refinancing a Quesnel home</h3>
+<p>A refinance can clear high-interest debt, pay for repairs or add a suite. Most lenders cap it at 80 percent of the home's value. If your hours at a mill have been cut or paused, talk to me before you apply, because the lender reads your most recent pay. Sometimes it's better to wait until you're back to full shifts. The <a href="/refinance-mortgage-bc/">refinancing guide</a> explains the math, and the <a href="/refinance-to-pay-off-debt/">debt consolidation page</a> covers clearing debt.</p>
+<h3>Private mortgages in Quesnel</h3>
+<p>Private lending here tends to come up for a manufactured home on a pad, an acreage most lenders won't value fully, or a gap in income after a mill pause. It's a short loan at a higher cost, and the plan to move back to a regular lender matters most. Any fee is set out in writing on BCFSA's Form 1A before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Building a suite or carriage house in Quesnel</h3>
+<p>Since June 25, 2024, Quesnel lets owners of serviced lots once limited to one home or a duplex add up to four units. Suites, carriage houses and secondary dwellings all count. A suite needs a building permit, fire-rated separation and linked smoke alarms, and it can't be strata titled. Building on a lot you own usually means a refinance, or a construction mortgage that pays out in stages. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explain both.</p>
+<h3>Self-employed mortgages in Quesnel</h3>
+<p>About 10.9 percent of Quesnel workers were self-employed in the 2021 Census, or 485 people. Many are loggers, truckers and contractors who own equipment. A lender reads two years of tax returns after expenses, and some add back depreciation on that equipment. If write-offs have shrunk your declared income, a few lenders have other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgages-for-truckers-and-owner-operators/">trucker page</a> explain them.</p>
+
 <h2>How I work with Quesnel clients</h2>
 <ol>
 <li><strong>I ask how you are paid first.</strong> A mill shift, a mine rotation, a hospital salary and a truck all read differently.</li>

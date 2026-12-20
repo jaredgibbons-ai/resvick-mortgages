@@ -98,6 +98,17 @@ ${censusTable("kitimat")}
 <p><strong>First-time buyers</strong> can use the same BC and federal programs as buyers anywhere. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> shows the order in which to use them.</p>
 <p><strong>Renewals</strong> reward early planning, especially if your income has changed since you signed. The <a href="/mortgage-renewal-bc/">renewal guide</a> sets out the timeline, and the <a href="/mortgage-rates-bc/">BC rates hub</a> explains how a rate is set.</p>
 
+<h2>Self-employed, private, construction and refinance mortgages in Kitimat</h2>
+<p>Kitimat is a wage town, built on the smelter and now LNG. These four services cover the contractors, the older homes and the owners looking to add a unit.</p>
+<h3>Self-employed mortgages in Kitimat</h3>
+<p>Only 8.0 percent of Kitimat workers were self-employed in the 2021 Census. Many more are trades who invoice a contractor on a project instead of drawing a wage. To a lender, that's self-employed income, even if one customer pays all of it. Expect to show two years of tax returns. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
+<h3>Private mortgages in Kitimat</h3>
+<p>Almost eight in ten Kitimat homes are more than 40 years old. A private loan can come up when a house needs more work than a bank will finance, or when a contract is too new to show a history. It's short and costs more, so the plan to move back to a regular lender matters most. Any fee is set out in writing on BCFSA's Form 1A before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Adding a suite or a detached unit in Kitimat</h3>
+<p>The District says secondary suites are allowed in most residential zones, and many zones allow detached accessory dwellings too. A building permit is needed, and a fee applies to inspect and register a suite. Kitimat's deadline under the Province's small-scale housing rules was moved to December 31, 2030, so check the current zoning first. Building on a lot you own usually means a refinance or a construction mortgage paid out in stages. See the <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a>.</p>
+<h3>Refinancing a Kitimat home</h3>
+<p>Owners with older homes often refinance for a roof, windows or heating, or to add a suite. Most lenders cap a refinance at 80 percent of the home's value. If you're mid-term, the penalty comes first in the math. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers borrowing to add a unit.</p>
+
 <h2>How I work with Kitimat clients</h2>
 <ol>
 <li><strong>I start with your pay type.</strong> Permanent, contract, camp or your own company: the answer picks the lender.</li>
