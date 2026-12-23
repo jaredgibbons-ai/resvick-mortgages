@@ -1,6 +1,6 @@
 # Resvick Mortgages website (resvickmortgages.com)
 
-Static site for Joshua Resvick, BC mortgage broker (Xeva Mortgage). Built by Jared Gibbons.
+Static site for Joshua Resvick, BC mortgage broker (Xeva Mortgage LLP). Built by Jared Gibbons.
 
 ## Commands
 - `npm install` once. `node build.mjs` builds to `dist/`. `node tools/validate.mjs` must show 0 errors before any commit.
@@ -20,6 +20,7 @@ Static site for Joshua Resvick, BC mortgage broker (Xeva Mortgage). Built by Jar
 - Verified facts only; hedge lender practice ("lenders vary"). No rates in evergreen copy, no review or lender counts, no savings promises.
 - Fee honesty: A-lender deals cost the borrower nothing; fees only on B/private files with BCFSA Form 1A disclosure. Commercial files: the borrower pays the broker's fee (Jared, Oct 31, 2026); say so plainly, say it is disclosed in writing before signing, never quote an amount or percentage.
 - Never mention "Resvick & Associates", "Invis" or DLC. Josh serves cities online from his Surrey office; never imply a branch.
+- Brokerage name is always the full legal name, **Xeva Mortgage LLP**, never "Xeva" or "Xeva Mortgage" (Xeva email + BCFSA advertising rules, Dec 2026). It shows in the header, home hero, footer, share images, PDFs and emails. `tools/validate.mjs` fails on a shortened name.
 - Footer furniture on every page: brokerage line, BCFSA licence #X300203, broker licence MB503619, privacy link.
 
 ## Exceptions

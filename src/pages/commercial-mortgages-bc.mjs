@@ -8,7 +8,7 @@ ${short({
   next: "Book a 15-minute call. Tell me the property type, the price and how it is used today."
 })}
 <p>A commercial mortgage is a loan on property that is used for business or earns rent. The loan is secured on the property. The lender also studies the people behind it. Most people reach this page with the same four questions. Can you finance my property? What will you need from me? How does it work? What should I do next? This page answers them in that order.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I arrange commercial files as well as home mortgages. I serve buyers across BC from my Surrey office, by phone and video.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I arrange commercial files as well as home mortgages. I serve buyers across BC from my Surrey office, by phone and video.</p>
 
 <h2>What kinds of property can be financed</h2>
 <p>Lenders sort commercial files by how the property is used. The use changes the rules. These are the types most owners ask about:</p>

@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me what kind of property you're looking at."
 })}
 <p>Penticton sits on a strip of land between Okanagan Lake and Skaha Lake. People move here to retire, to downsize, to raise a family or to own a place near the water. Many buyers arrive with money from a sale somewhere else, which changes how the mortgage is built.</p>
-<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage. I have ten years in the business and spent five years before that as a lender's underwriter. More than 1,000 mortgages have been funded through me. I work with South Okanagan clients from Surrey, and there is no Penticton branch. You can <a href="/contact/">book a 15-minute call</a> from wherever you are.</p>
+<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage LLP. I have ten years in the business and spent five years before that as a lender's underwriter. More than 1,000 mortgages have been funded through me. I work with South Okanagan clients from Surrey, and there is no Penticton branch. You can <a href="/contact/">book a 15-minute call</a> from wherever you are.</p>
 
 ${ratesStrip()}
 
@@ -74,7 +74,7 @@ ${cta({ title: "Talk to a broker who serves Penticton", text: "Book a 15-minute 
 export default {
   slug: "/mortgage-broker-penticton/",
   h1: "Mortgage broker serving Penticton and the South Okanagan, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Penticton, Summerland and Naramata from my Surrey office by phone and video. Retirement moves, suites, vacation rentals and orchard lots, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Penticton, Summerland and Naramata from my Surrey office by phone and video. Retirement moves, suites, vacation rentals and orchard lots, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Penticton", "/mortgage-broker-penticton/"]],
   nav: "/about-joshua-resvick/",
   body,

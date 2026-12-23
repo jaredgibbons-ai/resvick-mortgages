@@ -15,7 +15,8 @@ export const SITE = {
   origin: "https://www.resvickmortgages.com",
   name: "Resvick Mortgages",
   person: "Joshua Resvick",
-  brokerage: "Xeva Mortgage",
+  brokerage: "Xeva Mortgage LLP", // Full legal name, required by Xeva and BCFSA (Dec 2026). Never shorten it; tools/validate.mjs checks every page.
+  brokerageLicence: "X300203",
   phone: "778.882.5674",
   phoneHref: "tel:+17788825674",
   smsHref: "sms:+17788825674",
@@ -76,7 +77,7 @@ export function header(current) {
   return `<header class="site-header" data-nocount>
 <a class="skip" href="#main">Skip to content</a>
 <div class="hdr-in">
-<a class="brand" href="/"><span class="brand-name">Resvick Mortgages</span><span class="brand-sub">Xeva Mortgage</span></a>
+<a class="brand" href="/"><span class="brand-name">Resvick Mortgages</span><span class="brand-sub">${SITE.brokerage}</span></a>
 <nav class="nav" aria-label="Primary"><ul>${items}</ul></nav>
 <div class="hdr-cta"><a class="hdr-phone" href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a><a class="btn btn-ghost btn-sm" href="/apply/" data-evt="apply_click">Start my application</a><a class="btn btn-ghost btn-sm" href="/mortgage-check-up/" data-evt="checkup_click">Check-up</a><a class="btn btn-sm" href="${SITE.book}" data-evt="book_call_click">Book a call</a></div>
 <details class="mnav"><summary aria-label="Menu"><span></span></summary><div class="mnav-panel"><ul>${NAV.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join("")}</ul>
@@ -91,7 +92,7 @@ export function footer() {
   return `<footer class="site-footer" data-nocount>
 <div class="ftr-in">
 <div><p class="ftr-brand">Resvick Mortgages</p>
-<address class="ftr-addr"><span>Resvick Mortgages, Joshua Resvick, Mortgage Broker, Xeva Mortgage, #106, 2626 Croydon Drive, Surrey, BC</span><span>${SITE.licence}</span><span>Broker Licence #${SITE.brokerLicence}</span></address>
+<address class="ftr-addr"><strong class="ftr-brokerage">${SITE.brokerage}</strong><span>Joshua Resvick, Mortgage Broker</span><span>#106, 2626 Croydon Drive, Surrey, BC V3Z 0S8</span><span>${SITE.licence}</span><span>Broker Licence #${SITE.brokerLicence}</span></address>
 <ul class="ftr-contact"><li><a href="${SITE.phoneHref}">${SITE.phone}</a></li><li><a href="mailto:${SITE.email}">${SITE.email}</a></li><li><a href="${SITE.whatsappHref}" data-evt="whatsapp_click" rel="noopener">WhatsApp</a></li></ul>
 <p class="small">I work with clients across BC, online and by phone, from my Surrey office. You can check any BC mortgage broker's licence with <a href="https://www.bcfsa.ca/public-resources/mortgage-brokers/find-mortgage-broker" rel="noopener">BCFSA's Find a Mortgage Broker</a>.</p></div>
 <div><p class="ftr-h">Buyers</p><ul><li><a href="/first-time-home-buyer-bc/">First-time buyers</a></li><li><a href="/down-payment-guide-bc/">Down payment guide</a></li><li><a href="/mortgage-pre-approval-bc/">Pre-approval</a></li><li><a href="/closing-costs-bc/">Closing costs</a></li><li><a href="/partners/">REALTORS®, notaries and lawyers</a></li></ul></div>
@@ -100,11 +101,11 @@ export function footer() {
 <div><p class="ftr-h">Who I help</p><ul><li><a href="/mortgages-for-first-responders/">First responders</a></li><li><a href="/mortgages-for-police-officers/">Police officers</a></li><li><a href="/mortgages-for-nurses-and-healthcare-workers/">Nurses and healthcare</a></li><li><a href="/mortgages-for-military-and-veterans/">Military and veterans</a></li><li><a href="/mortgage-for-contractors/">Contractors and trades</a></li><li><a href="/mortgages-for-doctors-and-dentists/">Doctors and dentists</a></li><li><a href="/mortgages-for-real-estate-agents/">Real estate agents</a></li><li><a href="/mortgages-for-lawyers-accountants-and-engineers/">Lawyers, accountants, engineers</a></li><li><a href="/mortgages-for-government-and-city-employees/">Government and city staff</a></li><li><a href="/mortgages-for-teachers-and-school-staff/">Teachers and school staff</a></li><li><a href="/mortgages-for-tech-workers/">Tech workers</a></li><li><a href="/mortgages-for-truckers-and-owner-operators/">Truckers and owner-operators</a></li><li><a href="/mortgages-for-camp-mine-and-shift-workers/">Camp, mine and shift workers</a></li><li><a href="/new-to-canada-mortgage/">New to Canada</a></li><li><a href="/mortgages-for-single-parents/">Single parents</a></li><li><a href="/mortgages-during-separation-and-divorce/">Separation and divorce</a></li><li><a href="/co-buying-a-home/">Co-buying</a></li><li><a href="/downsizing-and-your-mortgage/">Downsizing</a></li><li><a href="/investment-property-mortgages-bc/">Investors</a></li><li><a href="/commercial-mortgages-bc/">Commercial</a></li><li><a href="/condo-and-townhouse-mortgages/">Condos and townhouses</a></li><li><a href="/mobile-home-mortgages-bc/">Mobile and manufactured homes</a></li><li><a href="/leasehold-mortgages-bc/">Leased land</a></li><li><a href="/first-nations-land-mortgages-bc/">First Nations land</a></li><li><a href="/farm-and-alr-mortgages-bc/">Farm and ALR</a></li></ul></div>
 <div><p class="ftr-h"><a href="/bc-mortgage-broker-service-areas/">Cities served</a></p><ul class="ftr-cities"><li><a href="/mortgage-broker-surrey/">Surrey</a></li><li><a href="/mortgage-broker-white-rock/">White Rock</a></li><li><a href="/mortgage-broker-delta/">Delta</a></li><li><a href="/mortgage-broker-langley/">Langley</a></li><li><a href="/mortgage-broker-richmond/">Richmond</a></li><li><a href="/mortgage-broker-vancouver/">Vancouver</a></li><li><a href="/mortgage-broker-north-vancouver/">North Vancouver</a></li><li><a href="/mortgage-broker-burnaby/">Burnaby</a></li><li><a href="/mortgage-broker-new-westminster/">New Westminster</a></li><li><a href="/mortgage-broker-coquitlam/">Coquitlam</a></li><li><a href="/mortgage-broker-port-coquitlam/">Port Coquitlam</a></li><li><a href="/mortgage-broker-port-moody/">Port Moody</a></li><li><a href="/mortgage-broker-maple-ridge/">Maple Ridge</a></li><li><a href="/mortgage-broker-pitt-meadows/">Pitt Meadows</a></li><li><a href="/mortgage-broker-mission/">Mission</a></li><li><a href="/mortgage-broker-abbotsford/">Abbotsford</a></li><li><a href="/mortgage-broker-chilliwack/">Chilliwack</a></li><li><a href="/mortgage-broker-squamish/">Squamish</a></li><li><a href="/mortgage-broker-whistler/">Whistler</a></li><li><a href="/mortgage-broker-vancouver-island/">Vancouver Island</a></li><li><a href="/mortgage-broker-victoria/">Victoria</a></li><li><a href="/mortgage-broker-langford/">Langford</a></li><li><a href="/mortgage-broker-saanich/">Saanich</a></li><li><a href="/mortgage-broker-duncan/">Duncan</a></li><li><a href="/mortgage-broker-nanaimo/">Nanaimo</a></li><li><a href="/mortgage-broker-port-alberni/">Port Alberni</a></li><li><a href="/mortgage-broker-courtenay/">Courtenay</a></li><li><a href="/mortgage-broker-campbell-river/">Campbell River</a></li><li><a href="/mortgage-broker-powell-river/">Powell River</a></li><li><a href="/mortgage-broker-kelowna/">Kelowna</a></li><li><a href="/mortgage-broker-west-kelowna/">West Kelowna</a></li><li><a href="/mortgage-broker-penticton/">Penticton</a></li><li><a href="/mortgage-broker-keremeos/">Keremeos</a></li><li><a href="/mortgage-broker-princeton/">Princeton</a></li><li><a href="/mortgage-broker-vernon/">Vernon</a></li><li><a href="/mortgage-broker-invermere/">Invermere</a></li><li><a href="/mortgage-broker-cranbrook/">Cranbrook</a></li><li><a href="/mortgage-broker-kamloops/">Kamloops</a></li><li><a href="/mortgage-broker-quesnel/">Quesnel</a></li><li><a href="/mortgage-broker-prince-george/">Prince George</a></li><li><a href="/mortgage-broker-terrace/">Terrace</a></li><li><a href="/mortgage-broker-kitimat/">Kitimat</a></li><li><a href="/mortgage-broker-prince-rupert/">Prince Rupert</a></li><li><a href="/mortgage-broker-fort-st-john/">Fort St. John</a></li><li><a href="/mortgage-broker-trail-castlegar/">Trail and Castlegar</a></li><li><a href="/mortgage-broker-nelson/">Nelson</a></li><li><a href="/mortgage-broker-fernie/">Fernie</a></li><li><a href="/mortgage-broker-osoyoos-oliver/">Osoyoos and Oliver</a></li><li><a href="/mortgage-broker-revelstoke/">Revelstoke</a></li></ul></div>
 </div>
-<div class="ftr-legal"><p>© <span data-year>${new Date().getFullYear()}</span> Resvick Mortgages. Mortgage information on this site is general education, not advice on your file; every approval is subject to lender and insurer underwriting. </p><p class="ftr-links"><a href="/privacy/">Privacy policy</a> <a href="/terms-of-use/">Terms of use</a>${SITE.ga4 ? ' <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>' : ""}</p></div>
+<div class="ftr-legal"><p>© <span data-year>${new Date().getFullYear()}</span> Resvick Mortgages. Joshua Resvick is a mortgage broker licensed with ${SITE.brokerage}. Mortgage information on this site is general education, not advice on your file; every approval is subject to lender and insurer underwriting. </p><p class="ftr-links"><a href="/privacy/">Privacy policy</a> <a href="/terms-of-use/">Terms of use</a>${SITE.ga4 ? ' <button type="button" class="linklike" data-cookie-settings>Cookie settings</button>' : ""}</p></div>
 </footer>`;
 }
 
-export const proofStrip = () => `<ul class="proof" data-nocount aria-label="At a glance"><li><strong>1,000+</strong><span>mortgages funded</span></li><li><strong>Xeva Mortgage</strong><span>brokerage</span></li><li><strong>BC-wide</strong><span>online and by phone</span></li><li><strong>Former underwriter</strong><span>five years at a lender</span></li></ul>`;
+export const proofStrip = () => `<ul class="proof" data-nocount aria-label="At a glance"><li><strong>1,000+</strong><span>mortgages funded</span></li><li><strong>${SITE.brokerage}</strong><span>my brokerage</span></li><li><strong>BC-wide</strong><span>online and by phone</span></li><li><strong>Former underwriter</strong><span>five years at a lender</span></li></ul>`;
 
 export const cta = (o = {}) => `<aside class="cta-block${o.dark ? " cta-dark" : ""}" data-cta>
 <div><h2>${esc(o.title || "Want this run on your numbers?")}</h2><p>${o.text || "Book a 15-minute call and I'll work through your own figures with you. No obligation."}</p></div>
@@ -156,7 +157,7 @@ function closeCopy(page) {
   return page.slug === "/" ? CLOSE_COPY.home : CLOSE_COPY[t];
 }
 const ctaClose = (o = {}, page = { slug: "" }) => { const [dt, dx] = closeCopy(page); return `<aside class="cta-block" data-cta>
-<p class="close-who" data-nocount><img src="/assets/img/josh-face-360.webp" width="76" height="76" alt="Joshua Resvick, mortgage broker" loading="lazy"><span><b>Joshua Resvick</b>Mortgage broker, Surrey, BC</span></p>
+<p class="close-who" data-nocount><img src="/assets/img/josh-face-360.webp" width="76" height="76" alt="Joshua Resvick, mortgage broker" loading="lazy"><span><b>Joshua Resvick</b>Mortgage broker, ${SITE.brokerage}</span></p>
 <h2>${esc(o.title || dt)}</h2><p>${o.text || dx}</p>
 <div class="close-btns"><a class="btn" href="${o.href || SITE.book}" data-evt="book_call_click">${esc(o.label || "Book a 15-minute call")}</a>${(() => { const c = ctaFor(page.slug); return ctaLink(c.alt, "btn btn-ghost", c.key); })()}</div></aside>`; };
 
@@ -219,6 +220,9 @@ export function personRef() {
   return { "@type": "Person", "@id": PERSON_ID, name: SITE.person, alternateName: "Josh Resvick", jobTitle: "Mortgage Broker", url: SITE.origin + "/about-joshua-resvick/", worksFor: { "@id": BUSINESS_ID }, sameAs: [SITE.social.linkedin, SITE.social.bcfsa] };
 }
 
+/** The licensed brokerage, for schema on every page that describes the business. */
+export const brokerageOrg = () => ({ "@type": "Organization", name: SITE.brokerage, legalName: SITE.brokerage, identifier: { "@type": "PropertyValue", propertyID: "BCFSA brokerage licence", value: SITE.brokerageLicence } });
+
 export function businessSchema() {
   return {
     "@context": "https://schema.org", "@type": "FinancialService", "@id": SITE.origin + "/#business", // FinancialService is the schema.org LocalBusiness type for a broker; "MortgageBroker" is not a schema.org type
@@ -231,7 +235,7 @@ export function businessSchema() {
     sameAs: [SITE.social.instagram, "https://www.google.com/maps?cid=11859343677974390550"], // Josh's personal LinkedIn sits on the Person entity
     knowsLanguage: "en",
     founder: personRef(), employee: { "@id": PERSON_ID },
-    parentOrganization: { "@type": "Organization", name: "Xeva Mortgage" }
+    parentOrganization: brokerageOrg()
   };
 }
 
@@ -537,6 +541,7 @@ ${process.env.STAGING ? '<meta name="robots" content="noindex,nofollow">' : ""}
 ${schemas.map(ld).join("\n")}
 </head><body${page.home ? ' class="is-home"' : ""}>
 ${header(navCurrent(page))}
+<p class="print-id" data-nocount>Joshua Resvick, Mortgage Broker, ${SITE.brokerage} · ${SITE.licence} · Broker Licence #${SITE.brokerLicence} · ${SITE.phone}</p>
 <main id="main">
 <section class="hero${page.home ? " hero-home" : ""}">${page.home ? `<div class="hero-in">${hero}</div>` : `<div class="wrap"><div class="hero-in${hero.includes("hero-portrait") || NO_QUICK.has(page.slug) ? " solo" : ""}">${hero}${hero.includes("hero-portrait") ? "" : heroSide(page.slug)}</div></div>`}</section>
 <div class="wrap">${proofStrip()}${page.slug === "/" ? "" : breadcrumbs(trail)}</div>

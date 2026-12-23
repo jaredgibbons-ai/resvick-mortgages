@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me the street or address you are considering."
 })}
 <p>Port Coquitlam sits on the north bank of the Fraser River, where the Pitt River joins it. Coquitlam wraps around it to the north and west. Across the Pitt River is Pitt Meadows. The Canadian Pacific Railway chose this spot for a freight terminus in 1911, and the city incorporated in 1913. A large CPKC rail yard still sits in the middle of town (Wikipedia, Port Coquitlam, read October 2026).</p>
-<p>That history is why railway, trades and shift work are familiar here. I'm a mortgage broker licensed through Xeva Mortgage. I worked as an underwriter for five years before brokering for ten, and I have funded more than 1,000 mortgages. You deal with me directly, from my Surrey office, and there is no branch in town.</p>
+<p>That history is why railway, trades and shift work are familiar here. I'm a mortgage broker licensed through Xeva Mortgage LLP. I worked as an underwriter for five years before brokering for ten, and I have funded more than 1,000 mortgages. You deal with me directly, from my Surrey office, and there is no branch in town.</p>
 
 ${ratesStrip()}
 
@@ -70,7 +70,7 @@ ${cta({ title: "Talk to a broker who serves Port Coquitlam", text: "Book a 15-mi
 export default {
   slug: "/mortgage-broker-port-coquitlam/",
   h1: "Mortgage broker serving Port Coquitlam, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I help Port Coquitlam buyers and owners from my Surrey office by phone and video. Rail, trades and shift income, suites and townhomes, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I help Port Coquitlam buyers and owners from my Surrey office by phone and video. Rail, trades and shift income, suites and townhomes, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Port Coquitlam", "/mortgage-broker-port-coquitlam/"]],
   nav: "/about-joshua-resvick/",
   body,

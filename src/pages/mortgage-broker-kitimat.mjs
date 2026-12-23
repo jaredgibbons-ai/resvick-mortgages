@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and when your contract ends."
 })}
 <p>Kitimat is a small industrial town at the head of Douglas Channel. Around 8,200 people live here. (Statistics Canada 2021 Census, as used in Kitimat Housing Needs Report 2024, read October 2026). A few very large projects sit around that small base, and they pull on everything from pay stubs to house prices.</p>
-<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage. I was an underwriter for five years before brokering, so I've seen how a lender reads smelter pay, LNG contracts and camp rotations. I've funded more than 1,000 mortgages. My office is in Surrey, and Kitimat clients work with me by phone, video and secure upload. I don't have a Kitimat office. You can <a href="/contact/">book a 15-minute call</a> on your break or after a shift.</p>
+<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage LLP. I was an underwriter for five years before brokering, so I've seen how a lender reads smelter pay, LNG contracts and camp rotations. I've funded more than 1,000 mortgages. My office is in Surrey, and Kitimat clients work with me by phone, video and secure upload. I don't have a Kitimat office. You can <a href="/contact/">book a 15-minute call</a> on your break or after a shift.</p>
 
 ${ratesStrip()}
 
@@ -125,7 +125,7 @@ ${cta({ title: "Talk to a broker who serves Kitimat", text: "Book a 15-minute ca
 export default {
   slug: "/mortgage-broker-kitimat/",
   h1: "Mortgage broker in Kitimat, BC: buying a home or moving to Kitimat",
-  lede: "Buying a home in Kitimat, or moving to Kitimat for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve Kitimat from my Surrey office by phone and video. LNG and smelter pay, contract work, older homes and small-market appraisals, explained the way an underwriter reads them.",
+  lede: "Buying a home in Kitimat, or moving to Kitimat for work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Kitimat from my Surrey office by phone and video. LNG and smelter pay, contract work, older homes and small-market appraisals, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Kitimat", "/mortgage-broker-kitimat/"]],
   nav: "/about-joshua-resvick/",
   body,

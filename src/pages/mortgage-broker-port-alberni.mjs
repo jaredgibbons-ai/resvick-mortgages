@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and what kind of home you are after."
 })}
 <p>Port Alberni sits at the head of the Alberni Inlet, in the middle of Vancouver Island. It is the gateway to Tofino and Ucluelet, and the valley's main service centre. For decades it was a mill town. Today the jobs are more mixed, and homes here are among the least expensive on the Island.</p>
-<p>I'm Joshua Resvick, a licensed broker with Xeva Mortgage. I worked as a lender's underwriter for five years before I became a broker, so I know which details make a lender pause. I'm based in Surrey and look after Alberni Valley clients remotely. There's no local office to visit, and no need for one. <a href="/contact/">Book a 15-minute call</a> and we can start.</p>
+<p>I'm Joshua Resvick, a licensed broker with Xeva Mortgage LLP. I worked as a lender's underwriter for five years before I became a broker, so I know which details make a lender pause. I'm based in Surrey and look after Alberni Valley clients remotely. There's no local office to visit, and no need for one. <a href="/contact/">Book a 15-minute call</a> and we can start.</p>
 
 ${ratesStrip()}
 
@@ -84,7 +84,7 @@ ${cta({ title: "Talk to a broker who serves the Alberni Valley", text: "Book a 1
 export default {
   slug: "/mortgage-broker-port-alberni/",
   h1: "Mortgage broker in Port Alberni, BC: buying a home in the Alberni Valley",
-  lede: "Buying in Port Alberni or the Alberni Valley? I'm Joshua Resvick, with Xeva Mortgage, and I serve the valley by phone and video from my Surrey office. Prices, older homes, suites and low-lying lots, explained the way a lender reads them.",
+  lede: "Buying in Port Alberni or the Alberni Valley? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the valley by phone and video from my Surrey office. Prices, older homes, suites and low-lying lots, explained the way a lender reads them.",
   crumbs: [["Home", "/"], ["Vancouver Island", "/mortgage-broker-vancouver-island/"], ["Serving Port Alberni", "/mortgage-broker-port-alberni/"]],
   nav: "/about-joshua-resvick/",
   body,
