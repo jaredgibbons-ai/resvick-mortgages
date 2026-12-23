@@ -34,7 +34,7 @@ ${short({ answer: "A bridge loan lends you the equity from your old home, for da
 <li><strong>An administration fee.</strong> This is the lender's set-up fee, and it is a flat amount.</li>
 <li><strong>Extra legal work.</strong> Your lawyer or notary handles the advance and the repayment.</li>
 </ol>
-<p>On a bridge placed through a prime lender, the lender pays the broker and you pay nothing for the arrangement. Broker fees only arise on B-lender, private and commercial files. Those come with written disclosure on a Form 1A first.</p>
+<p>On a bridge placed through a prime lender, the lender pays the broker and you pay nothing for the arrangement. Broker fees only arise on B-lender, private and commercial files. Those come with written disclosure first.</p>
 <p>The <a href="/mortgage-calculators/#sale-proceeds">sale proceeds calculator</a> shows how much cash a sale actually produces. It counts commission, mortgage payout and any prepayment penalty. That net figure is the ceiling for a bridge. It is often less than people expect, especially when a penalty applies on the mortgage being paid out. Run it before you assume the equity will cover the new down payment.</p>
 
 <h2>Bridge, open mortgage or deposit loan</h2>

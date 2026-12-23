@@ -53,7 +53,7 @@ ${censusTable("kamloops")}
 <h3>Building a garden or carriage suite in Kamloops</h3>
 <p>Basement suites are common in Kamloops, and the City recognizes three suite types: secondary, garden and carriage. Each has size limits and parking rules, and each needs a building permit. On land you already own, it's a staged construction loan or a refinance. My <a href="/construction-and-self-build-mortgages-bc/">construction mortgage guide</a> and <a href="/secondary-suite-refinance/">suite refinance page</a> walk through the money side.</p>
 <h3>Private mortgages in Kamloops</h3>
-<p>Private lending here usually comes up for a rural or ranch property most lenders won't value fully, a buyer closing before a sale completes, or income too new to document. Expect a higher rate and a term of a year or two, with an exit planned from day one. BCFSA's Form 1A shows any fee up front. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
+<p>Private lending here usually comes up for a rural or ranch property most lenders won't value fully, a buyer closing before a sale completes, or income too new to document. Expect a higher rate and a term of a year or two, with an exit planned from day one. Any fee is shown to you in writing up front. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
 <h3>Self-employed mortgages in Kamloops</h3>
 <p>About 12.0 percent of Kamloops workers were self-employed in the 2021 Census, a lower share than in most cities I cover. Construction was one of the top three industries. A ticketed trade on a company payroll is read as an employee, but a trade who invoices is self-employed. A lender then reads two years of tax returns, after expenses. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
 
@@ -65,7 +65,7 @@ ${censusTable("kamloops")}
 <li><strong>Stays on it afterwards.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means an annual review and contact about six months before your maturity date. So a renewal is compared, not signed by default.</li>
 </ol>
 
-${callout("What you pay", "<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on certain B-lender, private and commercial files. In BC, they must be disclosed in writing on BCFSA's Form 1A before you commit. Contract and self-employed files sometimes need those lenders. If yours does, you'll know the cost before you decide.</p>")}
+${callout("What you pay", "<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on certain B-lender, private and commercial files. In BC, they must be disclosed in writing before you commit. Contract and self-employed files sometimes need those lenders. If yours does, you'll know the cost before you decide.</p>")}
 
 <h2>Buying, renewing and refinancing in Kamloops</h2>
 <p><strong>First-time buyers</strong> in Kamloops can use the same provincial and federal programs as anywhere in BC. That means the property transfer tax exemption, the First Home Savings Account, the Home Buyers' Plan and the GST rebate on new homes.</p>
@@ -79,7 +79,7 @@ ${callout("What you pay", "<p>On a mortgage placed with an A lender, the lender 
 <p>Sun Rivers is a golf community on Tk'emlúps te Secwépemc land. The community's own pages say the Crown holds a 99-year head lease and buyers take a registered leasehold title (Sun Rivers community pages, read October 2026). Lenders vary on leasehold homes, so ask early. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. See <a href="/leasehold-mortgages-bc/">leasehold mortgages</a> and <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a>.</p><p>Kamloops has plenty of owner-operators, from trucking outfits to trades businesses. If yours is ready to buy its own yard, shop or office, I arrange commercial mortgages as well, and the <a href="/commercial-mortgages-bc/">commercial mortgage page</a> shows what lenders look for.</p>
 
 
-<p>Rail crews also work out of Revelstoke. Our <a href="/mortgage-broker-revelstoke/">Revelstoke page</a> explains how rail, hydro and resort pay are read.</p>
+<p>Rail crews also work out of Revelstoke. My <a href="/mortgage-broker-revelstoke/">Revelstoke page</a> explains how rail, hydro and resort pay are read.</p>
 
 ${cityFacts("kamloops")}
 ${nearbyCallout("kamloops", callout)}

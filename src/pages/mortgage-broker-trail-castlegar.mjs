@@ -42,7 +42,7 @@ ${censusTable("trail-castlegar")}
 <p>Plenty of Trail and Castlegar buyers are still living elsewhere when they start looking. Some are starting at the smelter, the mill or the college. Others are leaving the Lower Mainland or Calgary for a slower pace. Here is a way to line things up:</p>
 <ol>
 <li><strong>Pre-approval first.</strong> It sets your price range before you book a trip. The <a href="/mortgage-pre-approval-bc/">pre-approval page</a> lists what lenders ask for.</li>
-<li><strong>Paper the new job.</strong> A new job needs an offer letter. Lenders may ask about probation, so see our <a href="/guides/mortgage-with-a-new-job-or-probation/">new job guide</a>.</li>
+<li><strong>Paper the new job.</strong> A new job needs an offer letter. Lenders may ask about probation, so see my <a href="/guides/mortgage-with-a-new-job-or-probation/">new job guide</a>.</li>
 <li><strong>Match the closing to the move.</strong> A long closing lets you finish a job or sell elsewhere. A <a href="/bridge-financing/">bridge loan</a> may cover a gap in some cases.</li>
 <li><strong>Price the neighbours.</strong> Typical 2026 single-family values were $625,000 in Rossland, $470,000 in Fruitvale, $417,000 in Warfield and $699,000 in Nelson (BC Assessment, Southern Interior 2026 Property Assessments Announced, January 2, 2026, read October 2026).</li>
 </ol>
@@ -79,7 +79,7 @@ ${censusTable("trail-castlegar")}
 <h3>Refinancing a Trail or Castlegar home</h3>
 <p>Many owners here bought older homes, so a refinance is often about repairs, a new roof or a suite. Most lenders cap a refinance at 80 percent of the home's value. If you're inside your term, the penalty can eat the savings, so the break-even math comes first. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
 <h3>Private mortgages in Trail and Castlegar</h3>
-<p>A private loan usually comes up in three cases. An older home needs more work than a bank will finance, a manufactured home sits on a rented pad, or income is too new to document. It's short, often a year or two, at a higher cost. The plan to move back to a regular lender matters as much as the rate. Any fee is in writing on BCFSA's Form 1A before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>A private loan usually comes up in three cases. An older home needs more work than a bank will finance, a manufactured home sits on a rented pad, or income is too new to document. It's short, often a year or two, at a higher cost. The plan to move back to a regular lender matters as much as the rate. Any fee is in writing before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 <h3>Building a suite or carriage house in Trail and Castlegar</h3>
 <p>Castlegar's accessory dwelling program doesn't require the owner to live on site, and the City cites rental income as a way to help carry a mortgage. In Trail, a secondary suite can be up to half the main building's floor area, and a carriage house up to the size of the main home. Suites can't be strata titled in Trail. A build on a lot you own is usually a refinance, or a construction mortgage paid out in stages. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explain both.</p>
 <h3>Commercial mortgages in Trail and Castlegar</h3>
@@ -93,7 +93,7 @@ ${censusTable("trail-castlegar")}
 <li><strong>I keep checking in.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and call about six months before renewal. The <a href="/mortgage-renewal-bc/">renewal guide</a> sets out the timeline.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some West Kootenay files, such as pad homes, new self-employed income or homes needing major repairs, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some West Kootenay files, such as pad homes, new self-employed income or homes needing major repairs, may need a B or private lender. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <p>Buyers here also look east and west. The <a href="/mortgage-broker-kelowna/">Kelowna page</a> covers the closest large Okanagan city, and the <a href="/mortgage-broker-penticton/">Penticton page</a> covers the South Okanagan.</p>
 

@@ -81,7 +81,7 @@ ${censusTable("quesnel")}
 <h3>Refinancing a Quesnel home</h3>
 <p>A refinance can clear high-interest debt, pay for repairs or add a suite. Most lenders cap it at 80 percent of the home's value. If your hours at a mill have been cut or paused, talk to me before you apply, because the lender reads your most recent pay. Sometimes it's better to wait until you're back to full shifts. The <a href="/refinance-mortgage-bc/">refinancing guide</a> explains the math, and the <a href="/refinance-to-pay-off-debt/">debt consolidation page</a> covers clearing debt.</p>
 <h3>Private mortgages in Quesnel</h3>
-<p>Private lending here tends to come up for a manufactured home on a pad, an acreage most lenders won't value fully, or a gap in income after a mill pause. It's a short loan at a higher cost, and the plan to move back to a regular lender matters most. Any fee is set out in writing on BCFSA's Form 1A before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>Private lending here tends to come up for a manufactured home on a pad, an acreage most lenders won't value fully, or a gap in income after a mill pause. It's a short loan at a higher cost, and the plan to move back to a regular lender matters most. Any fee is set out in writing before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 <h3>Building a suite or carriage house in Quesnel</h3>
 <p>Since June 25, 2024, Quesnel lets owners of serviced lots once limited to one home or a duplex add up to four units. Suites, carriage houses and secondary dwellings all count. A suite needs a building permit, fire-rated separation and linked smoke alarms, and it can't be strata titled. Building on a lot you own usually means a refinance, or a construction mortgage that pays out in stages. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explain both.</p>
 <h3>Self-employed mortgages in Quesnel</h3>
@@ -95,7 +95,7 @@ ${censusTable("quesnel")}
 <li><strong>I stay in touch.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and call you about six months before renewal. That way a change in your work does not catch you off guard.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Quesnel files, such as pad homes or very new income, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Quesnel files, such as pad homes or very new income, may need a B or private lender. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <h2>Test your numbers, and plan the next step</h2>
 <p>The <a href="/mortgage-calculators/">mortgage calculators</a> let you try your own numbers. The <a href="/mortgage-rates-bc/">BC rates hub</a> explains how a rate is set, without quoting one that goes stale.</p>

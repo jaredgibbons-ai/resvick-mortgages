@@ -63,7 +63,7 @@ ${censusTable("white-rock")}
 <li><strong>Checks back.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> I review your mortgage each year and reach out roughly six months before maturity, while comparing is still easy.</li>
 </ol>
 
-${callout("What you pay", "<p>Most White Rock files go to an A lender. There the lender pays me and you pay nothing for my work. If a file needs a B lender or a private lender, any fee to you must be shown on BCFSA's Form 1A before you agree to anything. You would see the cost first.</p>")}
+${callout("What you pay", "<p>Most White Rock files go to an A lender. There the lender pays me and you pay nothing for my work. If a file needs a B lender or a private lender, any fee to you must be shown in writing before you agree to anything. You would see the cost first.</p>")}
 
 <h2>Buying, renewing and refinancing in White Rock</h2>
 <p><strong>First-time buyers</strong> in White Rock often start with a condo. The transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan apply here as they do across BC. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> shows how they fit together, and the <a href="/mortgage-pre-approval-bc/">pre-approval page</a> explains what a real approval involves.</p>

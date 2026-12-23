@@ -59,7 +59,7 @@ ${short({
 <p>Ask for the paperwork early. A lender can usually tell you quickly whether it will look at the file, and that saves time.</p>
 
 <h2>Taxes and costs</h2>
-<p>Taxes may be different on First Nation land. Westbank First Nation says most properties on its land carry no PST, GST, property transfer tax or speculation tax (Westbank First Nation, Benefits to purchasing on leasehold land, August 21, 2019, read October 2026). That is one Nation's statement about its own land. Other Nations and other situations differ, and an Indian Act tax exemption for a member is its own topic. Ask a lawyer to confirm the costs for your exact property. Our <a href="/closing-costs-bc/">closing costs guide</a> lists the usual items on an ordinary purchase.</p>
+<p>Taxes may be different on First Nation land. Westbank First Nation says most properties on its land carry no PST, GST, property transfer tax or speculation tax (Westbank First Nation, Benefits to purchasing on leasehold land, August 21, 2019, read October 2026). That is one Nation's statement about its own land. Other Nations and other situations differ, and an Indian Act tax exemption for a member is its own topic. Ask a lawyer to confirm the costs for your exact property. My <a href="/closing-costs-bc/">closing costs guide</a> lists the usual items on an ordinary purchase.</p>
 
 ${callout("Start with your housing office", "<p>If you are a member, your First Nation's housing office knows its own process, its lots and its approvals. Talk to them early. Then bring the paperwork to me so the mortgage plan matches it.</p>")}
 
@@ -70,7 +70,7 @@ ${callout("Start with your housing office", "<p>If you are a member, your First 
 <li><strong>A plan with your team.</strong> I work with your lawyer and your housing office so each step happens in the right order.</li>
 <li><strong>Options in writing.</strong> You see the choices side by side before you commit.</li>
 </ol>
-<p>Where a mainstream lender takes the file, the lender pays me and you pay nothing for my work. Some files need a B lender or private lender. If a fee applies there, it appears in writing on BCFSA's Form 1A before you commit. See <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
+<p>Where a mainstream lender takes the file, the lender pays me and you pay nothing for my work. Some files need a B lender or private lender. If a fee applies there, it appears in writing before you commit. See <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
 
 ${cta({ title: "Buying or building on First Nation land?", text: "Book a 15-minute call. Share the Nation, the land and the paper you hold. You will leave knowing what to ask, who to talk to first, and which lender fits." })}
 `;

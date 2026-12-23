@@ -68,7 +68,7 @@ ${short({ answer: "Your base salary counts in full. Overtime, court time and eve
 <li><strong>The lender that fits.</strong> You get a written <a href="/lender-comparison-report/">Lender Comparison Report</a> showing which lenders count the most of your pay and which features fit a posting.</li>
 <li><strong>A clean submission</strong>, with your overtime history laid out and explained up front.</li>
 </ol>
-<p>On a file placed with an A lender, which most police files are, the lender pays me and you pay nothing for the service. Fees come up only on some B-lender and private files. In BC, they're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a file placed with an A lender, which most police files are, the lender pays me and you pay nothing for the service. Fees come up only on some B-lender and private files. In BC, they're disclosed in writing before you commit.</p>
 
 ${callout("Shift work across BC", "<p>Many of the same rules apply to camp, mill and rotation workers. If your partner works shifts too, the <a href=\"/mortgages-for-camp-mine-and-shift-workers/\">shift workers guide</a> covers their side of the file.</p>")}
 

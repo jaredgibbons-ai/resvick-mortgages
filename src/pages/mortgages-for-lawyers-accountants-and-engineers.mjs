@@ -73,7 +73,7 @@ ${short({ answer: "Salaried professionals are usually easy to approve. Partners,
 
 <h2>Buying office premises</h2>
 <p>Some professionals want to own the building they work in. A mortgage on a home and a mortgage on office premises are different. The lender looks at the property, the use and the strength of your practice. You usually need a larger down payment and more paperwork.</p>
-<p>Our <a href="/commercial-mortgages-bc/">commercial mortgages page</a> covers how these loans work. On a commercial file, you pay the broker's fee. I give you the fee in writing before you sign, so it is part of the cost you compare. This is unlike most home mortgages with a mainstream lender, where the lender pays the broker.</p>
+<p>My <a href="/commercial-mortgages-bc/">commercial mortgages page</a> covers how these loans work. On a commercial file, you pay the broker's fee. I give you the fee in writing before you sign, so it is part of the cost you compare. This is unlike most home mortgages with a mainstream lender, where the lender pays the broker.</p>
 
 <h2>A worked example</h2>
 <p>These figures are only an illustration. An associate lawyer earns a base salary of $100,000. Her bonus was $20,000 two years ago and $10,000 last year. A lender that uses the lower year counts $10,000 of bonus. A lender that averages counts $15,000. A lender that counts no bonus uses $100,000.</p>
@@ -91,7 +91,7 @@ ${short({ answer: "Salaried professionals are usually easy to approve. Partners,
 <li><strong>A documented pre-approval,</strong> with the lender chosen for its policy on your pay type.</li>
 <li><strong>A clean submission.</strong> Your documents are explained up front, so the underwriter has no surprises.</li>
 </ol>
-<p>On a standard home mortgage with an A lender, the lender pays the broker and you pay nothing. Fees apply only on some B-lender, private and commercial files, and they are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a standard home mortgage with an A lender, the lender pays the broker and you pay nothing. Fees apply only on some B-lender, private and commercial files, and they are disclosed in writing before you commit.</p>
 <p>I spent five years as an underwriter reading files like these. I know which documents a lender wants first and which ones raise questions.</p>
 
 <h2>Common traps</h2>

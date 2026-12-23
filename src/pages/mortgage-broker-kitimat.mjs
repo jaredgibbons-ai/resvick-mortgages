@@ -103,7 +103,7 @@ ${censusTable("kitimat")}
 <h3>Self-employed mortgages in Kitimat</h3>
 <p>Only 8.0 percent of Kitimat workers were self-employed in the 2021 Census. Many more are trades who invoice a contractor on a project instead of drawing a wage. To a lender, that's self-employed income, even if one customer pays all of it. Expect to show two years of tax returns. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
 <h3>Private mortgages in Kitimat</h3>
-<p>Almost eight in ten Kitimat homes are more than 40 years old. A private loan can come up when a house needs more work than a bank will finance, or when a contract is too new to show a history. It's short and costs more, so the plan to move back to a regular lender matters most. Any fee is set out in writing on BCFSA's Form 1A before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>Almost eight in ten Kitimat homes are more than 40 years old. A private loan can come up when a house needs more work than a bank will finance, or when a contract is too new to show a history. It's short and costs more, so the plan to move back to a regular lender matters most. Any fee is set out in writing before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 <h3>Adding a suite or a detached unit in Kitimat</h3>
 <p>The District says secondary suites are allowed in most residential zones, and many zones allow detached accessory dwellings too. A building permit is needed, and a fee applies to inspect and register a suite. Kitimat's deadline under the Province's small-scale housing rules was moved to December 31, 2030, so check the current zoning first. Building on a lot you own usually means a refinance or a construction mortgage paid out in stages. See the <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a>.</p>
 <h3>Refinancing a Kitimat home</h3>
@@ -117,7 +117,7 @@ ${censusTable("kitimat")}
 <li><strong>I keep an eye on it.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your Kitimat mortgage every year. I also call you about six months before renewal, in case a project wraps up or your work changes.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Kitimat files, such as pad homes or very new contract income, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Kitimat files, such as pad homes or very new contract income, may need a B or private lender. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <h2>Other resource towns</h2>
 <p>Another northern town where resource pay shapes the file is Prince George. The <a href="/mortgage-broker-prince-george/">Prince George page</a> covers it.</p>
@@ -125,7 +125,7 @@ ${callout("What a mortgage broker costs", "<p>When the deal goes through an A le
 <p>If a home near Kitimat sits on First Nation land, it is financed differently from other land. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. See <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a>.</p>
 
 
-<p>Many Kitimat buyers also look west. Our <a href="/mortgage-broker-prince-rupert/">Prince Rupert page</a> covers port wages, muskeg lots and the City's four-unit zoning.</p>
+<p>Many Kitimat buyers also look west. My <a href="/mortgage-broker-prince-rupert/">Prince Rupert page</a> covers port wages, muskeg lots and the City's four-unit zoning.</p>
 
 ${cityFacts("kitimat")}
 ${nearbyCallout("kitimat", callout)}

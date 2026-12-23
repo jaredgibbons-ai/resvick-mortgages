@@ -53,7 +53,7 @@ ${short({ answer: "Military pay is some of the cleanest income a lender sees. Ba
 </ul>
 
 <h2>Rates and the cost of the service</h2>
-<p>Your rate depends on your down payment, credit, property and lender. Military and pension income almost always lands with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files. They're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>Your rate depends on your down payment, credit, property and lender. Military and pension income almost always lands with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files. They're disclosed in writing before you commit.</p>
 <p>There's no government-backed military mortgage program in Canada, nothing like the US VA loan. A few lenders offer affinity packages for the defence community, so it's worth asking. The real edge is a lender that reads your income correctly, and a file timed to your posting.</p>
 
 ${callout("Serving clients anywhere in BC", "<p>Postings land people in Esquimalt, Comox, Chilliwack and everywhere in between. I work online and by phone from my Surrey office. The process is the same on Vancouver Island, in the Fraser Valley or in the Interior. It doesn't matter if you call from your current base or from a hotel on house-hunting leave.</p>")}

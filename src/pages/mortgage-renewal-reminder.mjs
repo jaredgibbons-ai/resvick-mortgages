@@ -41,7 +41,7 @@ ${short({ answer: "Tell me when your mortgage matures, and you'll get two emails
 
 <h2>How the reminder works</h2>
 <ol>
-<li><strong>You tell us your maturity month and year.</strong> You do not need the exact day. Month and year are enough, because the emails are scheduled from them.</li>
+<li><strong>You tell me your maturity month and year.</strong> You do not need the exact day. Month and year are enough, because the emails are scheduled from them.</li>
 <li><strong>Email one arrives about six months before maturity.</strong> At this point your options are widest. It explains what to gather and what you can start doing now.</li>
 <li><strong>Email two arrives about 120 days before maturity.</strong> This is the usual rate-hold window. It explains how to start comparing and when to ask for a hold.</li>
 <li><strong>You decide what happens next.</strong> The reminders are information, not a sales sequence. You can book a call, forward your letter or do nothing at all.</li>
@@ -63,7 +63,7 @@ ${callout("Not sure of your maturity date?", "<p>Look at your latest mortgage st
 export default {
   slug: "/mortgage-renewal-reminder/",
   h1: "Free mortgage renewal reminder: never get auto-renewed again",
-  lede: "Tell us your maturity month and year. You receive two emails, six months and 120 days out, when your options are widest. Free, no obligation, unsubscribe anytime.",
+  lede: "Give me your maturity month and year. You get two emails, six months and 120 days out, when your options are widest. Free, no obligation, unsubscribe anytime.",
   crumbs: [["Home", "/"], ["Mortgage renewal", "/mortgage-renewal-bc/"], ["Mortgage renewal reminder", "/mortgage-renewal-reminder/"]], nav: "/mortgage-renewal-bc/", forms: true, body,
   faqs: [
     { q: "Is the renewal reminder really free?", a: "Yes. It costs nothing, carries no obligation and does not require you to be a client. You receive two emails, six months and 120 days before your maturity date, and each has an unsubscribe link. I may invite you to book a call, but you decide whether to." },

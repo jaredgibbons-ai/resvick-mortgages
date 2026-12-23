@@ -49,13 +49,13 @@ ${censusTable("chilliwack")}
 <h2>Self-employed, refinance, construction and private mortgages in Chilliwack</h2>
 <p>Moves from the Lower Mainland, farmland and flood rules already shape Chilliwack files. These four services come up often on top of that.</p>
 <h3>Self-employed mortgages in Chilliwack</h3>
-<p>About 17.8 percent of Chilliwack workers were self-employed in the 2021 Census, a high share for a city this size. Many buyers here run a trade, a farm service or a small business. A lender reads two years of tax returns, after expenses, and averages a strong year with a slow one. When write-offs pull the number down, a handful of lenders offer other programs, priced higher. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> compares them.</p>
+<p>About 17.8 percent of Chilliwack workers were self-employed in the 2021 Census. Many buyers here run a trade, a farm service or a small business. A lender reads two years of tax returns, after expenses, and averages a strong year with a slow one. When write-offs pull the number down, a handful of lenders offer other programs, priced higher. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> compares them.</p>
 <h3>Refinancing a Chilliwack home</h3>
 <p>A refinance can fund a suite or coach house, clear debt or release equity for a bigger lot. Most lenders cap it at 80 percent of the home's value, and on an acreage many count only part of the land and give farm buildings little value. Inside a term, start with the penalty, then the rate. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
 <h3>Building a coach house or garden suite in Chilliwack</h3>
 <p>Chilliwack permits rental suites in single detached homes across the city, regardless of zone. Coach houses and garden suites go through a development permit first. Lots over 280 square metres inside the urban growth boundary can hold up to four units. Check the flood line before you design anything. That's usually a construction mortgage paid in draws, or a refinance for something smaller. The <a href="/construction-and-self-build-mortgages-bc/">construction guide</a> covers the draws, and the <a href="/secondary-suite-refinance/">suite refinance page</a> covers adding a unit.</p>
 <h3>Private mortgages in Chilliwack</h3>
-<p>Private lending here usually comes up in three cases. A manufactured home or leased cabin doesn't suit most lenders, an acreage appraises below the price, or a Lower Mainland sale hasn't closed yet. It's a bridge, not a home for the mortgage, so the exit matters most. BCFSA's Form 1A shows any fee up front. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
+<p>Private lending here usually comes up in three cases. A manufactured home or leased cabin doesn't suit most lenders, an acreage appraises below the price, or a Lower Mainland sale hasn't closed yet. It's a bridge, not a home for the mortgage, so the exit matters most. Any fee is shown to you in writing up front. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
 
 <h2>What I do for Chilliwack clients</h2>
 <ol>
@@ -65,7 +65,7 @@ ${censusTable("chilliwack")}
 <li><strong>Checks in later.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> adds a yearly review and a contact before your maturity date.</li>
 </ol>
 
-${callout("What you pay", "<p>Most Chilliwack files go to an A lender, where the lender pays me and you pay nothing for my work. Acreage and leasehold properties sometimes need a B or private lender. Any fee to you must be disclosed in writing on BCFSA's Form 1A before you commit.</p>")}
+${callout("What you pay", "<p>Most Chilliwack files go to an A lender, where the lender pays me and you pay nothing for my work. Acreage and leasehold properties sometimes need a B or private lender. Any fee to you must be disclosed in writing before you commit.</p>")}
 
 <h2>Buying, renewing and refinancing</h2>
 <p><strong>Buyers</strong> should start with the <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a>, even if this isn't your first home. It lists the steps in order. <strong>Self-employed owners</strong> will find the routes in the <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a>, which matters for farm and trades income.</p>

@@ -111,7 +111,7 @@ ${short({ answer: "Lenders usually average two years of your net commission inco
 </ul>
 
 <h2>What the service costs</h2>
-<p>Most agents with clean returns land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit. Read the full explainer on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> if you want the detail.</p>
+<p>Most agents with clean returns land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees only come up on certain B-lender, private and commercial files. They are disclosed in writing before you commit. Read the full explainer on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> if you want the detail.</p>
 
 ${callout("One request before the call", "<p>Pull your last two tax returns, your last two Notices of Assessment and your latest CRA balance. With those, I can tell you in one conversation how a lender is likely to read your commission income.</p>")}
 

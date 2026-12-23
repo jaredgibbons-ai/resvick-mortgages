@@ -48,7 +48,7 @@ ${censusTable("langford")}
 <p>If you are looking at a larger lot, read the <a href="/farm-and-alr-mortgages-bc/">farm and ALR mortgage page</a>. Name the property type to me before you write an offer, so the financing condition you ask for is realistic.</p>
 
 <h2>Self-employed, construction, refinance and private mortgages in Langford</h2>
-<p>New builds, stratas and suites make up most Westshore files. These four services come up next.</p>
+<p>New builds, stratas and suites make up most Westshore files. These four services come up most after that.</p>
 <h3>Self-employed mortgages in Langford</h3>
 <p>About 13.1 percent of Langford workers were self-employed in the 2021 Census. A lender reads your last two years of tax returns, after expenses, not your invoices. If write-offs have pulled your declared income down, a few lenders offer other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them, and the <a href="/mortgage-for-contractors/">contractor page</a> covers trades.</p>
 <h3>Building a garden or carriage suite in Langford</h3>
@@ -56,7 +56,7 @@ ${censusTable("langford")}
 <h3>Refinancing a Langford home</h3>
 <p>If you've built up equity, a refinance can fund a suite, clear debt or help with a move up. Most lenders cap it at 80 percent of the home's value. If you're mid-term, the penalty comes first in the math. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
 <h3>Private mortgages in Langford</h3>
-<p>Private lending on the Westshore usually comes up in three cases. A presale completes before the old home sells, a rural lot sits in a neighbouring district, or income is too new to document. It's short and costs more, and it needs a plan back to a regular lender. Any fee is set out in writing on BCFSA's Form 1A before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>Private lending on the Westshore usually comes up in three cases. A presale completes before the old home sells, a rural lot sits in a neighbouring district, or income is too new to document. It's short and costs more, and it needs a plan back to a regular lender. Any fee is set out in writing before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 
 <h2>How I help Westshore clients</h2>
 <ol>
@@ -66,7 +66,7 @@ ${censusTable("langford")}
 <li><strong>Keeps going after the keys.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> I review the mortgage every year and reach out before the term ends.</li>
 </ol>
 
-${callout("What a broker costs here", "<p>Most Westshore purchases and renewals are placed with an A lender. In that case the lender pays me, and your cost for my service is zero. A few files, such as unusual income or a rural property, may need a B lender or a private lender. When that happens, BCFSA's Form 1A puts any fee in writing before you commit.</p>")}
+${callout("What a broker costs here", "<p>Most Westshore purchases and renewals are placed with an A lender. In that case the lender pays me, and your cost for my service is zero. A few files, such as unusual income or a rural property, may need a B lender or a private lender. When that happens, you see any fee in writing before you commit.</p>")}
 
 <h2>Buying, renewing and refinancing on the Westshore</h2>
 <p><strong>First-time buyers</strong> can combine the provincial transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan, if each applies. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> shows the order.</p>

@@ -3,7 +3,7 @@ import { TOOLS } from "../lib/tools.mjs";
 import { cta, callout } from "../lib/site.mjs";
 
 const body = `
-${short({ answer: "Put in your balance, your lender's renewal offer and one other rate. You'll see the monthly payment, the interest over the term and the balance you carry out of it, for staying, switching and refinancing, side by side.", who: "BC homeowners with a renewal letter in hand, or a maturity date in the next six months.", next: "Fill in the calculator below. It takes about two minutes, and you don't need an email address." })}
+${short({ answer: "Put in your balance, your lender's renewal offer and one other rate. You'll see the monthly payment, the interest over the term and the balance left at the end, for staying, switching and refinancing, side by side.", who: "BC homeowners with a renewal letter in hand, or a maturity date in the next six months.", next: "Fill in the calculator below. It takes about two minutes, and you don't need an email address." })}
 <h2>Compare your renewal options</h2>
 <p>Your renewal letter gives you one offer. This calculator lets you test it against the others you could take. Put in the rate your lender offered, a rate from another lender and, if you're thinking about it, a refinance rate. Then read the three results side by side.</p>
 <div class="tools">${TOOLS.renewal()}</div>
@@ -27,7 +27,7 @@ ${short({ answer: "Put in your balance, your lender's renewal offer and one othe
 <h3>Monthly payment</h3>
 <p>This is the payment at each rate, over the amortization you have left. If you entered your current rate, the next row shows how much more or less you'd pay each month. Many people renewing now see their payment rise, because they signed when rates were much lower.</p>
 <h3>Interest over the term</h3>
-<p>This is the number to compare. It's the interest you'd pay during the term, before you renew again. A small gap in rate becomes a real gap in dollars over five years.</p>
+<p>Start with this number. It's the interest you'd pay during the term, before you renew again. A small gap in rate becomes a real gap in dollars over five years.</p>
 <h3>Costs you pay</h3>
 <p>These are the costs you typed in for each option. Interest plus costs is the fair way to compare a switch or a refinance against staying put.</p>
 <h3>Balance at end of term</h3>
@@ -56,12 +56,12 @@ ${callout("Why a switch at maturity is usually cheap", "<p>Your term has ended, 
 <li><strong>The fine print.</strong> Two mortgages at the same rate can have very different penalties, prepayment limits and portability. Those matter if you might sell or refinance during the term.</li>
 <li><strong>Whether you qualify.</strong> A switch needs a new approval. The new lender checks your credit, income and property. If any of those have changed, tell me early.</li>
 <li><strong>A changing balance.</strong> The calculator keeps the balance the same for every option. Borrowing more turns a switch into a refinance, with different rules and costs. The <a href="/refinance-mortgage-bc/">refinancing guide</a> explains them.</li>
-<li><strong>Collateral charges.</strong> Some mortgages, often from credit unions and some banks, are registered in a way that makes switching cost more. Your renewal letter or your lawyer can tell you which kind you have.</li>
+<li><strong>Collateral charges.</strong> Some mortgages, often at credit unions and some banks, are registered in a way that makes switching cost more. Your mortgage documents or your lender can tell you which kind you have.</li>
 </ul>
 <p>The full picture is on the <a href="/mortgage-renewal-bc/">mortgage renewal guide</a> and the page on <a href="/switch-mortgage-lenders-at-renewal/">switching lenders at renewal</a>. If your letter has arrived and you're not sure what it says, read my <a href="/mortgage-renewal-letter-explained/">renewal letter explainer</a>.</p>
-<p>What does my help cost? On a renewal or switch with a mainstream lender, the lender pays me and you pay nothing. If your file needs a B lender or a private lender, any fee is shown to you in writing first, on BCFSA's Form 1A, before you sign anything.</p>
+<p>What does my help cost? On a renewal or switch with a mainstream lender, the lender pays me and you pay nothing. If your file needs a B lender or a private lender, any fee is shown to you in writing before you sign anything.</p>
 
-${cta({ title: "Want real rates in the calculator?", text: "Book a 15-minute call. Send me your renewal letter, and I'll come back with written offers from other lenders you can put straight into the boxes above." })}
+${cta({ title: "Want real rates in the calculator?", text: "Book a 15-minute call. Send me your renewal letter, and I'll come back with rates from other lenders that you can put straight into the boxes above." })}
 
 <p>The full set of tools, including payment, affordability and penalty calculators, is on the <a href="/mortgage-calculators/">mortgage calculators</a> page.</p>
 `;

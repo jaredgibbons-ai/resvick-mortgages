@@ -76,7 +76,7 @@ ${censusTable("whistler")}
 <h2>Rules that do not apply in Whistler</h2>
 <p>Buyers from outside Canada sometimes ask what is different here. Three rules often come up. Each one has a regional exception, so check the address.</p>
 <ul>
-<li><strong>The federal ban.</strong> The Prohibition on the Purchase of Residential Property by Non-Canadians covers property inside a census metropolitan area or census agglomeration. Property outside both is not covered (Prohibition on the Purchase of Residential Property by Non-Canadians Regulations, section 3(1), Justice Laws, read October 2026). Whistler sits outside both (BC Real Estate Association, foreign buyer ban article, January 19, 2026, read October 2026). CMHC offers an address lookup. Under current law the ban ends on January 1, 2027 (CMHC, Prohibition Act page, read October 2026). The November 2026 federal budget proposes extending it to 2029 for existing homes and exempting new homes, which still needs legislation.</li>
+<li><strong>The federal ban.</strong> The Prohibition on the Purchase of Residential Property by Non-Canadians covers property inside a census metropolitan area or census agglomeration. Property outside both is not covered (Prohibition on the Purchase of Residential Property by Non-Canadians Regulations, section 3(1), Justice Laws, read October 2026). Whistler sits outside both (BC Real Estate Association, foreign buyer ban article, January 19, 2026, read October 2026). CMHC offers an address lookup. The ban runs to January 1, 2029, after Parliament extended it in December 2026 (Bill C-42, Statutes of Canada 2026, chapter 31). An exemption for newly built homes has been proposed but is not in force. My <a href="/foreign-buyers-bc/">foreign buyers page</a> has the details.</li>
 <li><strong>The additional property transfer tax.</strong> The province lists five areas where it applies. Whistler is not among them (Province of British Columbia, B.C. areas for the additional property transfer tax, updated June 20, 2025, read October 2026).</li>
 <li><strong>The speculation and vacancy tax.</strong> Whistler is not on the province's list of taxable areas (Province of British Columbia, taxable areas, updated December 8, 2025, read October 2026).</li>
 </ul>
@@ -100,7 +100,7 @@ ${censusTable("whistler")}
 <h3>Refinancing a Whistler home</h3>
 <p>A refinance can fund a suite, pay down debt or release equity toward a move to an unrestricted home. Most lenders cap it at 80 percent of the home's value. On a WHA home, the resale cap limits that value, so the room to borrow is smaller. If you're mid-term, the penalty comes first in the math. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
 <h3>Private mortgages in Whistler</h3>
-<p>Private lending here tends to come up for a buyer closing before a sale elsewhere completes, a Phase 2 unit with few lenders, or resort income too new to document. It's a short loan at a higher cost, and it needs a plan back to a regular lender. Any fee is shown in writing on BCFSA's Form 1A before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>Private lending here tends to come up for a buyer closing before a sale elsewhere completes, a Phase 2 unit with few lenders, or resort income too new to document. It's a short loan at a higher cost, and it needs a plan back to a regular lender. Any fee is shown in writing before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 
 <h2>What I do for Whistler clients</h2>
 <ol>
@@ -110,7 +110,7 @@ ${censusTable("whistler")}
 <li><strong>Stays in touch.</strong> Through <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage every year and call before it matures.</li>
 </ol>
 
-${callout("Who pays for what", "<p>When a Whistler file suits an A lender, that lender pays me and my help costs you nothing. Some Phase 2 or contract-income files need a B or private lender. In that case BC rules require any fee to you to appear in writing on BCFSA Form 1A before you agree to it.</p>")}
+${callout("Who pays for what", "<p>When a Whistler file suits an A lender, that lender pays me and my help costs you nothing. Some Phase 2 or contract-income files need a B or private lender. In that case BC rules require any fee to you to appear in writing before you agree to it.</p>")}
 
 <h2>Buying, renewing and refinancing</h2>
 <p>Renewals deserve early planning, especially if you own a second property. The <a href="/mortgage-renewal-bc/">renewal guide</a> sets out a timeline. You can test your numbers with the <a href="/mortgage-calculators/">mortgage calculators</a>. To see how a rate is set, read the <a href="/mortgage-rates-bc/">BC mortgage rates hub</a>.</p>

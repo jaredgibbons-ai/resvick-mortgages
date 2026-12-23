@@ -69,7 +69,7 @@ ${cta({ title: "Estimate your room, then talk it through", text: "Run the equity
 <p>None of these is a reason to avoid a HELOC. They're reasons to size it on purpose, use it for something with an exit, and know what the contract lets the lender do.</p>
 
 <h2>What it costs you to arrange one</h2>
-<p>On a line placed with a prime lender, the lender pays the broker. You pay nothing for the arrangement. Broker fees come up only on some B-lender, private and commercial files. When they do, BC rules require written disclosure on a Form 1A before you commit.</p>
+<p>On a line placed with a prime lender, the lender pays the broker. You pay nothing for the arrangement. Broker fees come up only on some B-lender, private and commercial files. When they do, BC rules require written disclosure before you commit.</p>
 <p>Appraisal, registration and discharge costs come from the lender's fee schedule, not the broker's, and they vary by lender. If a HELOC is part of a bigger plan, I can show you the full cost of each route side by side. Or <a href="/contact/">contact me</a> with a question first.</p>
 
 ${callout("A reserve is not a budget", "<p>The best use of a HELOC is often as a reserve you rarely touch. It's there for a real need, drawn and repaid on a schedule you set. The worst use is topping up monthly spending. Decide which one yours is before the lender hands you the limit.</p>")}

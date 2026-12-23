@@ -82,13 +82,13 @@ ${censusTable("keremeos")}
 <h2>Reverse, self-employed, private and construction mortgages in Keremeos</h2>
 <p>Most Keremeos buyers are retirees, farm families and orchard and vineyard workers. These four services fit those files.</p>
 <h3>Reverse mortgages in Keremeos</h3>
-<p>Retirees are one of the biggest groups buying in the Lower Similkameen. If you're 55 or over and own your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when the home is sold. Interest builds up over time, so it isn't right for everyone. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<p>Retirees are one of the biggest groups buying in the Lower Similkameen. If you're 55 or over and own your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when you sell, move out or pass away. Interest builds up over time, so it isn't right for everyone. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
 <h3>Self-employed mortgages in Keremeos</h3>
 <p>About 16.8 percent of Keremeos workers were self-employed in the 2021 Census, or 90 of 535. Orchard, vineyard and farm work is common here. A lender reads two years of tax returns, after expenses, and averages the season across the year. Farm income on land you also live on can narrow the lender list. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a> explain both.</p>
 <h3>Private mortgages in Keremeos</h3>
-<p>In a small market, appraisals can be harder to support, and orchard land narrows the lender list further. Private lending can fill that gap for a year or two at a higher cost, with a plan back to a regular lender. No fee is charged unless it's first on a signed BCFSA Form 1A. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
+<p>In a small market, appraisals can be harder to support, and orchard land narrows the lender list further. Private lending can fill that gap for a year or two at a higher cost, with a plan back to a regular lender. You won't pay a fee you haven't first seen in writing. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
 <h3>Adding a suite or carriage house in Keremeos</h3>
-<p>In 2024 the Village moved to bring its bylaws in line with the Province's small-scale housing rules. Its zoning allows secondary suites and carriage houses on some lots, but only one of the two on those parcels. Check the lot with the Village first. Building on land you own usually means a construction mortgage paid out in stages, or a refinance. My <a href="/construction-and-self-build-mortgages-bc/">construction mortgage guide</a> shows how the stages work.</p>
+<p>In 2024 the Village moved to bring its bylaws in line with the Province's small-scale housing rules. Its zoning allows secondary suites and carriage houses on some lots, but one or the other, not both. Check the lot with the Village first. Building on land you own usually means a construction mortgage paid out in stages, or a refinance. My <a href="/construction-and-self-build-mortgages-bc/">construction mortgage guide</a> shows how the stages work.</p>
 
 <h2>How I work with Keremeos clients</h2>
 <ol>
@@ -98,12 +98,12 @@ ${censusTable("keremeos")}
 <li><strong>I keep watching after it funds.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means a yearly review of your Keremeos mortgage and a call from me about six months before it renews. The <a href="/mortgage-renewal-bc/">renewal guide</a> explains why that timing matters.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Keremeos files, such as pad homes, new farm income or working orchards, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Keremeos files, such as pad homes, new farm income or working orchards, may need a B or private lender. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <p>If a home in the Similkameen sits on First Nation land or leased land, it is a different kind of file. I arrange mortgages on reserve land, leased land and First Nation land through a lender that works on it. See <a href="/first-nations-land-mortgages-bc/">First Nations land mortgages</a> and <a href="/leasehold-mortgages-bc/">leasehold mortgages</a>.</p>
 
 
-<p>The next towns south and east are Oliver and Osoyoos. Our <a href="/mortgage-broker-osoyoos-oliver/">Osoyoos and Oliver page</a> compares their zoning, rentals and leasehold homes.</p>
+<p>The next towns south and east are Oliver and Osoyoos. My <a href="/mortgage-broker-osoyoos-oliver/">Osoyoos and Oliver page</a> compares their zoning, rentals and leasehold homes.</p>
 
 ${cityFacts("keremeos")}
 ${nearbyCallout("keremeos", callout)}

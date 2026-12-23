@@ -42,7 +42,7 @@ ${short({
 <h2>If the Bank raises the rate a quarter point</h2>
 <p>A quarter-point increase would take the policy rate to 3.00 percent. If the banks move prime by the same amount, as they have recently, prime would go from 4.95 to 5.20 percent.</p>
 <ul>
-<li><strong>Adjustable-rate mortgage.</strong> Your payment rises at the next payment after your lender reprices. On a $500,000 balance with 22 years left, a quarter point adds roughly $65 to $70 a month. That's an example from this site's payment engine. Your lender's notice is what counts. The <a href="/variable-rate-mortgage/">variable rate guide</a> explains how repricing works.</li>
+<li><strong>Adjustable-rate mortgage.</strong> Your payment rises at the next payment after your lender reprices. On a $500,000 balance with 22 years left, a quarter point adds roughly $65 to $70 a month. That's an example from my payment calculator. Your lender's notice is what counts. The <a href="/variable-rate-mortgage/">variable rate guide</a> explains how repricing works.</li>
 <li><strong>Variable with a fixed payment.</strong> Your payment stays the same, but more of it goes to interest. A third increase since October would bring some borrowers closer to their trigger rate.</li>
 <li><strong>Fixed-rate mortgage.</strong> Nothing changes until your term ends.</li>
 <li><strong>HELOC.</strong> Most are priced at prime plus a margin, so the rate on your balance rises the day prime does.</li>

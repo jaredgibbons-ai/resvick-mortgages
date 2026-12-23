@@ -54,7 +54,7 @@ ${censusTable("west-kelowna")}
 <h3>Refinancing a West Kelowna home</h3>
 <p>A refinance can fund a suite, a renovation or debt repayment. Most lenders lend up to 80 percent of value on a refinance. On Westbank First Nation leased land, fewer lenders refinance, and the length of the lease matters. Your current lender's penalty is the first cost to know. The <a href="/refinance-mortgage-bc/">refinancing guide</a> and the <a href="/leasehold-mortgages-bc/">leasehold mortgage page</a> explain both.</p>
 <h3>Private mortgages in West Kelowna</h3>
-<p>Private lending here usually comes up in three cases. A hillside or acreage property is hard to value, a buyer closes before a sale completes, or income is too new to document. Think of it as a year or two at a higher rate while the file gets fixed. No fee is charged unless it's first on a signed BCFSA Form 1A. For how the exit works, see <a href="/private-mortgage-lending-bc/">private mortgage lending in BC</a>.</p>
+<p>Private lending here usually comes up in three cases. A hillside or acreage property is hard to value, a buyer closes before a sale completes, or income is too new to document. Think of it as a year or two at a higher rate while the file gets fixed. You won't pay a fee you haven't first seen in writing. For how the exit works, see <a href="/private-mortgage-lending-bc/">private mortgage lending in BC</a>.</p>
 
 <h2>What I do for Westside clients</h2>
 <ol>
@@ -64,7 +64,7 @@ ${censusTable("west-kelowna")}
 <li><strong>Follows up each year.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> adds a yearly review and a call roughly six months before your term ends.</li>
 </ol>
 
-${callout("Who pays for the broker", "<p>On most West Kelowna files, the lender pays me and the service costs you nothing. Leasehold, acreage and unusual-income files sometimes call for a B or private lender. If one does, any fee to you must be shown in writing on BCFSA's Form 1A before you commit.</p>")}
+${callout("Who pays for the broker", "<p>On most West Kelowna files, the lender pays me and the service costs you nothing. Leasehold, acreage and unusual-income files sometimes call for a B or private lender. If one does, any fee to you must be shown in writing before you commit.</p>")}
 
 <h2>Buying, renewing and refinancing in West Kelowna</h2>
 <p><strong>First-time buyers</strong> can use BC and federal programs. These include the First Home Savings Account, the Home Buyers' Plan and the property transfer tax exemption. Leased land can change the tax side, so check with your lawyer. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> explains how the programs fit together.</p>

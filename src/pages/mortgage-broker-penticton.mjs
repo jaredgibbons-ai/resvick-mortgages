@@ -45,13 +45,13 @@ ${censusTable("penticton")}
 <h2>Reverse, construction, self-employed and private mortgages in Penticton</h2>
 <p>Retirees, downsizers and second-home buyers make up much of the Penticton market. These four services come up most often.</p>
 <h3>Reverse mortgages in Penticton</h3>
-<p>Many people move to Penticton to retire. If you're 55 or over and want to stay in your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> lets you borrow against it with no regular payments, repaid when the home is sold. Interest builds up, so it suits some retirees and not others. I work through HomeEquity Bank. The <a href="/reverse-mortgage-calculator-bc/">calculator</a> gives a ballpark before we talk.</p>
+<p>Many people move to Penticton to retire. If you're 55 or over and want to stay in your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> lets you borrow against it with no regular payments. The loan is repaid when you sell, move out or pass away. Interest builds up, so it suits some retirees and not others. I work through HomeEquity Bank. The <a href="/reverse-mortgage-calculator-bc/">calculator</a> gives a ballpark before we talk.</p>
 <h3>Building a carriage house in Penticton</h3>
 <p>Penticton has allowed suites and carriage homes in most residential zones since 2010, with permits. Its 2025 carriage house rules allow them in the R4-L and R4-S zones and in the rural FG, A and RC zones. A construction loan releases funds in stages. For one suite, a refinance is often simpler. <a href="/construction-and-self-build-mortgages-bc/">How construction draws work</a> and <a href="/secondary-suite-refinance/">borrowing to add a suite</a> each have their own page.</p>
 <h3>Self-employed mortgages in Penticton</h3>
 <p>About 17.5 percent of Penticton workers were self-employed in the 2021 Census, and construction was one of the top three industries. A lender reads two years of tax returns, after expenses. Seasonal tourism and farm income gets averaged across the year. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
 <h3>Private mortgages in Penticton</h3>
-<p>Private lending here usually comes up in three cases. The home is in a manufactured home park, an orchard property isn't valued fully, or a purchase closes before a sale elsewhere. Think of it as a year or two at a higher rate while the file gets fixed. BCFSA's Form 1A shows any fee up front. For how the exit works, see <a href="/private-mortgage-lending-bc/">private mortgage lending in BC</a>.</p>
+<p>Private lending here usually comes up in three cases. The home is in a manufactured home park, an orchard property isn't valued fully, or a purchase closes before a sale elsewhere. Think of it as a year or two at a higher rate while the file gets fixed. Any fee is shown to you in writing up front. For how the exit works, see <a href="/private-mortgage-lending-bc/">private mortgage lending in BC</a>.</p>
 
 <h2>How I work with South Okanagan clients</h2>
 <ol>
@@ -61,7 +61,7 @@ ${censusTable("penticton")}
 <li><strong>I look in again later.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and contact you about six months before it matures.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>For most Penticton purchases and renewals, an A lender pays me and your cost is zero. Rural, rental-income and retirement-income files can sometimes need a B or private lender. Any fee that applies to you has to be shown in writing, on BCFSA's Form 1A, before you agree to it.</p>")}
+${callout("What a mortgage broker costs", "<p>For most Penticton purchases and renewals, an A lender pays me and your cost is zero. Rural, rental-income and retirement-income files can sometimes need a B or private lender. Any fee that applies to you has to be shown in writing before you agree to it.</p>")}
 
 <h2>Buying, renewing and refinancing in the South Okanagan</h2>
 <p><strong>First-time buyers</strong> can use the same BC and federal programs as anyone else. These include the property transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> shows the order to use them in.</p>

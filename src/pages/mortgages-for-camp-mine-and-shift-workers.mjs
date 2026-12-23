@@ -126,7 +126,7 @@ ${short({ answer: "Lenders usually count your base wage first. Overtime, premium
 <li><strong>Signing that fits your rotation.</strong> Dates, documents and e-signature are planned before you fly out.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some files with very new or irregular income may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some files with very new or irregular income may need a B or private lender. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <p class="more-links"><strong>Where I help camp, mine and shift workers.</strong> I serve buyers online from my Surrey office in <a href="/mortgage-broker-prince-george/">Prince George</a>, <a href="/mortgage-broker-kitimat/">Kitimat</a>, <a href="/mortgage-broker-terrace/">Terrace</a>, <a href="/mortgage-broker-quesnel/">Quesnel</a>, <a href="/mortgage-broker-princeton/">Princeton</a> and <a href="/mortgage-broker-kamloops/">Kamloops</a>. Related pages: <a href="/mortgages-for-truckers-and-owner-operators/">truckers and owner-operators</a>, <a href="/mortgage-for-contractors/">contractors and trades</a> and <a href="/mortgages-for-nurses-and-healthcare-workers/">nurses and healthcare workers</a>.</p>
 

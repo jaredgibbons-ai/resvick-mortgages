@@ -63,7 +63,7 @@ ${censusTable("revelstoke")}
 <h3>Self-employed mortgages in Revelstoke</h3>
 <p>About 14.9 percent of Revelstoke workers were self-employed in the 2021 Census, or 745 people. Construction alone employed about 480. Small-business owners make up a large part of the workforce. A lender usually reads two years of tax returns, after expenses, and averages a big winter with a slow spring. If write-offs have cut your declared income, a few lenders offer other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them, and trades can start with the <a href="/mortgage-for-contractors/">contractor page</a>.</p>
 <h3>Private mortgages in Revelstoke</h3>
-<p>A private loan here usually comes up for seasonal income too new to document, a rural property most lenders won't take, or a buyer closing before a sale elsewhere completes. It runs a year or two and costs more, and it needs a plan back to a regular lender. Any fee is shown in writing on BCFSA's Form 1A before you commit. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>A private loan here usually comes up for seasonal income too new to document, a rural property most lenders won't take, or a buyer closing before a sale elsewhere completes. It runs a year or two and costs more, and it needs a plan back to a regular lender. Any fee is shown in writing before you commit. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 <h3>Building a carriage house or garden suite in Revelstoke</h3>
 <p>An R1 lot in Revelstoke can hold up to four units, and since 2025 carriage and garden suites may be taller than the main home. Garden and carriage suites can't be used for short-term rentals. Building on a lot you own usually means a refinance, or a construction mortgage that pays out in stages. Confirm the current zoning with the City before you plan, and check flood and avalanche mapping for the lot. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws.</p>
 <h3>Commercial mortgages in Revelstoke</h3>
@@ -77,7 +77,7 @@ ${censusTable("revelstoke")}
 <li><strong>I check in every year.</strong> Through <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your Revelstoke mortgage each year and call about six months before renewal. The <a href="/mortgage-renewal-bc/">renewal guide</a> shows why starting early gives you more choices.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Revelstoke files may need a B or private lender. Examples are a resale-capped home, new self-employed income or a unit with rental income. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some Revelstoke files may need a B or private lender. Examples are a resale-capped home, new self-employed income or a unit with rental income. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <p>Buyers here also compare other towns. The <a href="/mortgage-broker-kamloops/">Kamloops page</a> and the <a href="/mortgage-broker-kelowna/">Kelowna page</a> cover the two nearest large cities. The <a href="/mortgage-broker-whistler/">Whistler page</a> covers another resort market.</p>
 

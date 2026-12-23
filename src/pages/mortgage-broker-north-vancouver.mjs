@@ -23,7 +23,7 @@ ${ratesStrip()}
 <p>I work with buyers in all three. I check which rules apply before you write an offer, not after.</p>
 
 <h2>Incomes in the two North Vancouvers</h2>
-<p>The City and the District of North Vancouver are counted separately in the 2021 Census. The District had the highest median household income of any area on this site at $123,000 for 2020, and 22.2 percent of its workers were self-employed. The City's median was $86,000, with 17.4 percent self-employed. Professional services led in both, followed by health care and retail. (Statistics Canada, 2021 Census Profile, read October 2026). A high household income can still fall short of what a North Shore detached home costs. Lenders also look at your down payment source and your debts. I check the numbers with you before you make an offer.</p>
+<p>The City and the District of North Vancouver are counted separately in the 2021 Census. The District had the highest median household income of any area I cover at $123,000 for 2020, and 22.2 percent of its workers were self-employed. The City's median was $86,000, with 17.4 percent self-employed. Professional services led in both, followed by health care and retail. (Statistics Canada, 2021 Census Profile, read October 2026). A high household income can still fall short of what a North Shore detached home costs. Lenders also look at your down payment source and your debts. I check the numbers with you before you make an offer.</p>
 ${censusTable("north-vancouver")}
 
 <h2>When the price is above the insured limit</h2>
@@ -58,13 +58,13 @@ ${censusTable("north-vancouver")}
 <h2>Self-employed, construction, refinance and private mortgages in North Vancouver</h2>
 <p>North Vancouver is two municipalities with different rules, and many purchases sit above the insured limit. These four services come up often.</p>
 <h3>Self-employed mortgages in North Vancouver</h3>
-<p>The District had the highest median household income of any area on this site in the 2021 Census, and 22.2 percent of its workers were self-employed. In the City it was 17.4 percent. Incorporated professionals, consultants and trades are read through two years of tax returns, and some lenders also read the company's statements. Big deductions save tax but cut what lenders count. Some work around that, at a premium. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> compares them.</p>
+<p>The District had the highest median household income of any area I cover in the 2021 Census, and 22.2 percent of its workers were self-employed. In the City it was 17.4 percent. Incorporated professionals, consultants and trades are read through two years of tax returns, and some lenders also read the company's statements. Big deductions save tax but cut the income lenders count. Some lenders work around that, at a higher cost. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> compares them.</p>
 <h3>Building a coach house in North Vancouver</h3>
-<p>Both the City and the District let a coach house share a lot with a suite. In the City, the owner must live on the property, and a coach house needs a development permit and a building permit and can't be stratified. Money for a build comes in draws tied to progress on site. See <a href="/construction-and-self-build-mortgages-bc/">construction and self-build mortgages</a> for a build, or the <a href="/secondary-suite-refinance/">secondary suite refinance</a> for one unit.</p>
+<p>Both the City and the District let a coach house share a lot with a suite. In the City, the owner must live on the property. A coach house there needs both a development permit and a building permit, and it can't be stratified. Money for a build comes in draws tied to progress on site. See <a href="/construction-and-self-build-mortgages-bc/">construction and self-build mortgages</a> for a build, or the <a href="/secondary-suite-refinance/">secondary suite refinance</a> for one unit.</p>
 <h3>Refinancing a North Vancouver home</h3>
 <p>A refinance can fund a coach house, clear debt or release equity for a move. Lenders usually stop at 80 percent of the home's value. If you're mid-term, the penalty comes first in the math, and on a large balance it can be big. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
 <h3>Private mortgages in North Vancouver</h3>
-<p>Private lending on the North Shore usually comes up in three cases. A buyer closes before a sale completes, a tax bill or debts need clearing while credit recovers, or business income is too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. Any fee is disclosed on BCFSA's Form 1A first. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
+<p>Private lending on the North Shore usually comes up in three cases. A buyer closes before a sale completes, a tax bill or debts need clearing while credit recovers, or business income is too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. Any fee is disclosed to you in writing first. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
 
 <h2>What I do for North Shore clients</h2>
 <ol>
@@ -74,7 +74,7 @@ ${censusTable("north-vancouver")}
 <li><strong>Keeps in touch.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> adds a yearly review and a call roughly six months before maturity.</li>
 </ol>
 
-${callout("What you pay", "<p>Most North Shore files go to an A lender, where the lender pays me and you pay nothing for my work. A self-employed file that needs an alternative lender is the usual exception. Any fee to you must be shown in writing on BCFSA's Form 1A before you commit.</p>")}
+${callout("What you pay", "<p>Most North Shore files go to an A lender, where the lender pays me and you pay nothing for my work. A self-employed file that needs an alternative lender is the usual exception. Any fee to you must be shown in writing before you commit.</p>")}
 
 <h2>Buying, renewing and refinancing on the North Shore</h2>
 <p><strong>First-time buyers</strong> can stack the federal and provincial programs, including the First Home Savings Account and the property transfer tax exemption. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> explains the order. The <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a> gives the exact figure at any price.</p>

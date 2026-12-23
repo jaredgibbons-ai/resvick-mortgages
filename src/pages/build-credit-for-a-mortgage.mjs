@@ -53,7 +53,7 @@ ${callout("Take the readiness quiz", "<p>The <a href=\"/mortgage-calculators/#qu
 
 <h2>When you cannot wait two years</h2>
 <p>Sometimes the timeline doesn't fit life. A lease may be ending, your family may be growing, or there may be a market reason to buy now. In that case the B tier can hold a home while the credit finishes building. It costs a higher rate and a lender fee, for a short term. The plan is a switch to an A lender at renewal.</p>
-<p>The page on <a href="/bad-credit-mortgage-bc/">bad credit mortgages</a> explains what each credit range allows. It also shows where the B and private lines fall. On an A-lender mortgage the lender pays the broker and you pay nothing. On B or private files, any fee is disclosed in writing under BCFSA Form 1A before you commit.</p>
+<p>The page on <a href="/bad-credit-mortgage-bc/">bad credit mortgages</a> explains what each credit range allows. It also shows where the B and private lines fall. On an A-lender mortgage the lender pays the broker and you pay nothing. On B or private files, any fee is disclosed in writing before you commit.</p>
 <p>Whichever route fits, the first step is a look at your report together. <a href="/contact/">Book a 15-minute call</a> and I'll tell you how far you are from mortgage-ready. I'll also tell you what to do in which order.</p>
 
 <p>Paying a student loan on time helps your credit, but the payment still counts against your approval. <a href="/student-loans-and-your-mortgage/">Student loans and your mortgage</a> explains both sides.</p>
@@ -72,6 +72,6 @@ export default {
     { q: "How fast can I build credit for a mortgage?", a: "Correcting errors and paying collections can move a score within weeks. Building the history lenders want takes longer, because the two-year element of the 2/2/2 rule cannot be hurried. A realistic runway from thin or damaged credit to a mortgage-ready file is 12 to 24 months." },
     { q: "Do secured credit cards help with a mortgage?", a: "Yes. A secured card reports to the bureaus like any other card, so it builds the same history. For borrowers rebuilding after an insolvency, it is usually the first of the two trades. Choose one that reports to both Equifax and TransUnion and ask about converting to unsecured later." },
     { q: "Should I close old credit cards before applying for a mortgage?", a: "Usually not. The age of your history counts, and closing an old account can shorten it and raise your utilization on the remaining limits. Keep old accounts open where it costs nothing, use them lightly and pay them in full." },
-    { q: "Can I get a mortgage before my credit is fully rebuilt?", a: "Sometimes, through a B lender, which weighs credit alongside equity and income and charges a higher rate plus a lender fee for a short term. The plan is then to switch to an A lender at renewal once the 2/2/2 standard is met. Any fee on a B file is disclosed in writing under BCFSA Form 1A first." }
+    { q: "Can I get a mortgage before my credit is fully rebuilt?", a: "Sometimes, through a B lender, which weighs credit alongside equity and income and charges a higher rate plus a lender fee for a short term. The plan is then to switch to an A lender at renewal once the 2/2/2 standard is met. Any fee on a B file is disclosed in writing first." }
   ]
 };

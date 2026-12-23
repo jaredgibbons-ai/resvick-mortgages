@@ -70,7 +70,7 @@ ${censusTable("pitt-meadows")}
 <h3>Construction mortgages in Pitt Meadows</h3>
 <p>The City allows garden suites, often called coach houses, at the back of many lots. Its guide says a lot with a garden suite can't also have a secondary suite, except in the R-3, R-4 and R-6 zones. On land you already own, it's a staged construction loan or a refinance. On a floodplain lot, check the flood construction level before you design anything. <a href="/construction-and-self-build-mortgages-bc/">Construction and self-build mortgages</a> covers budgets, builders and draws.</p>
 <h3>Private mortgages in Pitt Meadows</h3>
-<p>Private lending here usually comes up for a farm-zoned property most lenders won't value fully, a buyer closing before a sale completes, or income too new to document. Short terms and higher rates mean the exit plan comes first. Any fee is in writing, on BCFSA's Form 1A, before you sign. <a href="/private-mortgage-lending-bc/">How private mortgages work</a> is worth a read first.</p>
+<p>Private lending here usually comes up for a farm-zoned property most lenders won't value fully, a buyer closing before a sale completes, or income too new to document. Short terms and higher rates mean the exit plan comes first. Any fee is in writing before you sign. <a href="/private-mortgage-lending-bc/">How private mortgages work</a> is worth a read first.</p>
 <h3>Refinancing a Pitt Meadows home</h3>
 <p>A refinance can fund a garden suite, clear debt or release equity for a move. Most lenders cap it at 80 percent of the home's value, and on acreage some lenders count only part of the land. Mid-term, the prepayment penalty decides whether it's worth doing. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
 <h3>Self-employed mortgages in Pitt Meadows</h3>
@@ -86,7 +86,7 @@ ${censusTable("pitt-meadows")}
 <li><strong>Looks ahead to renewal.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means a yearly review and a call about six months before your term ends.</li>
 </ol>
 
-${callout("Paying for the service", "<p>If your Pitt Meadows file suits a bank or other A lender, the lender pays me and you pay nothing to me. A farm lot or a hard-to-document income may need a B or private lender instead. In that case, any charge to you must be shown in writing on BCFSA Form 1A before you agree to it.</p>")}
+${callout("Paying for the service", "<p>If your Pitt Meadows file suits a bank or other A lender, the lender pays me and you pay nothing to me. A farm lot or a hard-to-document income may need a B or private lender instead. In that case, any charge to you must be shown in writing before you agree to it.</p>")}
 
 <h2>First-time buyers, renewals and refinances</h2>
 <p><strong>First-time buyers</strong> can look at each program on its own test. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> sorts out the transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan.</p>

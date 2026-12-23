@@ -57,7 +57,7 @@ ${short({ answer: "Splitting up doesn't change your mortgage. Both of you stay o
 <li>Work with your lawyer so the agreement and the mortgage close in the right order.</li>
 <li>Set up the next purchase for whoever is buying, with the transition handled openly.</li>
 </ul>
-<p>Fee honesty applies here as it does everywhere on this site. On a mortgage with an A lender, the lender pays the broker, and you pay nothing. That covers most buyout and purchase files. Fees come up only on some B-lender, private and commercial files. They're shown to you in writing on BCFSA's Form 1A before you commit.</p>
+<p>Fee honesty applies here as it does everywhere on this site. On a mortgage with an A lender, the lender pays the broker, and you pay nothing. That covers most buyout and purchase files. Fees come up only on some B-lender, private and commercial files. They're shown to you in writing before you commit.</p>
 
 <h2>The traps</h2>
 <ul>

@@ -49,7 +49,7 @@ ${censusTable("port-coquitlam")}
 <h3>Construction mortgages in Port Coquitlam</h3>
 <p>Most PoCo lots can now hold up to four units, but suites are only permitted in the RS-1 to RS-4 zones, and coach houses follow their own rules. Check the zone first. The financing is either a draw-based construction mortgage or a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers adding a unit.</p>
 <h3>Private mortgages in Port Coquitlam</h3>
-<p>Private lending in PoCo usually comes up in three cases. A buyer closes before a sale completes, debts or a tax bill need clearing while credit recovers, or a property doesn't suit most lenders. It's a short loan at a higher cost, and it needs a clear plan back to a regular lender. No fee is charged unless it's first on a signed BCFSA Form 1A. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
+<p>Private lending in PoCo usually comes up in three cases. A buyer closes before a sale completes, debts or a tax bill need clearing while credit recovers, or a property doesn't suit most lenders. It's a short loan at a higher cost, and it needs a clear plan back to a regular lender. You won't pay a fee you haven't first seen in writing. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
 <h3>Self-employed mortgages in Port Coquitlam</h3>
 <p>About 13.5 percent of Port Coquitlam workers were self-employed in the 2021 Census, and construction was one of the top three industries. Trades who invoice are read as self-employed, even with one main customer. A lender usually works from two years of tax returns, after expenses. If your return understates what you earn, a few alternative programs exist, for a price. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain them.</p>
 
@@ -61,7 +61,7 @@ ${censusTable("port-coquitlam")}
 <li><strong>Returns before your term ends.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and contact you around six months before maturity.</li>
 </ol>
 
-${callout("What it costs you", "<p>For most Port Coquitlam files, the A lender pays me and you pay nothing for my help. Some self-employed or credit-challenged files need a B or private lender instead. If one does, BCFSA's Form 1A puts any fee to you in writing before you commit to anything.</p>")}
+${callout("What it costs you", "<p>For most Port Coquitlam files, the A lender pays me and you pay nothing for my help. Some self-employed or credit-challenged files need a B or private lender instead. If one does, you see any fee in writing before you commit to anything.</p>")}
 
 <h2>Buying, renewing and refinancing in PoCo</h2>
 <p><strong>First-time buyers</strong> here may qualify for several programs: the BC transfer tax exemption, the First Home Savings Account, the Home Buyers' Plan and the new-home GST rebate. Each has its own test. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> sets out the order.</p>

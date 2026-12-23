@@ -35,7 +35,7 @@ const GROUPS = [
   ["Calculators and checks", "Run the numbers yourself. Every result shows up right away, and nothing you type is sent anywhere.", [
     "/mortgage-calculators/", "/bc-property-transfer-tax-calculator/", "/reverse-mortgage-calculator-bc/", "/mortgage-penalty-calculator/", "/refinance-break-even/", "/home-equity-estimator/",
     "/mortgage-check/", "/purchase-readiness-check/", "/renewal-check/", "/equity-check/", "/investor-check/", "/self-employed-check/", "/lender-match/", "/mortgage-check-up/"]],
-  ["Working with me", "Who I'm, how I'm paid, and what happens after your mortgage funds.", [
+  ["Working with me", "Who I am, how I'm paid, and what happens after your mortgage funds.", [
     "/about-joshua-resvick/", "/mortgage-faq/", "/how-mortgage-brokers-get-paid/", "/mortgage-broker-vs-bank/", "/lender-comparison-report/", "/mortgage-aftercare-program/", "/apply/", "/contact/"]],
   ["Cities served", "I work from my Surrey office and serve all of BC online and by phone. These pages cover the local details.", [
     "/bc-mortgage-broker-service-areas/", "/mortgage-broker-surrey/", "/mortgage-broker-vancouver/", "/mortgage-broker-langley/", "/mortgage-broker-burnaby/", "/mortgage-broker-coquitlam/", "/mortgage-broker-richmond/",

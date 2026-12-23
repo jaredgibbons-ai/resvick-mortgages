@@ -53,7 +53,7 @@ ${callout("Documents for a post-proposal application", "<p>Your trustee's certif
 
 <h2>Fees, honestly</h2>
 <p>On a mortgage with an A lender, the lender pays the broker. You pay nothing for the service.</p>
-<p>If your file needs a B or private lender after a proposal, a lender fee is normal, and a broker fee can apply. BC rules require any fee to be disclosed in writing under BCFSA Form 1A before you commit. I put every figure in front of you next to the cost of waiting. That way you decide with numbers, not pressure.</p>
+<p>If your file needs a B or private lender after a proposal, a lender fee is normal, and a broker fee can apply. BC rules require any fee to be disclosed in writing before you commit. I put every figure in front of you next to the cost of waiting. That way you decide with numbers, not pressure.</p>
 <p>Are you in a proposal, just finished one, or done years ago and wondering if a lender will say yes? <a href="/contact/">Book a 15-minute call</a>. The first step is just to look at the certificate date and your credit report together.</p>
 
 ${cta({ title: "Finished a proposal and wondering what is possible?", text: "Book a 15-minute call. I'll tell you which lenders would look at your file today and what it would cost. Then I'll map the steps to standard pricing." })}

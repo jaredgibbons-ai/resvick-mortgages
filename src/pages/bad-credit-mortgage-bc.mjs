@@ -55,7 +55,7 @@ ${callout("Renewing with changed credit", "<p>Has your credit gotten worse since
 <p>Choosing between a B lender and a private lender comes down to three questions. How recent is the credit event? How much equity or down payment do you have? Can your income be documented?</p>
 <p>Say the credit event is over and a year or two old. You have 20 percent down and documented income. That's usually a B file. Now say the event is recent or still going. Or you have lots of equity but no income you can document. That's more often a private file.</p>
 <p>The cost gap between the two is big. B lenders charge a higher rate than A lenders, plus a lender fee, on a one- or two-year term. Private lenders charge a lot more again, with lender and broker fees, often on a one-year term.</p>
-<p>Both are outside the A tier, so a broker fee can apply on either. BC rules say it must be disclosed to you in writing, on BCFSA Form 1A, before you commit. On an A-lender mortgage, by contrast, the lender pays the broker and you pay nothing.</p>
+<p>Both are outside the A tier, so a broker fee can apply on either. BC rules say it must be disclosed to you in writing before you commit. On an A-lender mortgage, by contrast, the lender pays the broker and you pay nothing.</p>
 
 <h2>The timeline back to A</h2>
 <p>Bruised credit is usually a two-year problem, not a permanent one. A typical path looks like this:</p>
@@ -84,6 +84,6 @@ export default {
     { q: "Can I get a mortgage with collections on my credit report?", a: "Often, yes, but most lenders want the collections paid before or at funding. A paid collection still appears on the report for a time, but it stops blocking approval at most lenders. Unpaid collections usually push the file to the B or private tier." },
     { q: "How long does bad credit affect a mortgage application?", a: "Equifax Canada reports that late payments and collections stay on a report for up to six years, and a first bankruptcy for six years after discharge. Lenders care less about the entry than about the clean history since, and many will consider a file after two years of rebuilt credit." },
     { q: "Is a larger down payment enough to offset bad credit?", a: "It helps a great deal. A down payment of 25 to 35 percent reduces the lender's risk and opens B lenders that would decline at 20 percent. It does not replace credit entirely at A lenders, which still apply score thresholds, but it changes which tier is available and the price." },
-    { q: "Will I pay a broker fee because of my credit?", a: "Not if the mortgage is placed with an A lender, where the lender pays the broker. If your file needs a B or private lender, a fee can apply, and it must be disclosed in writing under BCFSA Form 1A before you commit. I show every cost before you decide." }
+    { q: "Will I pay a broker fee because of my credit?", a: "Not if the mortgage is placed with an A lender, where the lender pays the broker. If your file needs a B or private lender, a fee can apply, and it must be disclosed in writing before you commit. I show every cost before you decide." }
   ]
 };

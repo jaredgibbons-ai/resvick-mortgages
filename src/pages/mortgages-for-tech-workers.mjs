@@ -115,7 +115,7 @@ ${short({ answer: "Lenders usually count your base pay first. Bonuses and shares
 </ul>
 
 <h2>What the service costs</h2>
-<p>Most tech worker files with documented income land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees can come up on certain B-lender and private files, and they're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>Most tech worker files with documented income land with a mainstream A lender. On those mortgages, the lender pays the broker and you pay nothing. Fees can come up on certain B-lender and private files, and they're disclosed in writing before you commit.</p>
 
 ${callout("One request before the call", "<p>Gather your offer letter or contract, your last two T4s or tax returns, your latest pay stub and your brokerage statements. With those, I can tell you in one conversation what a lender is likely to count.</p>")}
 

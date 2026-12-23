@@ -62,7 +62,7 @@ ${short({
 <li><strong>A written comparison.</strong> The <a href="/lender-comparison-report/">Lender Comparison Report</a> sets out the options, costs and trade-offs side by side.</li>
 <li><strong>Aftercare.</strong> The <a href="/mortgage-aftercare-program/">aftercare program</a> checks in each year, so your mortgage still fits as your income changes.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing before you commit.</p>
 
 ${callout("Start early", "<p>Retirement income is easier to document when you plan ahead. If you may want to borrow in the next few years, talk to a broker before your income changes, not after. A short call now can keep your options open.</p>")}
 

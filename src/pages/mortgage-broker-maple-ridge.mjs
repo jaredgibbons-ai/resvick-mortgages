@@ -45,7 +45,7 @@ ${censusTable("maple-ridge")}
 <h3>Construction mortgages in Maple Ridge</h3>
 <p>Maple Ridge has allowed detached garden suites since 2008. Urban lots on city water and sewer can often hold more than one extra unit now, including a coach house. Builds are funded in stages, and the lender inspects before each draw. On a rural lot, the well, the septic and the ALR all change the file. See <a href="/construction-and-self-build-mortgages-bc/">how construction mortgages pay out</a>.</p>
 <h3>Private mortgages in Maple Ridge</h3>
-<p>Private lending here tends to come up in three cases. An acreage isn't valued fully, a buyer closes before a sale completes, or debts need clearing while credit recovers. Rates are higher and terms short, so the way back to a bank is part of the plan. The BCFSA Form 1A lists any fee before you agree. <a href="/private-mortgage-lending-bc/">Private mortgage lending</a> covers the details.</p>
+<p>Private lending here tends to come up in three cases. An acreage isn't valued fully, a buyer closes before a sale completes, or debts need clearing while credit recovers. Rates are higher and terms short, so the way back to a bank is part of the plan. You see any fee in writing before you agree. <a href="/private-mortgage-lending-bc/">Private mortgage lending</a> covers the details.</p>
 <h3>Self-employed mortgages in Maple Ridge</h3>
 <p>Construction was Maple Ridge's largest industry in the 2021 Census, and 15.5 percent of workers were self-employed. A lender reads two years of tax returns, after expenses, and averages a busy year with a slow one. Heavy write-offs shrink the income a lender sees, and some lenders have other routes, at a cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain them.</p>
 <h3>Refinancing a Maple Ridge home</h3>
@@ -59,7 +59,7 @@ ${censusTable("maple-ridge")}
 <li><strong>Stays in view later.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> adds a yearly review and a check-in around six months ahead of maturity, so a renewal gets compared properly.</li>
 </ol>
 
-${callout("What you pay", "<p>When a Maple Ridge file fits an A lender, which most do, the lender pays me and you pay nothing for the service. Acreage or unusual-income files can need a B or private lender. In that case BCFSA's Form 1A shows any fee to you in writing before you commit.</p>")}
+${callout("What you pay", "<p>When a Maple Ridge file fits an A lender, which most do, the lender pays me and you pay nothing for the service. Acreage or unusual-income files can need a B or private lender. In that case, any fee is shown to you in writing before you commit.</p>")}
 
 <h2>Buying, renewing and refinancing in Maple Ridge</h2>
 <p><strong>First-time buyers</strong> in Maple Ridge can use every BC program: the transfer tax exemption, the First Home Savings Account, the Home Buyers' Plan and the new-home GST rebate. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> shows the order to use them in.</p>

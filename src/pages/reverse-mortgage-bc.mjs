@@ -54,7 +54,7 @@ ${cta({ title: "Bring the family to the call", text: "A reverse mortgage is a fa
 <h2>Who offers them</h2>
 <p>A small number of specialist lenders offer reverse mortgages in Canada. They include a federally regulated bank that has offered the product for decades, a second bank that joined the market more recently, and newer entrants. Each sets its own age rules, maximum share of value, rate, fees and prepayment terms. The terms differ enough that comparing them matters.</p>
 <p>This page doesn't name products or quote rates. The terms change, and a rate on a page is out of date the day after it's written. I compare the current offers for each client and explain the differences in writing.</p>
-<p>On a reverse mortgage arranged through a broker, the lender pays the broker and you pay nothing for the service. If a fee ever applied on a file, it would be disclosed to you in writing on a Form 1A before you commit. The lender's own fees for the appraisal, set-up and legal work are separate. The lender discloses those.</p>
+<p>On a reverse mortgage arranged through a broker, the lender pays the broker and you pay nothing for the service. If a fee ever applied on a file, it would be disclosed to you in writing before you commit. The lender's own fees for the appraisal, set-up and legal work are separate. The lender discloses those.</p>
 
 <h2>After it is in place</h2>
 <p>A reverse mortgage isn't something to set up and forget. Review the balance each year against the home's value. Your circumstances can also change in ways that make repaying or moving sensible. My <a href="/mortgage-aftercare-program/">aftercare program</a> includes that yearly review for my clients.</p>
