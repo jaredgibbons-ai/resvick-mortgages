@@ -59,7 +59,7 @@ ${short({ answer: "Buying a home takes a team. A mortgage broker, a REALTOR® an
 </ul>
 <p>Other people join along the way. A home inspector is one. They usually come in once you're serious about a home, during the subject period, before you remove conditions. In BC, home inspectors must be licensed. A strata manager, for condos, is another. But these three are the core. If they talk to each other early, closing day tends to go smoothly.</p>
 
-${callout("Good to know", "<p>The people below are independent businesses. They are not part of Xeva Mortgage or Resvick Mortgages. You are free to use someone else, and I will work with whoever you choose.</p>")}
+${callout("Good to know", "<p>The people below are independent businesses. They are not part of Xeva Mortgage LLP or Resvick Mortgages. You are free to use someone else, and I will work with whoever you choose.</p>")}
 
 <h2>REALTOR®</h2>
 <p>A REALTOR® works for you through the whole search. They know the neighbourhoods and the market. They also know how to write an offer that protects you, with the right conditions and dates.</p>
@@ -134,7 +134,7 @@ export default {
   faqs: [
     { q: "Do I need a lawyer or a notary to buy a home in BC?", a: "You need one or the other. In BC, both lawyers and notaries public can handle a home purchase, including the title work and the mortgage registration. A notary is often fine for a standard purchase. A lawyer is the better fit for more complex files. Some lenders have their own rules, so tell your broker early who you plan to use." },
     { q: "Do I have to use the people listed here?", a: "No. This list is a starting point, not a requirement. You're free to use any licensed REALTOR®, notary or lawyer, and I'll work with whoever you choose. If you already have someone you trust, keep them." },
-    { q: "Do you get paid for sending clients to these professionals?", a: "No. I don't accept referral fees from the people on this page, and I don't pay any. They're independent businesses, separate from Xeva Mortgage and Resvick Mortgages. I list them because I know them and think they're worth a call." },
+    { q: "Do you get paid for sending clients to these professionals?", a: "No. I don't accept referral fees from the people on this page, and I don't pay any. They're independent businesses, separate from Xeva Mortgage LLP and Resvick Mortgages. I list them because I know them and think they're worth a call." },
     { q: "When should I contact a lawyer or notary?", a: "A good time is as soon as your offer is accepted, or even before you make one. Many offices will give you a quote and book a signing date early. Closings bunch up at the end of the month, so earlier is easier. Your mortgage approval needs to be in place before you sign." },
     { q: "What do a lawyer or notary charge for a purchase?", a: "Fees vary by office and by how complex the file is. Ask for a written quote that lists the fee, the disbursements and the taxes. Disbursements are costs the office pays for you, like title searches and registration fees. The <a href=\"/closing-costs-bc/\">closing costs guide</a> shows what else to plan for." },
     { q: "Can a lawyer or notary help with a renewal or refinance?", a: "Often, yes. A refinance registers a new mortgage on your title, so it needs a lawyer or notary. A straight renewal with the same lender may not. A switch to a new lender at renewal often needs the paperwork done too. Some lenders cover part of the cost, and lenders vary, so ask me before you book." }

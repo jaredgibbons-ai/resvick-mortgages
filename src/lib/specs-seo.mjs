@@ -2,7 +2,7 @@
 // search is local, brand on the core pages. These override the §7 titles/metas; the originals stay in the fragments.
 export default {
   "/": { title: "BC Mortgage Broker in Surrey | Resvick Mortgages", meta: "Joshua Resvick, BC mortgage broker in Surrey, serves all of BC: first-time buyers, renewals, refinancing. Free 15-minute call. No cost on most deals." },
-  "/about-joshua-resvick/": { title: "Joshua Resvick | Mortgage Broker in Surrey, BC", meta: "Meet Joshua Resvick, BC mortgage broker with Xeva Mortgage: 10 years as a broker, 5 as an underwriter, 1,000+ mortgages funded. BCFSA licence MB503619." },
+  "/about-joshua-resvick/": { title: "Joshua Resvick | Mortgage Broker in Surrey, BC", meta: "Meet Joshua Resvick, BC mortgage broker with Xeva Mortgage LLP: 10 years as a broker, 5 as an underwriter, 1,000+ mortgages funded. BCFSA licence MB503619." },
   "/contact/": { title: "Contact a Mortgage Broker in Surrey, BC | Resvick Mortgages", meta: "Book a free 15-minute call with Joshua Resvick, mortgage broker in Surrey, BC. Call 778.882.5674 or email joshua@resvickmortgages.com. All of BC, online." },
   "/mortgage-calculators/": { title: "Mortgage Calculator BC | Payment, Affordability & Penalty", meta: "Free BC mortgage calculators: payment, affordability, down payment, closing costs, CMHC premium, renewal, penalty and refinance. No email needed." },
   "/bc-property-transfer-tax-calculator/": { title: "BC Property Transfer Tax Calculator | First-Time Exemption", meta: "Calculate BC property transfer tax instantly, including the first-time home buyer and newly built home exemptions, with worked examples and current rules." },

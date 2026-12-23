@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call. Say where you live now, how you earn, and when you hope to cross over."
 })}
 <p>Powell River sits on the upper Sunshine Coast, on the mainland but cut off from it by road. You reach it by ferry from Comox on the Island, or by two ferries and a drive from the Lower Mainland. That keeps the pace slow and the prices lower, and it draws a particular kind of buyer.</p>
-<p>I'm Joshua Resvick with Xeva Mortgage. I spent five years underwriting mortgages for a lender before I moved to brokering, so I read a file the way the lender will. I work from Surrey, and my qathet clients deal with me by phone, video and secure upload. There is no office in town. Start with a <a href="/contact/">15-minute call</a>, well before you book the ferry.</p>
+<p>I'm Joshua Resvick with Xeva Mortgage LLP. I spent five years underwriting mortgages for a lender before I moved to brokering, so I read a file the way the lender will. I work from Surrey, and my qathet clients deal with me by phone, video and secure upload. There is no office in town. Start with a <a href="/contact/">15-minute call</a>, well before you book the ferry.</p>
 
 ${ratesStrip()}
 
@@ -74,7 +74,7 @@ ${cta({ title: "Talk to a broker who serves Powell River", text: "Book a 15-minu
 export default {
   slug: "/mortgage-broker-powell-river/",
   h1: "Mortgage broker in Powell River, BC: buying a home or moving to Powell River",
-  lede: "Buying in Powell River, or moving to the qathet region? I'm Joshua Resvick, with Xeva Mortgage, and I serve the upper Sunshine Coast by phone and video from my Surrey office. Remote work, retirees, suites and ferry-access lots, explained the way a lender reads them.",
+  lede: "Buying in Powell River, or moving to the qathet region? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the upper Sunshine Coast by phone and video from my Surrey office. Remote work, retirees, suites and ferry-access lots, explained the way a lender reads them.",
   crumbs: [["Home", "/"], ["Cities served", "/bc-mortgage-broker-service-areas/"], ["Serving Powell River", "/mortgage-broker-powell-river/"]],
   nav: "/about-joshua-resvick/",
   body,

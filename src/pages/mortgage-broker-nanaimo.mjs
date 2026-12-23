@@ -11,7 +11,7 @@ const body = `
 ${short({ answer: "Yes, you can work with a mortgage broker in Nanaimo without one being in town. I serve the city from my Surrey office by phone and video. The appraisal and the signing happen locally.", who: "Nanaimo buyers, ferry commuters, families moving to the Island and anyone renewing.", next: "Book a 15-minute call, or check your numbers first with the <a href=\"/mortgage-calculators/#affordability\">affordability calculator</a>." })}
 <p>Nanaimo sits where Vancouver Island comes closest to the mainland. A lot of its housing story follows from that. Two BC Ferries terminals, Departure Bay and Duke Point, link the city to Metro Vancouver. Seaplanes and a helicopter service also run to downtown Vancouver (City of Nanaimo, Getting Here, read October 2026).</p>
 <p>So Nanaimo is a city of commuters and people who moved here. Plenty of them have one foot on each side of the strait. That makes the mortgage questions a little different from a purely local market.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I serve Nanaimo and the mid-Island from my Surrey office. I work by phone, video and secure document upload. I don't keep a Nanaimo branch, and the process doesn't need one.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I serve Nanaimo and the mid-Island from my Surrey office. I work by phone, video and secure document upload. I don't keep a Nanaimo branch, and the process doesn't need one.</p>
 <p>I have funded over 1,000 mortgages. Before I became a broker, I spent five years as a mortgage underwriter. I work every file myself.</p>
 
 ${ratesStrip()}
@@ -94,7 +94,7 @@ ${cta({ title: "Talk to a broker who serves Nanaimo", text: "Book a 15-minute ca
 export default {
   slug: "/mortgage-broker-nanaimo/",
   h1: "Mortgage broker serving Nanaimo and the mid-Island",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Nanaimo from my Surrey office by phone and video: first homes, ferry-commuter purchases, suite homes, relocations and renewals.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Nanaimo from my Surrey office by phone and video: first homes, ferry-commuter purchases, suite homes, relocations and renewals.",
   crumbs: [["Home", "/"], ["Serving Nanaimo", "/mortgage-broker-nanaimo/"]],
   nav: "/about-joshua-resvick/",
   body,

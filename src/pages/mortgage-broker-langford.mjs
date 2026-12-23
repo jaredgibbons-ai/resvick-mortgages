@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and say which type of home you are weighing."
 })}
 <p>Langford is a city west of Victoria, on the main road out toward the Malahat. Its neighbours are Colwood, View Royal and Metchosin, with the Highlands to the north. Together they are often called the Westshore. Inside Langford itself you will hear names like Goldstream, Langford Lake, Westhills and Bear Mountain.</p>
-<p>I'm Joshua Resvick, a Xeva Mortgage broker with a licence from BCFSA. I worked as an underwriter for five years before brokering, and I have been a broker for ten. Over 1,000 mortgages have been funded through me. My office is in Surrey, so there is no Island branch. Westshore clients work with me by phone, video and secure uploads, and <a href="/contact/">a 15-minute call</a> is the usual first step.</p>
+<p>I'm Joshua Resvick, a Xeva Mortgage LLP broker with a licence from BCFSA. I worked as an underwriter for five years before brokering, and I have been a broker for ten. Over 1,000 mortgages have been funded through me. My office is in Surrey, so there is no Island branch. Westshore clients work with me by phone, video and secure uploads, and <a href="/contact/">a 15-minute call</a> is the usual first step.</p>
 
 ${ratesStrip()}
 
@@ -75,7 +75,7 @@ ${cta({ title: "Talk to a broker who serves the Westshore", text: "Book a 15-min
 export default {
   slug: "/mortgage-broker-langford/",
   h1: "Mortgage broker serving Langford and the Westshore, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Langford, Colwood and the Westshore by phone and video. New builds, townhouses, suites and military or government incomes, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Langford, Colwood and the Westshore by phone and video. New builds, townhouses, suites and military or government incomes, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Langford", "/mortgage-broker-langford/"]],
   nav: "/about-joshua-resvick/",
   body,

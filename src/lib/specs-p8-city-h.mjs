@@ -3,12 +3,12 @@ const common = ["/mortgage-rates-bc/", "/first-time-home-buyer-bc/", "/mortgage-
 export default {
   "/mortgage-broker-penticton/": {
     title: "Mortgage Broker in Penticton, BC | Summerland & Naramata",
-    meta: "Mortgage broker serving Penticton, Summerland and Naramata: Joshua Resvick (Xeva Mortgage) helps with retirement moves, suites and rentals.",
+    meta: "Mortgage broker serving Penticton, Summerland and Naramata: Joshua Resvick (Xeva Mortgage LLP) helps with retirement moves, suites and rentals.",
     links: [...common, "/mortgage-broker-kelowna/", "/mortgage-broker-kamloops/"]
   },
   "/mortgage-broker-west-kelowna/": {
     title: "Mortgage Broker in West Kelowna, BC | Peachland & Westside",
-    meta: "Mortgage broker serving West Kelowna and Peachland: Joshua Resvick (Xeva Mortgage) helps with leasehold homes, hillside lots, suites and acreage.",
+    meta: "Mortgage broker serving West Kelowna and Peachland: Joshua Resvick (Xeva Mortgage LLP) helps with leasehold homes, hillside lots, suites and acreage.",
     links: [...common, "/mortgage-broker-kelowna/", "/mortgage-broker-kamloops/"]
   }
 };

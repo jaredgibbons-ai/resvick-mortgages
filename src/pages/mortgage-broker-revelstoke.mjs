@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and what kind of home you want."
 })}
 <p>Revelstoke sits on the Trans-Canada Highway between the Okanagan and the Rockies. Tourism Revelstoke lists Kelowna about 187 km away. Kamloops is about 211 km and Calgary about 410 km (Tourism Revelstoke, Getting Here, June 29, 2026, read October 2026). It is a small city with big-city prices. Rail, hydro, forestry, skiing and remote jobs all shape the mortgage files here.</p>
-<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage. I was an underwriter for five years before I started brokering, which means I know how a lender reads rail pay, seasonal resort income and a mountain-town strata. My office is in Surrey, and Revelstoke clients work with me by phone, video and secure upload. I don't have a Revelstoke office. You can <a href="/contact/">book a 15-minute call</a> from home, a locomotive cab or the lift line.</p>
+<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage LLP. I was an underwriter for five years before I started brokering, which means I know how a lender reads rail pay, seasonal resort income and a mountain-town strata. My office is in Surrey, and Revelstoke clients work with me by phone, video and secure upload. I don't have a Revelstoke office. You can <a href="/contact/">book a 15-minute call</a> from home, a locomotive cab or the lift line.</p>
 
 ${ratesStrip()}
 
@@ -81,7 +81,7 @@ ${cta({ title: "Talk to a broker who serves Revelstoke", text: "Book a 15-minute
 export default {
   slug: "/mortgage-broker-revelstoke/",
   h1: "Mortgage broker in Revelstoke, BC: buying a home in the mountains",
-  lede: "Buying a home in Revelstoke or moving to the mountains for rail, hydro, resort or remote work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the city from my Surrey office by phone and video. Shift and seasonal pay, resale-capped homes, strata and short-term rental rules, explained the way an underwriter reads them.",
+  lede: "Buying a home in Revelstoke or moving to the mountains for rail, hydro, resort or remote work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the city from my Surrey office by phone and video. Shift and seasonal pay, resale-capped homes, strata and short-term rental rules, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Revelstoke", "/mortgage-broker-revelstoke/"]],
   nav: "/about-joshua-resvick/",
   body,

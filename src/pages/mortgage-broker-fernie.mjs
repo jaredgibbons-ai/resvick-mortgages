@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and whether the home will be a full-time home or a second home."
 })}
 <p>Fernie sits in the Elk Valley in the southeast corner of BC. The City says Sparwood is 31 km away, Cranbrook about an hour and Calgary about three hours (City of Fernie, Getting to Fernie, read October 2026). Fernie has two big income engines, coal mining and skiing, and a lot of second homes. That mix shapes the mortgage files here.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I work from my Surrey office and help Fernie clients by phone and video. There is no Fernie branch. You can <a href="/contact/">book a 15-minute call</a> from home, a camp or a chairlift line.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I work from my Surrey office and help Fernie clients by phone and video. There is no Fernie branch. You can <a href="/contact/">book a 15-minute call</a> from home, a camp or a chairlift line.</p>
 
 ${ratesStrip()}
 
@@ -83,7 +83,7 @@ ${cta({ title: "Talk to a broker who serves Fernie", text: "Book a 15-minute cal
 export default {
   slug: "/mortgage-broker-fernie/",
   h1: "Mortgage broker in Fernie, BC: buying a home or second home in the Elk Valley",
-  lede: "Buying a home in Fernie or moving to the Elk Valley for mine, resort or remote work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the region from my Surrey office by phone and video. Mine and resort pay, second homes, suites and hazard zones, explained the way an underwriter reads them.",
+  lede: "Buying a home in Fernie or moving to the Elk Valley for mine, resort or remote work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the region from my Surrey office by phone and video. Mine and resort pay, second homes, suites and hazard zones, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Fernie", "/mortgage-broker-fernie/"]],
   nav: "/about-joshua-resvick/",
   body,
