@@ -19,7 +19,7 @@ ${ratesStrip()}
 <p>Around it sit Saanich, Oak Bay, Esquimalt, Langford, Colwood, Sidney and the rest of the Capital Region. Each has its own zoning and its own feel. The West Shore has newer subdivisions. The Peninsula has rural lots.</p>
 <p>Say a buyer is looking at a character home in Fairfield, a townhouse in Langford and a presale condo in Vic West. That's really three different mortgages. Lenders treat each type of home differently.</p>
 <p>The job market is unusual too. Victoria is the seat of the provincial government. Lots of buyers are public servants with salaries and pensions, which lenders like.</p>
-<p>There are others too. Canadian Armed Forces members are posted to CFB Esquimalt. There are university and hospital staff and tech workers. There are tradespeople, often self-employed, and retirees from across the country.</p>
+<p>There are others too. Canadian Armed Forces members are posted to CFB Esquimalt, and my <a href="/mortgages-for-military-and-veterans/">military mortgage page</a> covers buying on a posting. There are university and tech workers. There are hospital staff too, and I have a page on <a href="/mortgages-for-nurses-and-healthcare-workers/">mortgages for nurses and healthcare workers</a>. There are tradespeople, often self-employed, and retirees from across the country.</p>
 <p>Each kind of income is documented differently. A clean file starts with knowing which papers your income actually needs.</p>
 
 <h2>Incomes in Victoria</h2>

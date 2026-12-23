@@ -21,7 +21,7 @@ ${short({ answer: "My office is in Surrey, so this is my home city. I work with 
 <p>The office is at ${SITE.address.street}, Surrey, in the Grandview Heights area of South Surrey. Most Surrey clients still do everything by phone, video and secure upload, because it's faster. If you'd rather sit across a desk, you can do that here.</p>
 
 <h2>Incomes in Surrey</h2>
-<p>Surrey's median household income was $98,000 for 2020. About 15.0 percent of Surrey's workers were self-employed, or 46,125 of 308,190 in the labour force. Retail, health care and construction were the three largest industries, and construction alone had about 30,500 workers. (Statistics Canada, 2021 Census Profile, read October 2026). That mix explains why so many Surrey files include trades pay, commissions or a small company. Lenders vary in how they read that income, so I check it before I pick one.</p>
+<p>Surrey's median household income was $98,000 for 2020. About 15.0 percent of Surrey's workers were self-employed, or 46,125 of 308,190 in the labour force. Retail, health care and construction were the three largest industries, and construction alone had about 30,500 workers. (Statistics Canada, 2021 Census Profile, read October 2026). That mix explains why so many Surrey files include trades pay, commissions or a small company. Lenders vary in how they read that income, so I check it before I pick one. Do you work for the RCMP or Surrey Police Service? My page on <a href="/mortgages-for-police-officers/">mortgages for police officers</a> covers overtime and postings.</p>
 ${censusTable("surrey")}
 
 <h2>The suite question, Surrey version</h2>

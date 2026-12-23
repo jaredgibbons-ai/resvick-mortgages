@@ -52,7 +52,7 @@ ${short({
 <p>A HELOC is approved like a mortgage. The lender checks your income, credit and property, and applies debt-service ratios.</p>
 <p>The stress test applies too. Federally regulated lenders qualify the line at your contract rate plus two points, or 5.25 percent, whichever is higher. They usually assume the full limit is drawn, even if you plan to leave it empty.</p>
 <p>That catches people out. A $200,000 line, tested as fully drawn, can shrink what you qualify for on a later purchase, even with a zero balance.</p>
-<p>Since the lender treats an approved line as possible debt, pick the size you actually need, not the biggest one offered. A smaller line is easier to carry on your file, and easier to leave alone.</p>
+<p>Since the lender treats an approved line as possible debt, pick the size you actually need, not the biggest one offered. A smaller line is easier to carry on your file, and easier to leave alone. If you are 55 or older and a HELOC is hard to qualify for, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> is worth comparing.</p>
 
 <p>Wondering whether a line of credit fits your situation? Take the two-minute <a href="/equity-check/">equity check</a>.</p>
 <p>Comparing every way to borrow against your home? The <a href="/home-equity-loan-bc/">home equity loan comparison</a> puts a HELOC, a refinance, a second mortgage and a reverse mortgage side by side.</p>

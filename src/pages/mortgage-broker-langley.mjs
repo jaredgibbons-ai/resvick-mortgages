@@ -53,7 +53,7 @@ ${censusTable("langley")}
 <li><strong>Wells, septic and access.</strong> Lenders and insurers ask about water, septic and road access on rural properties. An appraiser will comment on them too. Have the inspection and the well and septic reports before subject removal.</li>
 <li><strong>Short-term rental and second homes on the land.</strong> The ALR and the Township have their own rules on extra homes on farm land. Don't assume a second home on the property can be rented out or counted as income.</li>
 </ul>
-<p>None of this makes an acreage impossible to finance. It means the lender has to be chosen for the property. Your down payment and timeline have to be planned around what that lender will value.</p>
+<p>None of this makes an acreage impossible to finance. It means the lender has to be chosen for the property. Your down payment and timeline have to be planned around what that lender will value. My guide to <a href="/farm-and-alr-mortgages-bc/">acreage and ALR mortgages</a> goes deeper.</p>
 
 <h2>Renewals in Langley</h2>
 <p>Many Langley homeowners bought or renewed on five-year fixed terms, and renewal letters arrive all year. A letter is one lender's opening offer.</p>

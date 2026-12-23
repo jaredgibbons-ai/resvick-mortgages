@@ -11,7 +11,7 @@ ${short({
 <p>Here's how most mortgages go. You set it up once and sign. Then you don't think about it again until a renewal letter lands in the mailbox.</p>
 <p>Between those two dates, nobody looks at the mortgage for you. Your income changes. Your family changes. Rates move. Your home gains or loses value. The original plan quietly drifts out of date.</p>
 <p>The lender has your signature, so it has no reason to call. And the broker who set it up has often moved on to the next file.</p>
-<p>That gap is where people lose options. A renewal offer that shows up with three weeks to go leaves almost no time to compare. A life change, like a new baby or a job move, goes unexamined until it becomes a problem. A prepayment privilege sits unused for five years.</p>
+<p>That gap is where people lose options. A renewal offer that shows up with three weeks to go leaves almost no time to compare. Even then, you can <a href="/mortgage-renewal-calculator/">compare your renewal offer</a> against a switch or a refinance. A life change, like a new baby or a job move, goes unexamined until it becomes a problem. A prepayment privilege sits unused for five years.</p>
 <p>None of that is dramatic alone. Add it up, though, and it's the difference between a mortgage that's managed and one that just sits there.</p>
 <p>I built Resvick Aftercare, my aftercare program, to close that gap. I've spent five years as an underwriter and ten as a broker, and funded more than 1,000 mortgages. My view is simple. Funding day is the start of the relationship, not the end.</p>
 

@@ -13,7 +13,7 @@ ${short({ answer: "Renewing a rental mortgage with your current lender is usuall
 <li><strong>Insurer and lender appetite for rentals.</strong> Insured and portfolio-insured rental mortgages have their own rules. For example, the loan-to-value limits are lower than for a home you live in. Some lenders are simply more comfortable with rentals than others.</li>
 <li><strong>What you need to prove.</strong> A renewal on your own home rarely asks for anything. A switch on a rental typically asks you to prove the rent.</li>
 </ul>
-<p>As in any renewal, the easy path is the offer from your current lender, and the offer is the starting point for comparison, not the end of it. A renewal with the same lender is generally the lowest-effort route. A switch to a different lender is a new lending decision, so the rental income questions below come up at that point.</p>
+<p>As in any renewal, the easy path is the offer from your current lender, and the offer is the starting point for comparison, not the end of it. The <a href="/mortgage-renewal-calculator/">renewal calculator</a> compares the payments, though not the rent rules below. A renewal with the same lender is generally the lowest-effort route. A switch to a different lender is a new lending decision, so the rental income questions below come up at that point.</p>
 
 <h2>How rent is counted</h2>
 <p>There are two common methods. The one a lender uses can change how much you can borrow by a surprising amount. The numbers below are typical ranges, not promises, and lender policy varies.</p>

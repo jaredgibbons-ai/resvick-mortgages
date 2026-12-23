@@ -36,7 +36,7 @@ ${ratesStrip()}
 <ol>
 <li><strong>The penalty method.</strong> Lenders work out the interest rate differential differently. On a fixed mortgage, the gap between methods can be thousands of dollars if you sell or refinance mid-term.</li>
 <li><strong>Prepayment room.</strong> Lump-sum and payment-increase limits differ by lender. They matter if you plan to put the suite rent straight onto the principal.</li>
-<li><strong>Portability.</strong> Can the mortgage move to your next home, and on what terms? That matters to a family planning a move up to South Surrey or Cloverdale.</li>
+<li><strong>Portability.</strong> Can the mortgage move to your next home, and on what terms? That matters to a family planning a move up to South Surrey or Cloverdale. My <a href="/mortgage-broker-white-rock/">White Rock page</a> covers selling a South Surrey house and moving to a condo by the water.</li>
 <li><strong>How rent is counted.</strong> On a suite house, the lender's method and share decide the approval.</li>
 </ol>
 <p>The <a href="/mortgage-calculators/#compare">four-scenario comparison tool</a> puts up to four options side by side. It shows the payment, the interest over the term, the balance left at the end and the penalty exposure. A slightly higher rate with a fairer penalty method is often the cheaper mortgage. The tool makes that clear in a minute.</p>

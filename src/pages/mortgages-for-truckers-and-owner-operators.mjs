@@ -104,7 +104,7 @@ ${short({ answer: "A trucker mortgage comes down to how you're paid. Company dri
 
 <h2>Highway towns and small communities</h2>
 <p>A lot of BC drivers live along the highway corridors. They are in places like Kamloops, Prince George, Abbotsford and the smaller towns around them. Some live in the Interior or the North so they can be close to the yard.</p>
-<p>Property type can matter as much as income in these places. Acreage, older homes, mobile homes and homes on well and septic each have their own lender rules. If you are looking in one of these areas, see <a href="/mortgage-broker-kamloops/">Kamloops</a>, <a href="/mortgage-broker-prince-george/">Prince George</a> or <a href="/mortgage-broker-abbotsford/">Abbotsford</a> for the local picture. I also work with buyers in towns that have no page of their own.</p>
+<p>Property type can matter as much as income in these places. Acreage, older homes, mobile homes and homes on well and septic each have their own lender rules. For homes on a rented pad, start with the <a href="/mobile-home-mortgages-bc/">mobile home mortgage guide</a>. If you are looking in one of these areas, see <a href="/mortgage-broker-kamloops/">Kamloops</a>, <a href="/mortgage-broker-prince-george/">Prince George</a> or <a href="/mortgage-broker-abbotsford/">Abbotsford</a> for the local picture. I also work with buyers in towns that have no page of their own.</p>
 
 <h2>Down payment and closing costs</h2>
 <p>The minimum down payment in Canada depends on the price, and it is higher for homes over a set amount. The <a href="/down-payment-guide-bc/">down payment guide</a> has the current rules and the sources of funds lenders accept.</p>

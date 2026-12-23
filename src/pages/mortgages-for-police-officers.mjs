@@ -72,7 +72,7 @@ ${short({ answer: "Your base salary counts in full. Overtime, court time and eve
 
 ${callout("Shift work across BC", "<p>Many of the same rules apply to camp, mill and rotation workers. If your partner works shifts too, the <a href=\"/mortgages-for-camp-mine-and-shift-workers/\">shift workers guide</a> covers their side of the file.</p>")}
 
-<p class="more-links"><strong>Where I help police officers.</strong> I work online and by phone from my Surrey office with officers in <a href="/mortgage-broker-surrey/">Surrey</a>, <a href="/mortgage-broker-vancouver/">Vancouver</a>, <a href="/mortgage-broker-abbotsford/">Abbotsford</a> and <a href="/mortgage-broker-victoria/">Victoria</a>, and in Delta, Saanich, Maple Ridge, Coquitlam, Burnaby, Kelowna and <a href="/bc-mortgage-broker-service-areas/">towns across BC</a>.</p>
+<p class="more-links"><strong>Where I help police officers.</strong> I work online and by phone from my Surrey office with officers in <a href="/mortgage-broker-surrey/">Surrey</a>, <a href="/mortgage-broker-vancouver/">Vancouver</a>, <a href="/mortgage-broker-abbotsford/">Abbotsford</a> and <a href="/mortgage-broker-victoria/">Victoria</a>, and in <a href="/mortgage-broker-delta/">Delta</a>, Saanich, Maple Ridge, Coquitlam, Burnaby, Kelowna and <a href="/bc-mortgage-broker-service-areas/">towns across BC</a>.</p>
 
 ${cta({ title: "Find out how much of your overtime counts", text: "Book a 15-minute call at a time that fits your rotation. Bring your last two T4s. I'll show you what each type of lender will count, and which one counts the most. You can also <a href=\"/contact/\">contact me</a> by email." })}
 `;

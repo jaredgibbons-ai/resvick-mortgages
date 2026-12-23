@@ -8,7 +8,7 @@ ${short({
   next: "Find your maturity date, check whether your mortgage is a <a href=\"/collateral-charge-mortgage/\">collateral charge</a>, then <a href=\"/contact/\">book a 15-minute call</a>."
 })}
 <h2>The short answer</h2>
-<p>Thinking about moving your mortgage to a new lender at renewal? Here's the good news. You may not need to re-pass the stress test.</p>
+<p>Thinking about moving your mortgage to a new lender at renewal? Here's the good news. You may not need to re-pass the stress test. To see what a move could change, try the <a href="/mortgage-renewal-calculator/">mortgage renewal calculator</a>.</p>
 <p>Two separate federal measures, both from late 2024, remove the higher qualifying rate for what's called a straight switch. They have different dates, different sources and different conditions. Mixing them up is the most common mistake in articles on this topic.</p>
 <p>So this page keeps them apart. It walks you through who's covered and who isn't. Then it shows what still happens at the new lender once the test is gone.</p>
 <p>A quick word on who's writing this. I'm Joshua Resvick, a BC mortgage broker. I have ten years as a broker, five years as an underwriter before that, and over 1,000 mortgages funded. I explain these rules the way I do on a call. I also read a file the way a lender will, before it's ever sent.</p>
