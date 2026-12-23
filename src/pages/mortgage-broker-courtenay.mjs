@@ -47,6 +47,17 @@ ${censusTable("courtenay")}
 <p>Outside the serviced areas, many Comox Valley homes rely on a well and a septic system. A lender will usually want proof that both work. Plan for a water test and a septic inspection as conditions in the offer, and book them early.</p>
 <p>Larger rural parcels bring more questions. How much of the value is land? Are there outbuildings with no lending value? Is the property mainly a home, or mainly a business? Many residential lenders limit what they count, and the <a href="/farm-and-alr-mortgages-bc/">farm and ALR mortgage page</a> sets out the property types. If the house needs work, the <a href="/purchase-plus-improvements/">purchase plus improvements page</a> shows how renovation money can be folded in.</p>
 
+<h2>Self-employed, construction, reverse and private mortgages in Courtenay and Comox</h2>
+<p>Comox Valley buyers include hospital and college staff, trades, and people downsizing or retiring. These four services come up most often.</p>
+<h3>Self-employed mortgages in Courtenay and Comox</h3>
+<p>In the 2021 Census, 16.5 percent of Courtenay workers and 17.5 percent of Comox workers were self-employed. A lender reads two years of tax returns, after expenses, and averages a strong year with a slow one. Big deductions save tax but cut what lenders count. Some work around that, at a premium. Each option is on the <a href="/self-employed-mortgage-bc/">self-employed page</a>.</p>
+<h3>Building a suite or detached unit in Courtenay</h3>
+<p>Courtenay adopted its small-scale housing rules in June 2024. A lot can have one secondary suite and one detached accessory unit. The suite must sit inside the main home with its own entrance, and it can't be strata-titled apart from the home. Lenders fund a build in stages as the work is done, and a smaller job can be a refinance. See <a href="/construction-and-self-build-mortgages-bc/">construction and self-build mortgages</a> for a build, or the <a href="/secondary-suite-refinance/">secondary suite refinance</a> for one unit.</p>
+<h3>Reverse mortgages in the Comox Valley</h3>
+<p>Many buyers here are downsizing or retiring. Owners 55 and over can use a <a href="/reverse-mortgage-bc/">reverse mortgage</a> to draw on equity without making payments, until the home is sold. Interest builds up, so the equity left shrinks over time. I work through HomeEquity Bank. The <a href="/reverse-mortgage-calculator-bc/">calculator</a> gives a ballpark before we talk.</p>
+<h3>Private mortgages in Courtenay and Comox</h3>
+<p>Outside the serviced areas, many Comox Valley homes rely on a well and septic, and some lenders limit what they count on acreage. Private lending can cover those gaps, along with a purchase that closes before a sale completes. Rates are higher and terms short, so the way back to a bank is part of the plan. No fee is charged unless it's first on a signed BCFSA Form 1A. Read <a href="/private-mortgage-lending-bc/">how private mortgages work</a> before you sign one.</p>
+
 <h2>How I work with Comox Valley clients</h2>
 <p><strong>Before you make an offer.</strong> I check the property type, the zoning question and your income against lender rules, so a surprise doesn't show up after subjects are removed.</p>
 <p><strong>While the file is open.</strong> You get a <a href="/lender-comparison-report/">Lender Comparison Report</a> that shows rate, term, penalty method and prepayment room side by side. Documents travel by secure link, and I deal with your REALTOR® and lawyer directly.</p>

@@ -53,6 +53,7 @@ ${cta({ title: "Equity there, but the penalty's the question?", text: "Fifteen m
 
 export default {
   slug: "/equity-check/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Equity check", "/equity-check/"]],
   h1: "Equity check: can you use your home's value, and should you?",
   lede: "Three numbers and six questions. Your loan-to-value, accessible equity and a score appear on the page, before any form.",
   crumb: "Equity check", nav: "/mortgage-check/", quiz: true, body,

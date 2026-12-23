@@ -54,6 +54,17 @@ ${censusTable("squamish")}
 </ul>
 <p>Our <a href="/foreign-buyers-bc/">foreign buyers page</a> has more. A lawyer should confirm the rules for your own purchase.</p>
 
+<h2>Self-employed, construction, refinance and private mortgages in Squamish</h2>
+<p>How you're paid matters most on a Squamish file. These four services come up once that's sorted.</p>
+<h3>Self-employed mortgages in Squamish</h3>
+<p>About 20.7 percent of Squamish workers were self-employed in the 2021 Census, one of the highest shares on this site. A lender reads two years of tax returns, after expenses, and averages a big season with a slow one. If you've been on your own less than two years, the <a href="/newly-self-employed-mortgage/">newly self-employed page</a> covers the shorter track record. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains the rest.</p>
+<h3>Building a coach house in Squamish</h3>
+<p>The District allows a secondary suite in a single-unit or two-unit home. Single-unit zones can also have one accessory dwelling, such as a coach house, with a building permit. Short-term rental isn't allowed in a suite or coach house. Money for a build comes in draws tied to progress on site. Two pages cover the details: <a href="/construction-and-self-build-mortgages-bc/">construction and self-build</a> and <a href="/secondary-suite-refinance/">secondary suite refinancing</a>.</p>
+<h3>Refinancing a Squamish home</h3>
+<p>If you already own in Squamish, a refinance can fund a coach house, clear debt or release equity toward a move. Expect a cap of about 80 percent of the appraised value. Mid-term refinances start with a penalty quote from your lender. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Private mortgages in Squamish</h3>
+<p>Private lending here usually comes up in three cases. A buyer closes before a sale completes, a recreational property doesn't suit most lenders, or income is too new to document. It's a bridge, not a home for the mortgage, so the exit matters most. Any fee is disclosed on BCFSA's Form 1A first. <a href="/private-mortgage-lending-bc/">Private mortgage lending</a> covers the details.</p>
+
 <h2>What I do for Sea-to-Sky clients</h2>
 <ol>
 <li><strong>Names the property category.</strong> Residence, second home, rental or restricted unit: I sort it out before you write an offer, so the financing condition is realistic.</li>

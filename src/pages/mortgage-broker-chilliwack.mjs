@@ -46,6 +46,17 @@ ${censusTable("chilliwack")}
 <p>First-time buyers here can use the same programs as anyone in BC. The <a href="/first-time-buyer-programs-bc/">first-time buyer programs page</a> lists them. The <a href="/down-payment-guide-bc/">down payment guide</a> explains how much you need at each price.</p>
 <p>If you're buying a home that needs work, a <a href="/purchase-plus-improvements/">purchase plus improvements mortgage</a> rolls the renovation into the same loan. The lender sets the value on the finished home, and holds back the funds until the work is done.</p>
 
+<h2>Self-employed, refinance, construction and private mortgages in Chilliwack</h2>
+<p>Moves from the Lower Mainland, farmland and flood rules already shape Chilliwack files. These four services come up often on top of that.</p>
+<h3>Self-employed mortgages in Chilliwack</h3>
+<p>About 17.8 percent of Chilliwack workers were self-employed in the 2021 Census, a high share for a city this size. Many buyers here run a trade, a farm service or a small business. A lender reads two years of tax returns, after expenses, and averages a strong year with a slow one. When write-offs pull the number down, a handful of lenders offer other programs, priced higher. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> compares them.</p>
+<h3>Refinancing a Chilliwack home</h3>
+<p>A refinance can fund a suite or coach house, clear debt or release equity for a bigger lot. Most lenders cap it at 80 percent of the home's value, and on an acreage many count only part of the land and give farm buildings little value. Inside a term, start with the penalty, then the rate. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Building a coach house or garden suite in Chilliwack</h3>
+<p>Chilliwack permits rental suites in single detached homes across the city, regardless of zone. Coach houses and garden suites go through a development permit first. Lots over 280 square metres inside the urban growth boundary can hold up to four units. Check the flood line before you design anything. That's usually a construction mortgage paid in draws, or a refinance for something smaller. The <a href="/construction-and-self-build-mortgages-bc/">construction guide</a> covers the draws, and the <a href="/secondary-suite-refinance/">suite refinance page</a> covers adding a unit.</p>
+<h3>Private mortgages in Chilliwack</h3>
+<p>Private lending here usually comes up in three cases. A manufactured home or leased cabin doesn't suit most lenders, an acreage appraises below the price, or a Lower Mainland sale hasn't closed yet. It's a bridge, not a home for the mortgage, so the exit matters most. BCFSA's Form 1A shows any fee up front. My <a href="/private-mortgage-lending-bc/">private mortgage guide</a> covers rates, terms and exits.</p>
+
 <h2>What I do for Chilliwack clients</h2>
 <ol>
 <li><strong>Names the property type early.</strong> House, acreage, manufactured home or leased cabin. I tell you which lenders fit before you write an offer.</li>

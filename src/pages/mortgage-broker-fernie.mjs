@@ -60,6 +60,17 @@ ${censusTable("fernie")}
 <h2>Local housing projects</h2>
 <p>Several housing projects are moving ahead. The Province reported 49 affordable rental homes opened at North End Court in May 2024 (Province of BC, New affordable homes open in Fernie, May 31, 2024, read October 2026). A 27-unit project with child care began construction in March 2026 (City of Fernie, Groundbreaking for childcare centre and affordable homes, March 23, 2026, read October 2026). These are rentals, not homes for sale, but they may ease pressure over time. They do not predict prices.</p>
 
+<h2>Self-employed, private, construction and commercial mortgages in Fernie</h2>
+<p>Mine pay and resort pay cover most Fernie files. These four cover much of the rest.</p>
+<h3>Self-employed mortgages in Fernie</h3>
+<p>Fernie has a high self-employed share: about 15.7 percent of workers in the 2021 Census, or 575 people. Many run a trade, a shop or a rental business. A lender usually works from your last two years of tax returns, after expenses. A big season after a slow one gets averaged, not taken at its best. If write-offs have shrunk your declared income, a few lenders have other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> sets them out.</p>
+<h3>Private mortgages in Fernie</h3>
+<p>Private lending in the Elk Valley tends to come up in three cases. A buyer needs to close before a sale elsewhere completes, a property doesn't suit most lenders, or income is too new to document. It's a short loan, usually a year or two, at a higher rate, and it needs a clear plan to move back to a regular lender. Any fee is shown to you in writing, on BCFSA's Form 1A, before you commit. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Building or adding units in Fernie</h3>
+<p>Since the City's June 2024 zoning change, lots over 280 square metres can hold up to four units, and lots from 250 to 280 square metres can hold three. Secondary suites and detached accessory homes are both allowed. Remember that suites, garage suites, garden suites and carriage houses can't be used for short-term rentals here. A build on a lot you own is usually a refinance, or a construction mortgage paid out in stages. Check flood and slope rules on the lot first. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the stages, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers adding a unit.</p>
+<h3>Commercial mortgages in Fernie</h3>
+<p>Accommodation and food services was Fernie's second-largest industry in the 2021 Census. If you own a business and want to buy your business premises or a mixed-use building, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. A commercial lender reads the business, the building and you. On commercial files the borrower pays my fee, and it is written down before you sign.</p>
+
 <h2>How I work with Fernie clients</h2>
 <ol>
 <li><strong>I ask how you are paid first.</strong> Mine pay, resort pay, remote work or a business each point to different lenders.</li>

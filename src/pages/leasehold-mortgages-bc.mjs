@@ -68,7 +68,7 @@ export default {
   slug: "/leasehold-mortgages-bc/",
   h1: "Leasehold mortgages in BC: buying a home on leased land",
   lede: "What a lender reads in the lease, how prepaid and yearly leases differ, where leasehold homes show up in BC, and what to check before you make an offer.",
-  crumbs: [["Home", "/"], ["Leasehold mortgages", "/leasehold-mortgages-bc/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Leasehold mortgages", "/leasehold-mortgages-bc/"]],
   nav: "/mobile-home-mortgages-bc/",
   body,
   faqs: [

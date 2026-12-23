@@ -59,6 +59,7 @@ ${cta({ title: "Want the real comparison?", text: "Book the 15-minute call. I'll
 
 export default {
   slug: "/lender-match/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Lender match", "/lender-match/"]],
   h1: "Lender match: which kind of lender and rate fits what you want?",
   lede: "Seven sliders on what matters to you: penalties, prepayment, rate, portability, equity access, a familiar name, online banking. The result names a lender type and a rate type, on the page.",
   crumb: "Lender match", nav: "/mortgage-check/", quiz: true, body,

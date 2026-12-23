@@ -56,6 +56,17 @@ ${censusTable("burnaby")}
 <p>Commission, contract, incorporated and self-employed income all work, but lenders read them differently. The <a href="/self-employed-mortgage-bc/">self-employed mortgage hub</a> explains add-backs, dividends and stated-income programs. It also covers when a fee can apply on a non-mainstream file.</p>
 <p>On a mortgage with a mainstream lender, the lender pays the broker. You pay nothing for the service.</p>
 
+<h2>Self-employed, construction, refinance and private mortgages in Burnaby</h2>
+<p>Most Burnaby files are a condo or townhouse near a town centre, or a house with a suite or laneway home. Four services come up after that.</p>
+<h3>Self-employed mortgages in Burnaby</h3>
+<p>Professional, scientific and technical services was Burnaby's largest industry in the 2021 Census, and 14.8 percent of workers were self-employed. Consultants, contractors and incorporated professionals are read through two years of tax returns, after expenses. Some lenders also look at the company's statements. Heavy write-offs shrink the income a lender sees, and some lenders have other routes, at a cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> sets out each route.</p>
+<h3>Building a laneway home in Burnaby</h3>
+<p>In 2023 Burnaby approved laneway homes, and suites in semi-detached homes, as the first phase of its Housing Choices program. A laneway home can't be stratified or sold apart from the main house. Building one on a lot you own usually means a construction mortgage paid out in stages, or a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers the federal program.</p>
+<h3>Refinancing a Burnaby home</h3>
+<p>A refinance can fund a laneway home, clear debt or help with a multigenerational purchase. Lenders usually stop at 80 percent of the home's value. Breaking a term early costs a penalty, so that's the first number I check. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
+<h3>Private mortgages in Burnaby</h3>
+<p>Private lending in Burnaby usually comes up for a presale that completes before the old home sells, newcomer income too new to document, or debts to clear while credit recovers. Expect a higher rate and a term of a year or two, with an exit planned from day one. You see any fee on BCFSA's Form 1A before you commit. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
+
 <h2>Working with me from Burnaby</h2>
 <ol>
 <li><strong>A 15-minute call</strong> to map your goals, your numbers and your timeline.</li>

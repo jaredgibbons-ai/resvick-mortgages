@@ -62,7 +62,7 @@ export default {
   slug: "/private-mortgage-lending-bc/",
   h1: "Private mortgage lending in BC: fast, expensive, and sometimes the right tool",
   lede: "Private mortgages solve time and qualification problems at a price. Here is when private is the right answer in BC, what it costs in full, and why the exit plan is the product.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["Private lending", "/private-mortgage-lending-bc/"]],
+  crumbs: [["Home", "/"], ["B lenders", "/b-lender-mortgage-bc/"], ["Private lending", "/private-mortgage-lending-bc/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

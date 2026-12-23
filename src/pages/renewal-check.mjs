@@ -44,6 +44,7 @@ ${cta({ title: "Maturity date in the next year?", text: "Book the 15-minute call
 
 export default {
   slug: "/renewal-check/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Renewal check", "/renewal-check/"]],
   h1: "Renewal check: are you ready to compare before you sign?",
   lede: "Four numbers and six questions on timing, your situation, income, flexibility and how long you're staying. Score and timeline on the page, before any form.",
   crumb: "Renewal check", nav: "/mortgage-check/", quiz: true, body,

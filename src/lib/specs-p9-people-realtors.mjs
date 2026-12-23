@@ -2,7 +2,7 @@
 export default {
   "/mortgages-for-real-estate-agents/": {
     title: "Mortgages for REALTORS® in BC | Commission Income",
-    meta: "Mortgage for real estate agents in BC: how lenders count commission income, write-offs, a PREC and a first year. A mortgage for REALTORS®, explained.",
+    meta: "How BC lenders count a real estate agent's commission income, write-offs, a PREC and a first year in the business, and what to prepare before you apply.",
     links: ["/self-employed-mortgage-bc/", "/newly-self-employed-mortgage/", "/mortgage-pre-approval-bc/", "/down-payment-guide-bc/", "/first-time-home-buyer-bc/", "/mortgage-calculators/", "/contact/"]
   }
 };

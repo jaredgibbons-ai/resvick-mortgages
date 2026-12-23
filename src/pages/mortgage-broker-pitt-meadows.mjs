@@ -65,6 +65,19 @@ ${censusTable("pitt-meadows")}
 </ul>
 <p>Treat these as search terms, not legal boundaries. What matters to a lender is the property type and the zone, not the area name. I can check both when you send me a listing.</p>
 
+<h2>Construction, private, refinance, self-employed and commercial mortgages in Pitt Meadows</h2>
+<p>Pitt Meadows is mostly farmland and floodplain, with a compact town in the middle. These five services cover the files that aren't a plain house purchase.</p>
+<h3>Construction mortgages in Pitt Meadows</h3>
+<p>The City allows garden suites, often called coach houses, at the back of many lots. Its guide says a lot with a garden suite can't also have a secondary suite, except in the R-3, R-4 and R-6 zones. On land you already own, it's a staged construction loan or a refinance. On a floodplain lot, check the flood construction level before you design anything. <a href="/construction-and-self-build-mortgages-bc/">Construction and self-build mortgages</a> covers budgets, builders and draws.</p>
+<h3>Private mortgages in Pitt Meadows</h3>
+<p>Private lending here usually comes up for a farm-zoned property most lenders won't value fully, a buyer closing before a sale completes, or income too new to document. Short terms and higher rates mean the exit plan comes first. Any fee is in writing, on BCFSA's Form 1A, before you sign. <a href="/private-mortgage-lending-bc/">How private mortgages work</a> is worth a read first.</p>
+<h3>Refinancing a Pitt Meadows home</h3>
+<p>A refinance can fund a garden suite, clear debt or release equity for a move. Most lenders cap it at 80 percent of the home's value, and on acreage some lenders count only part of the land. Mid-term, the prepayment penalty decides whether it's worth doing. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Self-employed mortgages in Pitt Meadows</h3>
+<p>About 14.5 percent of Pitt Meadows workers were self-employed in the 2021 Census, or 1,550 people. Construction was the second-largest industry, with 1,140 workers. A lender reads two years of tax returns, after expenses, and averages a strong year with a slow one. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
+<h3>Commercial and farm mortgages in Pitt Meadows</h3>
+<p>The City says it ranks sixth among BC municipalities for farm production. A working farm is agricultural lending, and the <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a> covers it. If you want to buy the building your business runs from, or a mixed-use property in town, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. On a commercial file the borrower pays my fee, and it's in writing before you sign.</p>
+
 <h2>What I do for Pitt Meadows clients</h2>
 <ol>
 <li><strong>Checks the lot before the offer.</strong> I ask about the ALR, the floodplain and suite registration. Each answer shapes the lender choice.</li>

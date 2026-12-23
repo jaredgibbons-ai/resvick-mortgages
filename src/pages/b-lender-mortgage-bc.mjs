@@ -4,8 +4,8 @@ import { short } from "../lib/short.mjs";
 const body = `
 ${short({ answer: "A B lender is a regulated lender with more flexible rules than a bank. It costs more, in rate and fees, and terms are short. Used well, it's a one- or two-year bridge back to bank pricing.", who: "Self-employed people, anyone with bruised credit or tight ratios, and anyone the bank has turned down.", next: "Read what it costs below, then <a href=\"/contact/\">contact me</a> to see if your file fits." })}
 
-<h2>What a B lender is</h2>
-<p>Canadian mortgage lending has three tiers. A lenders are the banks, credit unions and mortgage companies. They lend at mainstream rates to people who meet the standard rules on income, credit and ratios. Private lenders sit at the far end. They lend mainly against the property, at the highest cost.</p>
+<h2>What a B lender is: alternative mortgage lenders explained</h2>
+<p>B lenders are also called alternative mortgage lenders, or alternative lenders. Canadian mortgage lending has three tiers. A lenders are the banks, credit unions and mortgage companies. They lend at mainstream rates to people who meet the standard rules on income, credit and ratios. Private lenders sit at the far end. They lend mainly against the property, at the highest cost.</p>
 <p>B lenders sit in the middle. They're regulated, established financial firms. Several are publicly traded. They focus on files that are sound but don't fit the A rules for one specific reason.</p>
 <p>The B tier is sometimes called alternative lending, and that's accurate. It's a different set of rules, not a lower standard. A B lender still checks income. It still pulls credit, appraises the property and applies debt ratios. What differs is which income it counts, how much weight it gives your credit score, and how high the ratios can go. In return for that flexibility, it charges more and lends for shorter terms.</p>
 <p>This page doesn't print a rate grid, because rates in an article go stale fast. It covers who ends up at a B lender and why that's not a failure. It explains how B pricing works, fees included, and why the terms are short. And it lays out the plan to get back to A pricing, which is the whole point.</p>
@@ -67,7 +67,7 @@ export default {
   slug: "/b-lender-mortgage-bc/",
   h1: "B lender mortgages in BC: the bridge between the bank and private lending",
   lede: "B lenders exist for sound files that miss A-lender rules: bruised credit, stated income, tight ratios. Here is how they price, what the fees are, and the plan to get back to A.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["B lenders", "/b-lender-mortgage-bc/"]],
+  crumbs: [["Home", "/"], ["B lender mortgages", "/b-lender-mortgage-bc/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

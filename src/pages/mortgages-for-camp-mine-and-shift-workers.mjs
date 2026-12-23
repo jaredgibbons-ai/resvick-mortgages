@@ -135,9 +135,9 @@ ${cta({ title: "Talk to a broker who works your schedule", text: "Book a 15-minu
 
 export default {
   slug: "/mortgages-for-camp-mine-and-shift-workers/",
-  h1: "Mortgage for camp workers in BC: a mine worker and shift worker mortgage guide",
+  h1: "Mortgages for camp, mine and shift workers in BC",
   lede: "Rotations, overtime and camp pay confuse bank software. Here is how lenders read a mortgage for camp workers in BC, a mine worker mortgage and a shift worker mortgage, and how to get a file approved cleanly.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Camp, mine and shift workers", "/mortgages-for-camp-mine-and-shift-workers/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Camp, mine and shift workers", "/mortgages-for-camp-mine-and-shift-workers/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

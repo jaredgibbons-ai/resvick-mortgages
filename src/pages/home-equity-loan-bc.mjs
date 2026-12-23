@@ -68,7 +68,7 @@ export default {
   slug: "/home-equity-loan-bc/",
   h1: "Home equity loans in BC: four ways to borrow against your home, compared",
   lede: "A refinance, a HELOC, a second mortgage or a reverse mortgage. How much each lets you borrow, what it costs, and how to pick the cheapest one for your situation.",
-  crumbs: [["Home", "/"], ["Refinance", "/refinance-mortgage-bc/"], ["Home equity loans", "/home-equity-loan-bc/"]],
+  crumbs: [["Home", "/"], ["Refinancing", "/refinance-mortgage-bc/"], ["Home equity loans", "/home-equity-loan-bc/"]],
   nav: "/refinance-mortgage-bc/",
   body,
   faqs: [

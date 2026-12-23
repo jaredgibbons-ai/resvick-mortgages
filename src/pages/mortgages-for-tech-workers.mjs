@@ -128,7 +128,7 @@ export default {
   slug: "/mortgages-for-tech-workers/",
   h1: "Mortgage for tech workers in BC: stock options and remote work",
   lede: "A mortgage for tech workers in BC turns on how a lender reads bonuses, shares and contract pay. A stock options mortgage or a remote worker mortgage is workable with the right file. Here is how.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for tech workers", "/mortgages-for-tech-workers/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for tech workers", "/mortgages-for-tech-workers/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

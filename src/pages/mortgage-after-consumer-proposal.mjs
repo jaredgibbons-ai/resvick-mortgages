@@ -63,7 +63,7 @@ export default {
   slug: "/mortgage-after-consumer-proposal/",
   h1: "Getting a mortgage after a consumer proposal: buying before it is off your report",
   lede: "A consumer proposal does not shelve homeownership for six years. Here is how lenders in BC treat proposals during, just after completion and once they are behind you.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["After a consumer proposal", "/mortgage-after-consumer-proposal/"]],
+  crumbs: [["Home", "/"], ["Bad credit", "/bad-credit-mortgage-bc/"], ["After a consumer proposal", "/mortgage-after-consumer-proposal/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

@@ -56,16 +56,16 @@ export default {
     links: city("/mortgage-rates-bc/", "/mortgage-broker-langley/", "/mortgage-broker-surrey/")
   },
   "/mortgage-rates-vancouver/": {
-    title: "Mortgage Rates Vancouver | What Sets Your Rate, Explained",
+    title: "Vancouver Mortgage Rates | What Changes Your Rate Here",
     meta: "How Vancouver mortgage rates are set: property type, price and down payment all change your rate. What else to compare, and how to get your real number.",
-    specTitle: "Mortgage Rates Vancouver | What Sets Your Rate, Explained",
+    specTitle: "Vancouver Mortgage Rates | What Changes Your Rate Here",
     specMeta: "How Vancouver mortgage rates are set: property type, price and down payment all change your rate. What else to compare, and how to get your real number.",
     links: ratesLinks("/mortgage-broker-vancouver/")
   },
   "/mortgage-rates-surrey/": {
-    title: "Mortgage Rates Surrey | What Sets Your Rate, Explained",
+    title: "Surrey Mortgage Rates | What a Surrey Buyer Actually Pays",
     meta: "How Surrey mortgage rates are set for suite homes, first homes, presales and renewals, what to compare beyond the rate, and how to get your real number.",
-    specTitle: "Mortgage Rates Surrey | What Sets Your Rate, Explained",
+    specTitle: "Surrey Mortgage Rates | What a Surrey Buyer Actually Pays",
     specMeta: "How Surrey mortgage rates are set for suite homes, first homes, presales and renewals, what to compare beyond the rate, and how to get your real number.",
     links: ratesLinks("/mortgage-broker-surrey/")
   }

@@ -91,6 +91,17 @@ ${censusTable("whistler")}
 <p>Listings use many local names. The most common are Whistler Village, Upper Village, Creekside, Blackcomb Benchlands, Alpine Meadows, Emerald Estates, Whistler Cay Heights, Bayshores, Nesters, Nordic and Rainbow. You will also see Cheakamus Crossing, Function Junction, Spring Creek, Spruce Grove, Taluswood, Stonebridge, Nicklaus North and Kadenwood.</p>
 <p>Names overlap. Benchlands and Blackcomb Benchlands mean the same area. Creekside is also written Whistler Creek. Zoning and covenants can change from one street to the next, so I start with the street address.</p>
 
+<h2>Self-employed, construction, refinance and private mortgages in Whistler</h2>
+<p>Phase rules, covenants and resort pay already make Whistler files unusual. These four services come up often on top of that.</p>
+<h3>Self-employed mortgages in Whistler</h3>
+<p>Whistler has a high self-employed share: about 21.5 percent of workers in the 2021 Census. A lender reads two years of tax returns, after expenses, and averages a strong winter with a quiet shoulder season. If write-offs have cut your declared income, a few lenders offer other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them.</p>
+<h3>Construction mortgages in Whistler</h3>
+<p>Construction was Whistler's second-largest industry in the 2021 Census, with 985 workers. Since June 2024, the zoning allows small-scale multi-unit housing, which can mean a secondary suite, a carriage house, a lane or garage house, or a garden suite. A share of new units must serve local housing. Building on a lot you own usually means a construction mortgage that pays out in stages, and lenders want a budget, a builder and permits. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws.</p>
+<h3>Refinancing a Whistler home</h3>
+<p>A refinance can fund a suite, pay down debt or release equity toward a move to an unrestricted home. Most lenders cap it at 80 percent of the home's value. On a WHA home, the resale cap limits that value, so the room to borrow is smaller. If you're mid-term, the penalty comes first in the math. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
+<h3>Private mortgages in Whistler</h3>
+<p>Private lending here tends to come up for a buyer closing before a sale elsewhere completes, a Phase 2 unit with few lenders, or resort income too new to document. It's a short loan at a higher cost, and it needs a plan back to a regular lender. Any fee is shown in writing on BCFSA's Form 1A before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+
 <h2>What I do for Whistler clients</h2>
 <ol>
 <li><strong>Sorts the property first.</strong> Phase 1, Phase 2, WHA or ordinary home. That choice shapes the lender list.</li>

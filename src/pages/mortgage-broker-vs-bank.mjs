@@ -8,6 +8,11 @@ ${short({ answer: "A bank can only offer its own mortgages. A broker can compare
 <p>A mortgage broker works differently. A broker is licensed to arrange mortgages and can place one with any of the lenders the brokerage works with. I'm Joshua Resvick, a broker with Xeva Mortgage LLP, so I'm not tied to a single lender. I don't fit you to one product. I look for the lender whose rules and terms fit your situation. Then I put the options side by side so you can see them.</p>
 <p>That structural difference is the heart of the choice. Everything else on this page follows from it.</p>
 
+<h2>Mortgage broker vs bank mortgage specialist</h2>
+<p>Banks have their own mortgage people. Depending on the bank, they're called mortgage specialists, mobile mortgage specialists or mortgage advisors. Many will meet you at home or after hours, just like a broker does.</p>
+<p>The difference is the shelf. A bank mortgage specialist works for that bank, so they can only offer that bank's mortgages. Their pay often depends on the mortgages they write for it. A broker works with many lenders: banks, credit unions and monoline lenders. On most mortgages the lender you choose pays the broker, not you.</p>
+<p>A good bank specialist can be the right call. If you want to stay with your bank and its offer is strong, take it. Just know you're seeing one lender's best answer, not the market's. Want to see both? Get the specialist's offer in writing and send it to me. I'll put it beside the other lenders in your <a href="/lender-comparison-report/">Lender Comparison Report</a>.</p>
+
 <h2>Rate access</h2>
 <p>Rates are what most people ask about first. The honest answer is that the best lender for you changes. It depends on the day and your down payment. It depends on whether the mortgage is insured. It also depends on how hungry the lender is for business that week. A bank may be competitive in some situations and not in others. A broker's advantage is not a guarantee of a lower rate. It is that you can see several lenders' offers and judge for yourself. The page on <a href="/mortgage-rates-bc/">mortgage rates in BC</a> explains how rates are set and what moves them.</p>
 <p>One more point is easy to overlook. A bank's rate offer for a customer who walks in is often an opening position. If you ask for a lower one, you may get it. If you do not know what else is available, you do not know how much to ask for. A comparison gives you that information, wherever you decide to borrow.</p>
@@ -59,6 +64,7 @@ ${callout("A fair way to decide", "<p>Get the bank's offer in writing. Ask a bro
 
 export default {
   slug: "/mortgage-broker-vs-bank/",
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Broker vs bank", "/mortgage-broker-vs-bank/"]],
   h1: "Mortgage broker vs bank in BC: an honest comparison",
   lede: "A bank sells its own mortgages. A broker can compare many lenders and costs you nothing on most deals. Here is how the two really differ for BC buyers.",
   crumb: "Broker vs bank", nav: "/first-time-home-buyer-bc/", body,

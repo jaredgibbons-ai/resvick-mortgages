@@ -75,7 +75,7 @@ export default {
   slug: "/mortgage-broker-powell-river/",
   h1: "Mortgage broker in Powell River, BC: buying a home or moving to Powell River",
   lede: "Buying in Powell River, or moving to the qathet region? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the upper Sunshine Coast by phone and video from my Surrey office. Remote work, retirees, suites and ferry-access lots, explained the way a lender reads them.",
-  crumbs: [["Home", "/"], ["Cities served", "/bc-mortgage-broker-service-areas/"], ["Serving Powell River", "/mortgage-broker-powell-river/"]],
+  crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Serving Powell River", "/mortgage-broker-powell-river/"]],
   nav: "/about-joshua-resvick/",
   body,
   schema: [schema],

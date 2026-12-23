@@ -128,6 +128,7 @@ ${cta({ title: "Need the mortgage piece first?", text: "A 15-minute call is enou
 
 export default {
   slug: "/partners/",
+  crumbs: [["Home", "/"], ["About Joshua Resvick", "/about-joshua-resvick/"], ["Partners", "/partners/"]],
   h1: "REALTOR®, notary and lawyer partners for BC home buyers",
   lede: "A home purchase takes a team. Here are the REALTOR®, notaries and real estate lawyers I know, plus a plain guide to who does what.",
   crumb: "Partners", nav: "/about-joshua-resvick/", body,

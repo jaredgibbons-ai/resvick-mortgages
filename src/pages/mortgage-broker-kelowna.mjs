@@ -58,6 +58,17 @@ ${censusTable("kelowna")}
 
 ${callout("No fee on A-lender mortgages", "<p>When your mortgage is placed with an A lender, the lender pays the broker. You pay nothing for my work. Fees arise only on some B-lender, private and commercial files. BC rules require them to be disclosed in writing, on BCFSA's Form 1A, before you commit. Recreational and farm files sometimes need those lenders. If yours does, you'll know the cost in advance.</p>")}
 
+<h2>Self-employed, construction, private and commercial mortgages in Kelowna</h2>
+<p>Family homes, carriage houses, cabins and acreages each need a different Kelowna file. These four services come up often.</p>
+<h3>Self-employed mortgages in Kelowna</h3>
+<p>About 18.7 percent of Kelowna workers were self-employed in the 2021 Census, close to one in five. Business-owner files are normal here. A lender reads two years of tax returns, after expenses, and incorporated owners may be asked for the company's statements too. Write-offs lower the figure lenders use. Other routes exist, but they cost more. The <a href="/self-employed-mortgage-bc/">self-employed guide</a> covers who each route suits.</p>
+<h3>Building a carriage house in Kelowna</h3>
+<p>Kelowna adopted small-scale multi-unit zoning on March 18, 2024. It allows up to four units on most suburban lots, and five or six in core areas. The City's carriage house bulletin sets out where they're allowed, the size limits and parking. The financing is either a draw-based construction mortgage or a refinance. Two pages cover the details: <a href="/construction-and-self-build-mortgages-bc/">construction and self-build</a> and <a href="/secondary-suite-refinance/">secondary suite refinancing</a>.</p>
+<h3>Private mortgages in Kelowna</h3>
+<p>A cabin on leased land, a bare-land strata or a property without a conventional foundation can narrow the lender list. Private lending fills some of those gaps, along with income too new to document and purchases that close before a sale completes. It's a bridge, not a home for the mortgage, so the exit matters most. Any fee is in writing, on BCFSA's Form 1A, before you sign. More on how they work: <a href="/private-mortgage-lending-bc/">private mortgages in BC</a>.</p>
+<h3>Commercial mortgages in Kelowna</h3>
+<p>If you want to buy your business premises, a mixed-use building or a small commercial property, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. A commercial lender reads the business, the building and you, and usually wants more down than a home loan. Orchards and vineyards with farm income are agricultural lending, covered on the <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a>. On commercial files the borrower pays my fee, in writing before you sign.</p>
+
 <h2>Working with me from Kelowna</h2>
 <p>The process is built for distance. A 15-minute call starts it. Documents go through a secure upload link, not email.</p>
 <p>You get a written <a href="/lender-comparison-report/">Lender Comparison Report</a> showing real lender options side by side. It includes the penalty method and portability, which matter if you may sell or move during the term.</p>

@@ -74,7 +74,7 @@ export default {
   slug: "/mortgage-penalty-calculator/",
   h1: "Mortgage penalty calculator for BC borrowers",
   lede: "Estimate what it would cost to leave your mortgage early: three months' interest against both versions of the interest rate differential, as a range.",
-  crumbs: [["Home", "/"], ["Calculators", "/mortgage-calculators/"], ["Mortgage penalty calculator", "/mortgage-penalty-calculator/"]],
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Mortgage penalty calculator", "/mortgage-penalty-calculator/"]],
   nav: "/mortgage-calculators/", calc: true, body,
   faqs: [
     { q: "How is a mortgage prepayment penalty calculated?", a: "A fixed-rate lender generally charges the greater of three months' interest and the interest rate differential. Three months' interest is your balance times your rate times three twelfths. The differential is the rate gap times your balance times the months remaining. Variable penalties are usually three months' interest." },

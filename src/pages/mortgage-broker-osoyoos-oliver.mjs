@@ -71,6 +71,17 @@ ${censusTable("osoyoos-oliver")}
 <p>The South Okanagan has a dry climate and a recent record. In July 2023 the Eagle Bluff wildfire led to evacuation orders for 732 properties. Another 2,094 were on alert (Castanet, Osoyoos declares State of Emergency, July 30, 2023, read October 2026). In 2018 Osoyoos Lake flooded low-lying lakeshore areas (International Joint Commission, Osoyoos Lake Level Rising During Spring Snowmelt, May 11, 2018, read October 2026). Insurers may ask extra questions about hillside, lakeshore and rural homes. Get a quote before you remove conditions, because a lender will want proof of coverage.</p>
 <p>As of late October 2026, Osoyoos also had a water quality advisory for manganese on the Town system (Town of Osoyoos, Water Quality Advisory, October 27, 2026, read October 2026). It does not change a mortgage, but ask about water when you view a home.</p>
 
+<h2>Self-employed, reverse, private and construction mortgages in Osoyoos and Oliver</h2>
+<p>Retirees, seasonal pay and leased land already shape files here. These four services come up most often after a plain purchase.</p>
+<h3>Self-employed mortgages in Osoyoos and Oliver</h3>
+<p>About 17.3 percent of Osoyoos workers were self-employed in the 2021 Census, and 11.8 percent in Oliver. Many run a vineyard service, an orchard, a trade or a tourism business. A lender usually reads two years of tax returns and works from net income after expenses. A short, busy season gets averaged across the year. If write-offs have cut your declared income, a few lenders have other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them.</p>
+<h3>Reverse mortgages in Osoyoos and Oliver</h3>
+<p>The Osoyoos community plan puts 43 percent of residents at 65 or older, with a median age of 62.9. A <a href="/reverse-mortgage-bc/">reverse mortgage</a> lets owners 55 and over borrow against the home with no regular payments, and the loan is repaid when the home is sold. It suits some retirees and not others, because interest builds up and the equity left shrinks over time. I arrange reverse mortgages through HomeEquity Bank, and the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a> gives a first estimate.</p>
+<h3>Private mortgages in Osoyoos and Oliver</h3>
+<p>A private loan here usually comes up for a buyer closing before a sale elsewhere completes, a property most lenders won't take, or income too new to document. It runs a year or two, costs more, and needs a plan to move back to a regular lender. Any fee is shown in writing on BCFSA's Form 1A before you agree. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<h3>Building a laneway home or adding units in Osoyoos and Oliver</h3>
+<p>Both towns changed their zoning after the Province's small-scale housing rules. Osoyoos says its RS1 zone allows three to four units, depending on parcel size and servicing. Oliver says its zoning allows townhomes, triplexes and laneway homes. Building on a lot you own usually means a refinance, or a construction mortgage that pays out in stages. Land in the farmland reserve follows different rules, so check that first. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> explains the draws.</p>
+
 <h2>How I work with South Okanagan clients</h2>
 <ol>
 <li><strong>I ask how you are paid first.</strong> Wages, pensions, seasonal work, a farm or sale proceeds point to different lenders.</li>

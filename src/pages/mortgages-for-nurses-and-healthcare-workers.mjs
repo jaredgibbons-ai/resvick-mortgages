@@ -70,7 +70,7 @@ export default {
   slug: "/mortgages-for-nurses-and-healthcare-workers/",
   h1: "Mortgages for nurses and healthcare workers in BC",
   lede: "Casual lines, multiple employers and overtime confuse bank software. Here is how lenders actually read healthcare income, and how to get a file approved cleanly.",
-  crumbs: [["Home", "/"], ["First-time buyers", "/first-time-home-buyer-bc/"], ["Mortgages for nurses and healthcare workers", "/mortgages-for-nurses-and-healthcare-workers/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for nurses and healthcare workers", "/mortgages-for-nurses-and-healthcare-workers/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

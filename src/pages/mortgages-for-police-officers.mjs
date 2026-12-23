@@ -81,7 +81,7 @@ export default {
   slug: "/mortgages-for-police-officers/",
   h1: "Police officer mortgages in BC: overtime, pay steps and postings",
   lede: "Your T4 tells a bigger story than your base salary. Here is how lenders count police overtime and court time, and what RCMP postings and moves between services mean for your mortgage.",
-  crumbs: [["Home", "/"], ["First responders", "/mortgages-for-first-responders/"], ["Police officer mortgages", "/mortgages-for-police-officers/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["First responders", "/mortgages-for-first-responders/"], ["Police officer mortgages", "/mortgages-for-police-officers/"]],
   nav: "/first-time-home-buyer-bc/",
   body,
   faqs: [

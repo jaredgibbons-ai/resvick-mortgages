@@ -42,6 +42,17 @@ ${censusTable("penticton")}
 <p>Lenders care about the same few things on a rural lot. Is it mostly a home or mostly a business? How much of the value is land? Do the well, septic and road access all work? Many residential lenders cap the land value they will count and give farm buildings little value. The <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a> explains the property types.</p>
 <p>A smaller group of buyers looks at homes in manufactured home parks, which suit some retirees. A home on a rented pad is financed more like a vehicle than a house, with fewer lenders and shorter terms. The pad rent and park rules affect the file. The <a href="/mobile-home-mortgages-bc/">manufactured home page</a> walks through both cases.</p>
 
+<h2>Reverse, construction, self-employed and private mortgages in Penticton</h2>
+<p>Retirees, downsizers and second-home buyers make up much of the Penticton market. These four services come up most often.</p>
+<h3>Reverse mortgages in Penticton</h3>
+<p>Many people move to Penticton to retire. If you're 55 or over and want to stay in your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> lets you borrow against it with no regular payments, repaid when the home is sold. Interest builds up, so it suits some retirees and not others. I work through HomeEquity Bank. The <a href="/reverse-mortgage-calculator-bc/">calculator</a> gives a ballpark before we talk.</p>
+<h3>Building a carriage house in Penticton</h3>
+<p>Penticton has allowed suites and carriage homes in most residential zones since 2010, with permits. Its 2025 carriage house rules allow them in the R4-L and R4-S zones and in the rural FG, A and RC zones. A construction loan releases funds in stages. For one suite, a refinance is often simpler. <a href="/construction-and-self-build-mortgages-bc/">How construction draws work</a> and <a href="/secondary-suite-refinance/">borrowing to add a suite</a> each have their own page.</p>
+<h3>Self-employed mortgages in Penticton</h3>
+<p>About 17.5 percent of Penticton workers were self-employed in the 2021 Census, and construction was one of the top three industries. A lender reads two years of tax returns, after expenses. Seasonal tourism and farm income gets averaged across the year. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain the routes.</p>
+<h3>Private mortgages in Penticton</h3>
+<p>Private lending here usually comes up in three cases. The home is in a manufactured home park, an orchard property isn't valued fully, or a purchase closes before a sale elsewhere. Think of it as a year or two at a higher rate while the file gets fixed. BCFSA's Form 1A shows any fee up front. For how the exit works, see <a href="/private-mortgage-lending-bc/">private mortgage lending in BC</a>.</p>
+
 <h2>How I work with South Okanagan clients</h2>
 <ol>
 <li><strong>I name the property type first.</strong> Before you offer, I ask whether the place is a plain house, has a suite, sits on farmland or is rented by the night. That one answer narrows the lender list.</li>

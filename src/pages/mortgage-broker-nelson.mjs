@@ -78,7 +78,7 @@ export default {
   slug: "/mortgage-broker-nelson/",
   h1: "Mortgage broker in Nelson, BC: buying a home or moving to Nelson",
   lede: "Buying in Nelson, or moving to the West Kootenay? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Nelson by phone and video from my Surrey office. Remote work, heritage homes, laneway houses and the short-term rental cap, explained the way a lender reads them.",
-  crumbs: [["Home", "/"], ["Cities served", "/bc-mortgage-broker-service-areas/"], ["Serving Nelson", "/mortgage-broker-nelson/"]],
+  crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Serving Nelson", "/mortgage-broker-nelson/"]],
   nav: "/about-joshua-resvick/",
   body,
   schema: [schema],

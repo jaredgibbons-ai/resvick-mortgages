@@ -133,6 +133,7 @@ export const SLUGS = `/
 /mortgage-for-contractors/
 /mortgage-payment-deferral/
 /mortgage-penalty-calculator/
+/mortgage-renewal-calculator/
 /mortgage-pre-approval-bc/
 /mortgage-rate-hold/
 /bank-of-canada-rate-announcement-dates/
@@ -148,6 +149,7 @@ export const SLUGS = `/
 /mortgages-during-separation-and-divorce/
 /mortgages-for-first-responders/
 /mortgages-for-police-officers/
+/mortgages-by-profession/
 /mortgages-for-military-and-veterans/
 /mortgages-for-nurses-and-healthcare-workers/
 /mortgages-for-single-parents/

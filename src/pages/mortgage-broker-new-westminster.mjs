@@ -38,6 +38,17 @@ ${censusTable("new-westminster")}
 <p>The City has also set up an infill housing program under new provincial rules. For lots of 280 square metres or less, it allows three units. Larger lots can hold four, and larger lots within 400 metres of frequent bus stops can hold six. (City of New Westminster, Small Scale Multi Unit Housing page, read October 2026.) That opens options for owners and for investors. It also means a lender will want to know which units are permitted and which are only planned.</p>
 <p>For qualifying, the test is simple. Is the suite permitted, and is the rent documented? A permitted suite lets many lenders count part of the rent. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> shows the two common methods. If you already own the house, the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers borrowing to add a unit.</p>
 
+<h2>Self-employed, commercial, construction and private mortgages in New Westminster</h2>
+<p>New Westminster files start with the building: condo towers, older walk-ups, townhomes and houses with room for a laneway home. These four services come up after that.</p>
+<h3>Self-employed mortgages in New Westminster</h3>
+<p>About 12.0 percent of New Westminster workers were self-employed in the 2021 Census, a low share for the region. If you're one of them, a lender reads your last two years of tax returns, after expenses. Incorporated owners may also be asked for the company's statements. When write-offs pull the number down, a handful of lenders offer other programs, priced higher. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> sets out each route.</p>
+<h3>Commercial mortgages in New Westminster</h3>
+<p>If you want to buy the building your business runs from, a storefront with apartments above, or a small mixed-use property, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. A commercial lender reads the business and the building as well as you, and it usually wants a larger down payment than a home loan. On commercial files the borrower pays my fee, and it's written down before you sign.</p>
+<h3>Building a laneway home or infill in New Westminster</h3>
+<p>A New Westminster house can have one secondary suite, and most single detached lots can also hold a laneway or carriage house. The City's infill program allows up to six units, such as suites, laneway homes, triplexes and quadplexes. Lenders fund a build in stages as the work is done, and a smaller job can be a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction guide</a> covers the draws, and the <a href="/secondary-suite-refinance/">suite refinance page</a> covers adding a unit.</p>
+<h3>Private mortgages in New Westminster</h3>
+<p>Private lending here usually comes up in three cases. An older strata building has a large special levy, a buyer closes before a sale completes, or income is too new to document. It's short and costs more, and the plan back to a regular lender matters most. You see any fee on BCFSA's Form 1A before you commit. Read <a href="/private-mortgage-lending-bc/">how private mortgages work</a> before you sign one.</p>
+
 <h2>How I work with New Westminster clients</h2>
 <ol>
 <li><strong>I look at the property early.</strong> I ask what the building is, how old it is and whether anything unusual attaches to it, so surprises come before the offer rather than after.</li>

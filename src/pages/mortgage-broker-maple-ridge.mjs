@@ -40,6 +40,17 @@ ${censusTable("maple-ridge")}
 <p>That matters when you are buying a country property. Land in the reserve has its own rules about what can be built and used. A lender cares about the same things you should. Is the property mainly a home or mainly a business? How much of the value is land? Do the well and septic system work?</p>
 <p>Many residential lenders limit how much land value they will count, and some decline farm buildings. Others, including some B lenders, are more flexible. The <a href="/farm-and-alr-mortgages-bc/">farm and ALR mortgage page</a> explains the property types. If you plan to renovate after you buy, the <a href="/purchase-plus-improvements/">purchase plus improvements page</a> shows how the money can be added to the mortgage.</p>
 
+<h2>Construction, private, self-employed and refinance mortgages in Maple Ridge</h2>
+<p>Commuter townhomes, homes with suites and rural acreage make up most Maple Ridge files. These four services come up often too.</p>
+<h3>Construction mortgages in Maple Ridge</h3>
+<p>Maple Ridge has allowed detached garden suites since 2008. Urban lots on city water and sewer can often hold more than one extra unit now, including a coach house. Builds are funded in stages, and the lender inspects before each draw. On a rural lot, the well, the septic and the ALR all change the file. See <a href="/construction-and-self-build-mortgages-bc/">how construction mortgages pay out</a>.</p>
+<h3>Private mortgages in Maple Ridge</h3>
+<p>Private lending here tends to come up in three cases. An acreage isn't valued fully, a buyer closes before a sale completes, or debts need clearing while credit recovers. Rates are higher and terms short, so the way back to a bank is part of the plan. The BCFSA Form 1A lists any fee before you agree. <a href="/private-mortgage-lending-bc/">Private mortgage lending</a> covers the details.</p>
+<h3>Self-employed mortgages in Maple Ridge</h3>
+<p>Construction was Maple Ridge's largest industry in the 2021 Census, and 15.5 percent of workers were self-employed. A lender reads two years of tax returns, after expenses, and averages a busy year with a slow one. Heavy write-offs shrink the income a lender sees, and some lenders have other routes, at a cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> and the <a href="/mortgage-for-contractors/">contractor page</a> explain them.</p>
+<h3>Refinancing a Maple Ridge home</h3>
+<p>A refinance can pay for a suite, clear debt or release equity for a move. Most lenders cap it at 80 percent of the home's value, and on acreage some lenders count only part of the land. If you're mid-term, the penalty comes first. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers borrowing to add a unit.</p>
+
 <h2>What I do for Maple Ridge clients</h2>
 <ol>
 <li><strong>Sorts out the property type first.</strong> Before the offer, I check whether the home is a plain residence, has a suite or sits on land that changes the lending rules.</li>

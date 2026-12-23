@@ -99,7 +99,7 @@ export default {
   slug: "/commercial-mortgages-bc/",
   h1: "Commercial mortgages in BC: how financing your property works",
   lede: "Down payment, how lenders read the income, CMHC-insured and conventional loans, what it costs, what to bring and how long it takes.",
-  crumbs: [["Home", "/"], ["Commercial mortgages", "/commercial-mortgages-bc/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Commercial mortgages", "/commercial-mortgages-bc/"]],
   nav: "/investment-property-mortgages-bc/",
   body,
   faqs: [

@@ -77,7 +77,7 @@ export default {
   slug: "/mortgage-for-contractors/",
   h1: "Mortgages for contractors and tradespeople in BC",
   lede: "Contract income, seasonal work and your own corporation. How lenders read a trades file, how to prove the income you actually earn, and which lender type fits which situation.",
-  crumbs: [["Home", "/"], ["Self-employed", "/self-employed-mortgage-bc/"], ["Mortgages for contractors and tradespeople", "/mortgage-for-contractors/"]],
+  crumbs: [["Home", "/"], ["Mortgages by profession", "/mortgages-by-profession/"], ["Mortgages for contractors and tradespeople", "/mortgage-for-contractors/"]],
   nav: "/self-employed-mortgage-bc/",
   body,
   faqs: [

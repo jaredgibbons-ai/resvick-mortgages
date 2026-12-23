@@ -182,21 +182,18 @@ thead th{font-weight:600;color:var(--ink);border-bottom:2px solid var(--ink)}tr:
 td.num,th.num{text-align:right;padding-right:0;padding-left:12px}@media(max-width:479px){table{font-size:14.5px}th,td{padding-right:8px}td.num,th.num{padding-left:8px;padding-right:0}td.num:last-child,th.num:last-child{padding-right:0}}
 
 /* closing prompt inside an article, and the closing band */
-.cta-block{margin:44px 0;border-top:3px solid var(--spruce);padding:22px 0 0;display:grid;gap:16px;align-items:center}
-.cta-block h2{font:800 clamp(28px,3vw,36px)/1.12 var(--display)!important;margin:0 0 8px!important}.cta-block p{margin:0}
+.cta-block{margin:44px 0;border-top:3px solid var(--spruce);padding:22px 0 0;display:grid;gap:16px;align-items:center}.cta-block h2,.cta-block .cta-t{font:800 clamp(28px,3vw,36px)/1.12 var(--display)!important;margin:0 0 8px!important}.cta-block p{margin:0}
 @media(min-width:760px){.cta-block{grid-template-columns:1fr auto;gap:36px}}
 .close{background:var(--spruce);color:var(--on-spruce);margin-top:52px;padding:36px 0 40px}
 @media(min-width:900px){.close{padding:48px 0}}
 .close-in{display:grid;gap:28px}
-.close .cta-block{margin:0;border:0;padding:0;display:block}
-.close .cta-block h2{margin:0 0 10px!important;color:#fff;font-size:clamp(30px,3.6vw,44px)!important;line-height:1.08!important;max-width:16ch}
+.close .cta-block{margin:0;border:0;padding:0;display:block}.close .cta-block h2,.close .cta-block .cta-t{margin:0 0 10px!important;color:#fff;font-size:clamp(30px,3.6vw,44px)!important;line-height:1.08!important;max-width:16ch}
 .close .cta-block p{color:var(--on-spruce-2);max-width:40ch;margin:0}
 .close-btns{display:flex;flex-wrap:wrap;gap:14px 12px;margin-top:22px}
 .close-who{display:flex;gap:16px;align-items:center;margin:0 0 18px!important;font:500 15.5px/1.35 var(--ui);color:var(--on-spruce-2)}
 .close-who img{width:64px;height:64px;object-fit:cover;border-radius:var(--r);border:2px solid var(--marker);display:block}
 .close-who b{display:block;color:#fff;font-weight:600;font-size:17px}
-.close .callback{margin:0;padding:0;background:none;border:0;border-top:1px solid #5B7399;padding-top:24px;display:grid;gap:12px;color:var(--on-spruce)}
-.close .callback h2{font:700 26px/1.15 var(--display);margin:0;color:#fff}
+.close .callback{margin:0;padding:0;background:none;border:0;border-top:1px solid #5B7399;padding-top:24px;display:grid;gap:12px;color:var(--on-spruce)}.close .callback h2,.close .callback .cb-t{font:700 26px/1.15 var(--display);margin:0;color:#fff}
 .close .callback .small,.close .callback .form-msg{color:var(--on-spruce-2)}
 .close .callback a{color:#fff}
 .close a:hover{background:none;text-decoration-color:var(--marker)}
@@ -439,3 +436,10 @@ td.num,th.num{text-align:right;padding-right:0;padding-left:12px}@media(max-widt
 details.small>summary{min-height:24px;padding:3px 0;cursor:pointer}
 .qz-why>summary{min-height:24px;padding-top:3px;padding-bottom:3px}
 .contact-grid a{display:inline-block;padding:4px 0;min-height:24px}
+
+/* CTA widget titles are paragraphs, not headings (SEO audit, Dec 2026): keep the look of the old h2. */
+.cta-block .cta-t,.callback .cb-t{letter-spacing:-.02em;text-wrap:balance;color:var(--ink)}
+.close .cta-block .cta-t,.close .callback .cb-t{color:#fff;letter-spacing:normal}
+.close .cta-block .cta-t{max-width:16ch}
+.hero .byline{font:400 15px/1.45 var(--ui);color:var(--muted);margin:14px 0 0}
+.hero .byline a{color:inherit;text-decoration:underline;text-underline-offset:2px}

@@ -43,6 +43,17 @@ ${censusTable("saanich")}
 <p>Two kinds of buyer often look at homes near the University of Victoria. One is a household that wants a house with a rentable suite. The other is a family helping a student buy. Both bring paperwork.</p>
 <p>A parent who signs on is taking on the whole debt, and it counts against their own borrowing. The <a href="/mortgage-with-a-cosigner/">co-signer page</a> explains the roles, and the <a href="/gifted-down-payment/">gifted down payment page</a> covers the simpler option of a gift instead.</p>
 
+<h2>Self-employed, refinance, construction and reverse mortgages in Saanich</h2>
+<p>Saanich runs from university neighbourhoods to farms on the Peninsula. These four services come up most, and people search for the first two by name.</p>
+<h3>Self-employed mortgages in Saanich</h3>
+<p>About 17.1 percent of Saanich workers were self-employed in the 2021 Census. A lender reads your last two years of tax returns, after expenses, and averages a strong year with a slow one. Some lenders add back certain expenses, and others offer programs that cost more. Each option is on the <a href="/self-employed-mortgage-bc/">self-employed page</a>.</p>
+<h3>Refinancing a Saanich home</h3>
+<p>A refinance can fund a garden suite, clear debt or release equity for a downsize. Most lenders cap it at 80 percent of the home's value, and on rural acreage many count only part of the land. A penalty can wipe out the gain, so I work it out first. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
+<h3>Building a garden suite in Saanich</h3>
+<p>Saanich has dropped the owner-occupancy rule for both secondary and garden suites, and both can be on the same property. Garden suites can't be used for short-term rentals. Outside the urban boundary, a lot is allowed one secondary suite. Lenders fund a build in stages as the work is done, and a smaller job can be a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> walks through each draw.</p>
+<h3>Reverse mortgages in Saanich</h3>
+<p>Retired homeowners living on pensions and savings are a big group in Saanich. If you're 55 or over and want to stay put, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when the home is sold. Interest builds up, so the equity left shrinks over time. These go through HomeEquity Bank, and a first estimate takes a minute on the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+
 <h2>What I do for Saanich clients</h2>
 <ol>
 <li><strong>Checks the property first.</strong> Inside or outside the boundary, suite or no suite, house or acreage. Each answer changes the lender list.</li>

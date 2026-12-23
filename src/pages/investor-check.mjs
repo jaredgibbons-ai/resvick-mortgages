@@ -57,6 +57,7 @@ ${cta({ title: "Ready to run a real property through the numbers?", text: "Bring
 
 export default {
   slug: "/investor-check/",
+  crumbs: [["Home", "/"], ["Calculators and tools", "/mortgage-calculators/"], ["Investor check", "/investor-check/"]],
   h1: "Investor check: are you ready to buy a rental property?",
   lede: "Ten questions on reserves, intent, strength and experience. Score, band and a recommended focus on the page, before any form.",
   crumb: "Investor check", nav: "/mortgage-check/", quiz: true, body,

@@ -47,6 +47,17 @@ ${censusTable("langford")}
 <p>Not every Westshore property sits on a city lot. Metchosin and the Highlands tend to have larger, more rural parcels. Those can come with wells, septic systems and rules about what can be built. Lenders may ask for water tests and septic reports, and some limit the land value they will count.</p>
 <p>If you are looking at a larger lot, read the <a href="/farm-and-alr-mortgages-bc/">farm and ALR mortgage page</a>. Name the property type to me before you write an offer, so the financing condition you ask for is realistic.</p>
 
+<h2>Self-employed, construction, refinance and private mortgages in Langford</h2>
+<p>New builds, stratas and suites make up most Westshore files. These four services come up next.</p>
+<h3>Self-employed mortgages in Langford</h3>
+<p>About 13.1 percent of Langford workers were self-employed in the 2021 Census. A lender reads your last two years of tax returns, after expenses, not your invoices. If write-offs have pulled your declared income down, a few lenders offer other routes at a higher cost. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains them, and the <a href="/mortgage-for-contractors/">contractor page</a> covers trades.</p>
+<h3>Building a garden or carriage suite in Langford</h3>
+<p>Langford's zoning names three kinds of suite: secondary, garden and carriage. Lots of 280 square metres or less can hold up to three units, and larger lots more. Building on a lot you own usually means a refinance, or a construction mortgage that pays out in stages as the work is done. A permitted suite can then help you qualify, because a lender may count part of the rent. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> and the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> explain both.</p>
+<h3>Refinancing a Langford home</h3>
+<p>If you've built up equity, a refinance can fund a suite, clear debt or help with a move up. Most lenders cap it at 80 percent of the home's value. If you're mid-term, the penalty comes first in the math. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
+<h3>Private mortgages in Langford</h3>
+<p>Private lending on the Westshore usually comes up in three cases. A presale completes before the old home sells, a rural lot sits in a neighbouring district, or income is too new to document. It's short and costs more, and it needs a plan back to a regular lender. Any fee is set out in writing on BCFSA's Form 1A before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+
 <h2>How I help Westshore clients</h2>
 <ol>
 <li><strong>Starts with the home.</strong> New build, strata, suite or acreage each point to different lenders, so I sort that out before any application goes in.</li>

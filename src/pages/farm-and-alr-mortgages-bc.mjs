@@ -77,7 +77,7 @@ export default {
   slug: "/farm-and-alr-mortgages-bc/",
   h1: "Farm and ALR land mortgages in BC: acreages, hobby farms and agricultural lending",
   lede: "Where residential lending stops and agricultural lending starts, what the Agricultural Land Reserve changes, why lenders cap the acreage they value, and where Farm Credit Canada fits.",
-  crumbs: [["Home", "/"], ["Investors", "/investment-property-mortgages-bc/"], ["Farm and ALR land mortgages", "/farm-and-alr-mortgages-bc/"]],
+  crumbs: [["Home", "/"], ["Resources", "/resources/"], ["Farm and ALR land mortgages", "/farm-and-alr-mortgages-bc/"]],
   nav: "/investment-property-mortgages-bc/", body,
   faqs: [
     { q: "Can I get a regular mortgage on land in the ALR?", a: "Usually yes, if there is a home on it and the property is used as a residence. Being in the Agricultural Land Reserve restricts non-farm uses, subdivision and house size rather than preventing you from living there or financing the home. Lenders value the house and a limited amount of land, and they will not assume that any ALC application for subdivision, exclusion or non-farm use will be approved." },

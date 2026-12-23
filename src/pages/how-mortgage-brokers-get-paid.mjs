@@ -78,6 +78,7 @@ ${callout("The short version", "<p>On A-lender mortgages, the lender pays and yo
 
 export default {
   slug: "/how-mortgage-brokers-get-paid/",
+  crumbs: [["Home", "/"], ["About Joshua Resvick", "/about-joshua-resvick/"], ["How brokers get paid", "/how-mortgage-brokers-get-paid/"]],
   h1: "How mortgage brokers get paid in BC",
   lede: "On most mortgages the lender pays the broker, and you pay nothing. Fees arise only on B-lender, private and commercial files, and are disclosed in writing first.",
   crumb: "How brokers get paid", nav: "/about-joshua-resvick/", body,
