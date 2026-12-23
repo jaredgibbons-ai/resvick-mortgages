@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and what kind of home you want."
 })}
 <p>Prince Rupert sits on Kaien Island on BC's north coast. The Port Authority lists six terminals, from containers and grain to cruise ships and wood pellets. It says the port directly supports 3,300 full-time jobs, plus about 4,200 indirect and induced jobs (Prince Rupert Port Authority, Economic Impact, read October 2026). That puts a lot of household income in one place. It also means a mortgage here often turns on how a lender reads port, rail and shift pay.</p>
-<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage. Before brokering, I spent five years as an underwriter, so I've sat on the lender's side of files built on port, rail and project pay. My office is in Surrey, and Prince Rupert and North Coast clients work with me by phone, video and secure upload. I don't have a Prince Rupert office. You can <a href="/contact/">book a 15-minute call</a> from home or from a job site.</p>
+<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage LLP. Before brokering, I spent five years as an underwriter, so I've sat on the lender's side of files built on port, rail and project pay. My office is in Surrey, and Prince Rupert and North Coast clients work with me by phone, video and secure upload. I don't have a Prince Rupert office. You can <a href="/contact/">book a 15-minute call</a> from home or from a job site.</p>
 
 ${ratesStrip()}
 
@@ -84,7 +84,7 @@ ${cta({ title: "Talk to a broker who serves Prince Rupert", text: "Book a 15-min
 export default {
   slug: "/mortgage-broker-prince-rupert/",
   h1: "Mortgage broker in Prince Rupert, BC: buying a home or moving north",
-  lede: "Buying a home in Prince Rupert or Port Edward, or moving north for port, rail or health care work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the North Coast from my Surrey office by phone and video. Shift pay, older homes, suites and muskeg lots, explained the way an underwriter reads them.",
+  lede: "Buying a home in Prince Rupert or Port Edward, or moving north for port, rail or health care work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the North Coast from my Surrey office by phone and video. Shift pay, older homes, suites and muskeg lots, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Prince Rupert", "/mortgage-broker-prince-rupert/"]],
   nav: "/about-joshua-resvick/",
   body,

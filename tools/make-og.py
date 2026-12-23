@@ -13,6 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(ROOT, "src/assets/img/og-default.jpg")
 OUT = os.path.join(ROOT, "src/assets/img/og")
 PANEL_X, PANEL_W = 72, 640          # text column inside the navy panel (panel is ~780px wide)
+FOOT = ("Joshua Resvick, Mortgage Broker", "Xeva Mortgage LLP")
 WHITE, SOFT, MARKER = (245, 246, 248), (201, 208, 219), (240, 210, 75)
 
 
@@ -41,6 +42,13 @@ def wrap(name, draw, font_path):
     return lines, fit(draw, lines, font_path, 104, 60, PANEL_W)
 
 
+def draw_foot(d, foot, reg, bold):
+    """Brokerage name first, bold and white (BCFSA: clear and prominent), then Joshua's name."""
+    broker, brokerage = foot
+    d.text((PANEL_X, 630 - 112), brokerage, font=ImageFont.truetype(bold, 36), fill=WHITE)
+    d.text((PANEL_X, 630 - 64), broker, font=ImageFont.truetype(reg, 26), fill=SOFT)
+
+
 def card(kicker, name, foot, fonts, out):
     img = Image.open(BASE).convert("RGB")
     d = ImageDraw.Draw(img)
@@ -57,8 +65,7 @@ def card(kicker, name, foot, fonts, out):
         y += line_h
     y += 30
     d.rectangle([PANEL_X, y, PANEL_X + 96, y + 8], fill=MARKER)
-    f = ImageFont.truetype(reg, 28)
-    d.text((PANEL_X, 630 - 72), foot, font=f, fill=SOFT)
+    draw_foot(d, foot, reg, bold)
     img.save(out, "JPEG", quality=84, optimize=True, progressive=True)
 
 
@@ -97,8 +104,7 @@ def page_card(kicker, name, foot, fonts, out):
         y += line_h
     y += 30
     d.rectangle([PANEL_X, y, PANEL_X + 96, y + 8], fill=MARKER)
-    f = ImageFont.truetype(reg, 28)
-    d.text((PANEL_X, 630 - 72), foot, font=f, fill=SOFT)
+    draw_foot(d, foot, reg, bold)
     img.save(out, "JPEG", quality=84, optimize=True, progressive=True)
 
 
@@ -107,13 +113,13 @@ def main():
         # python3 tools/make-og.py --pages labels.json /path/to/fonts  (labels: [{key, kicker, name}]) -> og/<key>.jpg
         items, fonts = json.load(open(sys.argv[2])), sys.argv[3]
         for it in items:
-            page_card(it["kicker"], it["name"], "Joshua Resvick  ·  Xeva Mortgage", fonts, os.path.join(OUT, it["key"] + ".jpg"))
+            page_card(it["kicker"], it["name"], FOOT, fonts, os.path.join(OUT, it["key"] + ".jpg"))
         print(f"wrote {len(items)} page images to {OUT}")
         return
     cities = json.load(open(sys.argv[1]))
     fonts = sys.argv[2]
     os.makedirs(OUT, exist_ok=True)
-    foot = "Joshua Resvick  ·  Xeva Mortgage"
+    foot = FOOT
     for key, name in cities.items():
         card("Mortgage broker serving", name, foot, fonts, os.path.join(OUT, key + ".jpg"))
     # Hubs: the cities hub and region hubs that are not in CITY_NAME.

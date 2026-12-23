@@ -74,7 +74,7 @@ def box(title, paras, aw=W - 2 * M):
     return KeepTogether([Spacer(1, 6), t])
 
 FOOT = [
-  "Resvick Mortgages, Joshua Resvick, Mortgage Broker, Xeva Mortgage, #106, 2626 Croydon Drive, Surrey, BC",
+  "Xeva Mortgage LLP  |  Joshua Resvick, Mortgage Broker  |  #106, 2626 Croydon Drive, Surrey, BC",
   "BCFSA Brokerage Licence #X300203  |  Broker Licence #MB503619",
   "778.882.5674  |  joshua@resvickmortgages.com  |  resvickmortgages.com  |  General information, not advice on your file.",
 ]
@@ -92,7 +92,9 @@ def make_canvas(title):
                 self.setStrokeColor(RULE); self.setLineWidth(0.6); self.line(M, 66, W - M, 66)
                 self.setFillColor(MUTED); self.setFont("Helvetica", 7.4)
                 y = 51
-                for ln in FOOT: self.drawString(M, y, ln); y -= 10
+                for i, ln in enumerate(FOOT):
+                    self.setFillColor(INK if i == 0 else MUTED); self.setFont("Helvetica-Bold" if i == 0 else "Helvetica", 9 if i == 0 else 7.4)
+                    self.drawString(M, y, ln); y -= 10
                 self.drawString(M, 20, title + "  |  Figures checked " + CHECKED + ". Rules change, so confirm before you rely on them.")
                 if n > 1: self.drawRightString(W - M, 20, "Page %d of %d" % (self._pageNumber, n))
                 super().showPage()

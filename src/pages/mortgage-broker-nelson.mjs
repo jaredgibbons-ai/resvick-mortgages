@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you earn your income and what kind of home you want."
 })}
 <p>Nelson sits on the West Arm of Kootenay Lake, in the Selkirk Mountains. It's compact, but it draws people from far away: a heritage downtown, a ski hill, and a strong arts and outdoors scene. Many buyers move here from bigger cities, and some bring their jobs with them.</p>
-<p>I'm Joshua Resvick, a broker with Xeva Mortgage. I spent five years as an underwriter at a lender before I switched sides, so I know how lenders weigh unusual incomes and older homes. I work from Surrey and serve Nelson clients remotely. There's no Nelson office. A <a href="/contact/">15-minute call</a> is the place to start.</p>
+<p>I'm Joshua Resvick, a broker with Xeva Mortgage LLP. I spent five years as an underwriter at a lender before I switched sides, so I know how lenders weigh unusual incomes and older homes. I work from Surrey and serve Nelson clients remotely. There's no Nelson office. A <a href="/contact/">15-minute call</a> is the place to start.</p>
 
 ${ratesStrip()}
 
@@ -77,7 +77,7 @@ ${cta({ title: "Talk to a broker who serves Nelson", text: "Book a 15-minute cal
 export default {
   slug: "/mortgage-broker-nelson/",
   h1: "Mortgage broker in Nelson, BC: buying a home or moving to Nelson",
-  lede: "Buying in Nelson, or moving to the West Kootenay? I'm Joshua Resvick, with Xeva Mortgage, and I serve Nelson by phone and video from my Surrey office. Remote work, heritage homes, laneway houses and the short-term rental cap, explained the way a lender reads them.",
+  lede: "Buying in Nelson, or moving to the West Kootenay? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Nelson by phone and video from my Surrey office. Remote work, heritage homes, laneway houses and the short-term rental cap, explained the way a lender reads them.",
   crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Serving Nelson", "/mortgage-broker-nelson/"]],
   nav: "/about-joshua-resvick/",
   body,

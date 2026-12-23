@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me the street, the home type and your plan."
 })}
 <p>Saanich wraps around the north and east sides of Victoria. Part of it feels like the city, with older house neighbourhoods and the University of Victoria. Farther north it turns rural, with farms and large lots on the Saanich Peninsula. Central Saanich, North Saanich and Sidney sit beside it on the same peninsula.</p>
-<p>I'm Joshua Resvick, a mortgage broker at Xeva Mortgage, licensed by BCFSA. I spent five years as an underwriter first, then ten as a broker, and have funded over 1,000 mortgages. My office is in Surrey. I have no Saanich branch and don't need one, because files are handled by phone, video and secure uploads. <a href="/contact/">Book a 15-minute call</a> to begin.</p>
+<p>I'm Joshua Resvick, a mortgage broker at Xeva Mortgage LLP, licensed by BCFSA. I spent five years as an underwriter first, then ten as a broker, and have funded over 1,000 mortgages. My office is in Surrey. I have no Saanich branch and don't need one, because files are handled by phone, video and secure uploads. <a href="/contact/">Book a 15-minute call</a> to begin.</p>
 
 ${ratesStrip()}
 
@@ -71,7 +71,7 @@ ${cta({ title: "Talk to a broker who serves Saanich", text: "Book a 15-minute ca
 export default {
   slug: "/mortgage-broker-saanich/",
   h1: "Mortgage broker serving Saanich and the Saanich Peninsula, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Saanich and the Peninsula by phone and video. Suites, garden suites, acreage, downsizers and renewals, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Saanich and the Peninsula by phone and video. Suites, garden suites, acreage, downsizers and renewals, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Saanich", "/mortgage-broker-saanich/"]],
   nav: "/about-joshua-resvick/",
   body,

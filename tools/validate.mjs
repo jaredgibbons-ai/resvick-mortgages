@@ -57,7 +57,10 @@ for (const file of files) {
   for (const re of BANNED) if (re.test(html.replace(/<script[^>]*ld\+json[\s\S]*?<\/script>/g, "")) ) E(slug, `banned string ${re}`);
   if (!/BCFSA Brokerage Licence #X300203/.test(html)) E(slug, "footer licence line missing");
   if (!/Broker Licence #MB503619/.test($("footer").text())) E(slug, "footer broker licence number missing");
-  if (!/Xeva Mortgage/.test($("footer").text())) E(slug, "footer brokerage line missing");
+  // Brokerage name (Xeva + BCFSA, Dec 2026): the full legal name in the header, the footer and everywhere else it appears.
+  if (!/Xeva Mortgage LLP/.test($(".site-header .brand-sub").text())) E(slug, "header brokerage name missing (Xeva Mortgage LLP)");
+  if (!/Xeva Mortgage LLP/.test($("footer .ftr-brokerage").text())) E(slug, "footer brokerage line missing (Xeva Mortgage LLP)");
+  if (/Xeva(?! Mortgage LLP)/i.test(html)) E(slug, "brokerage name shortened: write Xeva Mortgage LLP in full");
   if (!$('footer a[href="/privacy/"]').length) E(slug, "footer privacy link missing");
   if (!spec.exempt && !$(".cta-block").length) E(slug, "no closing CTA");
   if (!spec.noindex && $('meta[name="robots"]').length) E(slug, "unexpected robots meta");
