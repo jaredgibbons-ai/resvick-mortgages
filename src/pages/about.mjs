@@ -3,7 +3,7 @@ import { SITE, cta } from "../lib/site.mjs";
 import { short } from "../lib/short.mjs";
 
 const photo = fs.existsSync("src/assets/img/josh-about.webp")
-  ? `<figure class="hero-portrait"><img src="/assets/img/josh-about-720.webp" srcset="/assets/img/josh-about-720.webp 720w, /assets/img/josh-about-1080.webp 1080w" sizes="(max-width: 900px) 70vw, 340px" width="720" height="1080" alt="Joshua Resvick, mortgage broker at Xeva Mortgage" fetchpriority="high"></figure>`
+  ? `<figure class="hero-portrait"><img src="/assets/img/josh-about-720.webp" srcset="/assets/img/josh-about-720.webp 720w, /assets/img/josh-about-1080.webp 1080w" sizes="(max-width: 900px) 70vw, 340px" width="720" height="1080" alt="Joshua Resvick, mortgage broker at Xeva Mortgage LLP" fetchpriority="high"></figure>`
   : "";
 
 const hero = `<div class="hero-copy"><h1>Joshua Resvick, mortgage broker in Surrey, BC</h1>
@@ -11,10 +11,10 @@ const hero = `<div class="hero-copy"><h1>Joshua Resvick, mortgage broker in Surr
 <div class="hero-actions"><a class="btn" href="${SITE.book}" data-evt="book_call_click">Book a 15-minute call</a></div></div>${photo}`;
 
 const body = `
-${short({ answer: "I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as an underwriter, then ten as a broker, and I've funded over 1,000 mortgages.", who: "You're in BC and want to know who you'd be working with before you call.", next: "Book a free <a href=\"https://cal.com/resvickmortgages/mortgage-advice\">15-minute call</a>, or read <a href=\"/how-mortgage-brokers-get-paid/\">how brokers get paid</a> first." })}
+${short({ answer: "I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as an underwriter, then ten as a broker, and I've funded over 1,000 mortgages.", who: "You're in BC and want to know who you'd be working with before you call.", next: "Book a free <a href=\"https://cal.com/resvickmortgages/mortgage-advice\">15-minute call</a>, or read <a href=\"/how-mortgage-brokers-get-paid/\">how brokers get paid</a> first." })}
 
 <h2>Who I am</h2>
-<p>I'm the broker behind Resvick Mortgages. I work under Xeva Mortgage. My office is in Surrey, British Columbia. I work with clients across the province, online and by phone.</p>
+<p>I'm the broker behind Resvick Mortgages. I work under Xeva Mortgage LLP. My office is in Surrey, British Columbia. I work with clients across the province, online and by phone.</p>
 <p>I've been a mortgage broker for ten years. Before that, I was a mortgage underwriter for five years. I've funded over 1,000 mortgages.</p>
 <p>I work directly with every client. There's no call centre between you and me. No junior hands off your file. No team of strangers learns your story from scratch. When you call, you get me.</p>
 
@@ -36,7 +36,7 @@ ${short({ answer: "I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. 
 <div class="band">
 <p><strong>Over 1,000</strong> mortgages funded by me.</p>
 <p><strong>Ten years</strong> as a mortgage broker, after <strong>five years</strong> as a mortgage underwriter.</p>
-<p><strong>$14B+</strong> in funded volume is a figure Xeva Mortgage, the brokerage, cites for the whole firm. It's not my personal total. It's here so you know the size of the organization behind the licence.</p>
+<p><strong>$14B+</strong> in funded volume is a figure Xeva Mortgage LLP, the brokerage, cites for the whole firm. It's not my personal total. It's here so you know the size of the organization behind the licence.</p>
 <p>Named a <strong>2025 Rising Star</strong> by Canadian Mortgage Professional (CMP), the industry magazine's annual list of up-and-coming mortgage professionals. <a href="https://www.mpamag.com/ca/best-in-mortgage/the-best-young-mortgage-professionals-in-canada-rising-stars/549607" rel="noopener">See the 2025 list</a>.</p>
 </div>
 <p>Those are the only numbers and honours this page claims. You won't find made-up review counts, lender counts or savings promises on this site. If I can't check a number, it isn't here.</p>
@@ -68,7 +68,7 @@ ${short({ answer: "I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. 
 <p>I work with clients <a href="/bc-mortgage-broker-service-areas/">across BC</a>. If you're near my office, the <a href="/mortgage-broker-surrey/">mortgage broker in Surrey</a> page has the local details. If you're anywhere else in the province, nothing changes. The process is online, and the service is the same.</p>
 
 <h2>Licence and brokerage details</h2>
-<p>Resvick Mortgages is the working name of Joshua Resvick, Mortgage Broker, at Xeva Mortgage. The brokerage holds BCFSA Brokerage Licence #X300203. My own mortgage broker licence number is MB503619.</p>
+<p>Resvick Mortgages is the working name of Joshua Resvick, Mortgage Broker, at Xeva Mortgage LLP. The brokerage holds BCFSA Brokerage Licence #X300203. My own mortgage broker licence number is MB503619.</p>
 <p>Mortgage brokers in British Columbia are regulated by the BC Financial Services Authority. You can confirm any broker's licence, including mine, in BCFSA's public Find a Mortgage Broker lookup. I encourage you to do that with every professional you consider.</p>
 <p>The office is #106, 2626 Croydon Drive, Surrey, BC V3Z 0S8. You can phone ${SITE.phone} or email <a href="mailto:${SITE.email}">${SITE.email}</a>. You can also use the <a href="/contact/">contact page</a>, which explains what to have ready for your first call.</p>
 <p>Wondering how the money side works? The page on <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a> answers it plainly. On A-lender mortgages, the lender pays the broker and you pay nothing. Fees come up only on some B-lender, private and commercial files, with written disclosure first.</p>
@@ -85,7 +85,7 @@ export default {
   nav: "/about-joshua-resvick/",
   body,
   faqs: [
-    { q: "Is Joshua Resvick a licensed mortgage broker in BC?", a: "Yes. I hold BC mortgage broker licence MB503619, and I work through Xeva Mortgage, which holds BCFSA brokerage licence X300203. You can check both in the BCFSA public lookup for mortgage brokers, and I encourage you to do that with any broker you meet." },
+    { q: "Is Joshua Resvick a licensed mortgage broker in BC?", a: "Yes. I hold BC mortgage broker licence MB503619, and I work through Xeva Mortgage LLP, which holds BCFSA brokerage licence X300203. You can check both in the BCFSA public lookup for mortgage brokers, and I encourage you to do that with any broker you meet." },
     { q: "Does it cost me anything to work with you?", a: "On a mortgage from an A-lender, the lender pays the broker and you pay nothing. Fees only come up on some B-lender, private or commercial files, and then you get the amount in writing, on the BCFSA disclosure form, before you agree to anything. The page on how mortgage brokers get paid has the full picture." },
     { q: "Where is your office, and do I have to come in?", a: "The office is at #106, 2626 Croydon Drive in Surrey. You do not have to visit. Most clients work with me by phone, email and video call from anywhere in BC, and in-person meetings can be set up by appointment." },
     { q: "Do you only work with people who live in Surrey?", a: "No. I serve clients across British Columbia from my Surrey office. The city pages on this site cover local details such as property transfer tax and municipal rules, but the process is the same wherever you live in the province." },
@@ -94,7 +94,7 @@ export default {
   schema: [{
     "@context": "https://schema.org", "@type": "Person", "@id": SITE.origin + "/about-joshua-resvick/#person", name: "Joshua Resvick", alternateName: "Josh Resvick", jobTitle: "Mortgage Broker", award: "Canadian Mortgage Professional (CMP) Rising Stars 2025", identifier: { "@type": "PropertyValue", propertyID: "BCFSA Mortgage Broker Licence", value: "MB503619" },
     url: SITE.origin + "/about-joshua-resvick/", email: SITE.email, telephone: "+1-778-882-5674",
-    worksFor: [{ "@id": SITE.origin + "/#business" }, { "@type": "Organization", name: "Xeva Mortgage" }],
+    worksFor: [{ "@id": SITE.origin + "/#business" }, { "@type": "Organization", name: "Xeva Mortgage LLP" }],
     workLocation: { "@type": "Place", address: { "@type": "PostalAddress", streetAddress: "#106, 2626 Croydon Drive", addressLocality: "Surrey", addressRegion: "BC", postalCode: "V3Z 0S8", addressCountry: "CA" } }
   }]
 };

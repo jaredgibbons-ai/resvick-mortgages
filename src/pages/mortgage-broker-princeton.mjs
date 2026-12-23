@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me your start date and how you are paid."
 })}
 <p>Princeton sits where Highway 3 meets Highway 5A, at the joining of two rivers. It is a small town with a big employer nearby. Copper Mountain Mine is about 20 km to the south, and it shapes who buys homes here and when.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I've funded more than 1,000 mortgages. I work from my Surrey office and help Princeton clients by phone and video. There is no Princeton branch. You can <a href="/contact/">book a 15-minute call</a> from your kitchen table or your truck.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I've funded more than 1,000 mortgages. I work from my Surrey office and help Princeton clients by phone and video. There is no Princeton branch. You can <a href="/contact/">book a 15-minute call</a> from your kitchen table or your truck.</p>
 
 ${ratesStrip()}
 
@@ -103,7 +103,7 @@ ${cta({ title: "Talk to a broker who serves Princeton", text: "Book a 15-minute 
 export default {
   slug: "/mortgage-broker-princeton/",
   h1: "Mortgage broker serving Princeton, BC and the Similkameen",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Princeton from my Surrey office by phone and video. New mine jobs, shift pay, older homes, acreages and suites, explained the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Princeton from my Surrey office by phone and video. New mine jobs, shift pay, older homes, acreages and suites, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Princeton", "/mortgage-broker-princeton/"]],
   nav: "/about-joshua-resvick/",
   body,

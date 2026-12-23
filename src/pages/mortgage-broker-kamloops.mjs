@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you're paid."
 })}
 <p>Kamloops is a working city. Rail, trades, mining, health care, the university and the ranching country around it produce a mix of incomes. Lenders don't all read those incomes the same way. That's where a broker earns a place in the process.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I serve Kamloops and the Thompson region from my Surrey office, by phone and video. There's no Kamloops branch. Instead, there's a broker who was an underwriter for five years and have funded over 1,000 mortgages. I handle your file myself.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I serve Kamloops and the Thompson region from my Surrey office, by phone and video. There's no Kamloops branch. Instead, there's a broker who was an underwriter for five years and have funded over 1,000 mortgages. I handle your file myself.</p>
 
 ${ratesStrip()}
 
@@ -81,7 +81,7 @@ ${cta({ title: "Talk to a broker who serves Kamloops", text: "Book a 15-minute c
 export default {
   slug: "/mortgage-broker-kamloops/",
   h1: "Mortgage broker serving Kamloops, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Kamloops from my Surrey office by phone and video. Rail, trades, contract and shift income read the way an underwriter reads them, for purchases, renewals and refinances.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Kamloops from my Surrey office by phone and video. Rail, trades, contract and shift income read the way an underwriter reads them, for purchases, renewals and refinances.",
   crumbs: [["Home", "/"], ["Serving Kamloops", "/mortgage-broker-kamloops/"]],
   nav: "/about-joshua-resvick/",
   body,
