@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and what you want to buy."
 })}
 <p>Cranbrook is the main service centre of the East Kootenay, between the Rockies and the Purcells. It has the region's hospital, college and airport. People come here for work, for the outdoors, and for house prices that look very different from the coast.</p>
-<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage. I was a lender's underwriter for five years first, so I know what makes a file easy or hard. I'm in Surrey and serve the East Kootenay by phone and video, with documents sent through secure upload. There isn't a Cranbrook office. <a href="/contact/">Book a 15-minute call</a> to get going.</p>
+<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage LLP. I was a lender's underwriter for five years first, so I know what makes a file easy or hard. I'm in Surrey and serve the East Kootenay by phone and video, with documents sent through secure upload. There isn't a Cranbrook office. <a href="/contact/">Book a 15-minute call</a> to get going.</p>
 
 ${ratesStrip()}
 
@@ -85,7 +85,7 @@ ${cta({ title: "Talk to a broker who serves Cranbrook", text: "Book a 15-minute 
 export default {
   slug: "/mortgage-broker-cranbrook/",
   h1: "Mortgage broker in Cranbrook, BC: buying a home in the East Kootenay",
-  lede: "Buying in Cranbrook or Kimberley, or moving to the East Kootenay for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the region by phone and video from my Surrey office. Shift pay, suites, pad homes and rural lots, explained the way a lender reads them.",
+  lede: "Buying in Cranbrook or Kimberley, or moving to the East Kootenay for work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the region by phone and video from my Surrey office. Shift pay, suites, pad homes and rural lots, explained the way a lender reads them.",
   crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Serving Cranbrook", "/mortgage-broker-cranbrook/"]],
   nav: "/about-joshua-resvick/",
   body,

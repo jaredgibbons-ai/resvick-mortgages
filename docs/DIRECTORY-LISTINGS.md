@@ -11,7 +11,7 @@ The Oct 30 teardown found Birdeye auto-generated "Mortgage Brokers near Surrey" 
 ```
 Business name:   Resvick Mortgages
 Contact:         Joshua Resvick, Mortgage Broker
-Brokerage:       Xeva Mortgage
+Brokerage:       Xeva Mortgage LLP
 Address:         #106–2626 Croydon Drive, Surrey, BC V3Z 0S8
 Phone:           778.882.5674
 Email:           joshua@resvickmortgages.com
@@ -30,19 +30,19 @@ Where a directory has a "suite" or "unit" field, put "106" there and "2626 Croyd
 **Short (155 characters)** for directory taglines and meta fields:
 
 ```
-BC mortgage broker Joshua Resvick, Xeva Mortgage. Ten years a broker, 1,000+ mortgages funded. First-time buyers, renewals, refinancing. All of BC, online.
+BC mortgage broker Joshua Resvick, Xeva Mortgage LLP. Ten years a broker, 1,000+ mortgages funded. First-time buyers, renewals, refinancing. All of BC, online.
 ```
 
 **Medium (393 characters)** for profile summaries:
 
 ```
-Resvick Mortgages is Joshua Resvick, a licensed mortgage broker (BCFSA #MB503619) with Xeva Mortgage in Surrey, BC. Ten years as a broker after five as an underwriter, with over 1,000 mortgages funded. He works with first-time buyers, renewals, refinances, self-employed borrowers and investors across BC, online and by phone. On most mortgages the lender pays the broker. Free 15-minute call.
+Resvick Mortgages is Joshua Resvick, a licensed mortgage broker (BCFSA #MB503619) with Xeva Mortgage LLP in Surrey, BC. Ten years as a broker after five as an underwriter, with over 1,000 mortgages funded. He works with first-time buyers, renewals, refinances, self-employed borrowers and investors across BC, online and by phone. On most mortgages the lender pays the broker. Free 15-minute call.
 ```
 
 **Long (746 characters)** for full "about" fields:
 
 ```
-Resvick Mortgages is Joshua Resvick, a licensed mortgage broker (BCFSA #MB503619) with Xeva Mortgage. Joshua has been a broker for ten years, after five years as a mortgage underwriter, and has funded over 1,000 mortgages. He works with first-time buyers, homeowners renewing or refinancing, self-employed borrowers and investors across British Columbia, online and by phone from his Surrey office. On most mortgages the lender pays the broker, so there is no fee to you; any exception is disclosed in writing first. Every client receives a written comparison of lender options before deciding, and the relationship continues after funding with annual reviews and renewal planning. Book a free 15-minute call to start.
+Resvick Mortgages is Joshua Resvick, a licensed mortgage broker (BCFSA #MB503619) with Xeva Mortgage LLP. Joshua has been a broker for ten years, after five years as a mortgage underwriter, and has funded over 1,000 mortgages. He works with first-time buyers, homeowners renewing or refinancing, self-employed borrowers and investors across British Columbia, online and by phone from his Surrey office. On most mortgages the lender pays the broker, so there is no fee to you; any exception is disclosed in writing first. Every client receives a written comparison of lender options before deciding, and the relationship continues after funding with annual reviews and renewal planning. Book a free 15-minute call to start.
 ```
 
 Do not edit these per directory beyond trimming to a character limit. No "best", no "lowest rates", no lender counts, no review counts, no exclamation marks.

@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and say which neighbourhood and which kind of title you are looking at."
 })}
 <p>West Kelowna faces Kelowna across Okanagan Lake. It has newer subdivisions in places like Shannon Lake and Smith Creek, older homes around Westbank and Lakeview Heights, and hillside and vineyard properties above the highway. Peachland sits farther south along the lake.</p>
-<p>I'm Joshua Resvick, a Xeva Mortgage broker who was a lender's underwriter for five years before I started brokering, ten years ago. I have funded over 1,000 mortgages. I work with West Kelowna and Peachland clients from my Surrey office, and there is no branch on the Westside. Start with a <a href="/contact/">15-minute call</a>.</p>
+<p>I'm Joshua Resvick, a Xeva Mortgage LLP broker who was a lender's underwriter for five years before I started brokering, ten years ago. I have funded over 1,000 mortgages. I work with West Kelowna and Peachland clients from my Surrey office, and there is no branch on the Westside. Start with a <a href="/contact/">15-minute call</a>.</p>
 
 ${ratesStrip()}
 
@@ -83,7 +83,7 @@ ${cta({ title: "Talk to a broker who serves West Kelowna", text: "Book a 15-minu
 export default {
   slug: "/mortgage-broker-west-kelowna/",
   h1: "Mortgage broker serving West Kelowna and Peachland, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve West Kelowna and Peachland from my Surrey office by phone and video. Leasehold homes, hillside lots, suites and winery acreage, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve West Kelowna and Peachland from my Surrey office by phone and video. Leasehold homes, hillside lots, suites and winery acreage, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving West Kelowna", "/mortgage-broker-west-kelowna/"]],
   nav: "/about-joshua-resvick/",
   body,

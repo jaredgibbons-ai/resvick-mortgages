@@ -43,7 +43,7 @@ ${callout("A rule for private files", "<p>Don't sign a private mortgage until yo
 
 <h2>Risks and protections</h2>
 <p>The main risk is the one already described: costs that pile up if the exit doesn't happen. The second risk is losing the property. A private lender has the same remedies as a bank if payments stop. And because the loan is short and expensive, trouble comes faster. Be careful of anyone offering private money without a licence, a lawyer or written disclosure.</p>
-<p>Protections do exist. Mortgage brokers in BC are licensed and regulated by the BC Financial Services Authority. Fee disclosure is mandatory. Independent legal advice is standard. The mortgage is registered on title and closes through lawyers. You can check any broker's licence in BCFSA's public lookup before dealing with them. I work under Xeva Mortgage, BCFSA brokerage licence #X300203, and my own licence is MB503619.</p>
+<p>Protections do exist. Mortgage brokers in BC are licensed and regulated by the BC Financial Services Authority. Fee disclosure is mandatory. Independent legal advice is standard. The mortgage is registered on title and closes through lawyers. You can check any broker's licence in BCFSA's public lookup before dealing with them. I work under Xeva Mortgage LLP, BCFSA brokerage licence #X300203, and my own licence is MB503619.</p>
 
 <h2>A note for would-be private lenders</h2>
 <p>Many people searching for private lending in BC are investors thinking about lending, not borrowers. That's a different conversation. Lending privately means sizing up the property, the borrower and the legal setup. The returns come with real risk to your capital. This site makes no investment promises and publishes no returns.</p>

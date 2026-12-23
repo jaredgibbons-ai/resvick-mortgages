@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and say what kind of building you are looking at."
 })}
 <p>New Westminster is one of the oldest cities in the region, and it shows in the housing. Heritage streets climb the hill above the Fraser River. Condo towers stand along the waterfront and near the SkyTrain stations. Queensborough sits across the river to the southeast. The mortgage questions change from one of these places to the next.</p>
-<p>I'm Joshua Resvick, a licensed Xeva Mortgage broker, and I worked five years as an underwriter before I started brokering. Surrey is a short trip down the road, so you can meet me there if you like. Most clients just use the phone, a video call and secure uploads. There is no branch in New Westminster. <a href="/contact/">Book a 15-minute call</a> to get started.</p>
+<p>I'm Joshua Resvick, a licensed Xeva Mortgage LLP broker, and I worked five years as an underwriter before I started brokering. Surrey is a short trip down the road, so you can meet me there if you like. Most clients just use the phone, a video call and secure uploads. There is no branch in New Westminster. <a href="/contact/">Book a 15-minute call</a> to get started.</p>
 
 ${ratesStrip()}
 
@@ -77,7 +77,7 @@ ${cta({ title: "Talk to a broker who serves New Westminster", text: "Book a 15-m
 export default {
   slug: "/mortgage-broker-new-westminster/",
   h1: "Mortgage broker serving New Westminster, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve New Westminster by phone and video, with meetings at my nearby Surrey office. Condos, character homes, suites and infill, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve New Westminster by phone and video, with meetings at my nearby Surrey office. Condos, character homes, suites and infill, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving New Westminster", "/mortgage-broker-new-westminster/"]],
   nav: "/about-joshua-resvick/",
   body,

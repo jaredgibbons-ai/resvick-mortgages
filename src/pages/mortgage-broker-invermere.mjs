@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you plan to use the home."
 })}
 <p>Invermere is a small town with a lot of weekend traffic. About 3,917 people lived here in the 2021 Census (Housing Needs Report, November 25, 2024, read October 2026). On a long weekend, many more fill the lake, the golf courses and the trails. A mortgage here often starts with one question. Is this your home, your getaway or your rental?</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I serve Invermere clients online and by phone from my office in Surrey. There is no Invermere branch. You can <a href="/contact/">book a 15-minute call</a> from anywhere in the valley, or from your home in another province.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I serve Invermere clients online and by phone from my office in Surrey. There is no Invermere branch. You can <a href="/contact/">book a 15-minute call</a> from anywhere in the valley, or from your home in another province.</p>
 
 ${ratesStrip()}
 
@@ -121,7 +121,7 @@ ${callout("Who pays for what", "<p>When a Columbia Valley file suits an A lender
 <p>If you already own in the valley, plan your renewal early. The <a href="/mortgage-renewal-bc/">renewal guide</a> sets out a timeline. You can test your numbers with the <a href="/mortgage-calculators/">mortgage calculators</a>. To see how a rate is set, read the <a href="/mortgage-rates-bc/">BC mortgage rates hub</a>.</p>
 
 <h2>Who writes this</h2>
-<p>This page is a Resvick Mortgages guide for Invermere. I'm Joshua Resvick, a licensed BC broker with Xeva Mortgage, and I stand behind it. I spent five years as an underwriter before I became a broker, and I have funded over 1,000 mortgages. Each local fact above names its source and was read in October 2026. Lender practice varies, so I confirm it on your file. This page is general information, not legal advice.</p>
+<p>This page is a Resvick Mortgages guide for Invermere. I'm Joshua Resvick, a licensed BC broker with Xeva Mortgage LLP, and I stand behind it. I spent five years as an underwriter before I became a broker, and I have funded over 1,000 mortgages. Each local fact above names its source and was read in October 2026. Lender practice varies, so I confirm it on your file. This page is general information, not legal advice.</p>
 
 
 <p>Another mountain market sits to the south. The <a href="/mortgage-broker-fernie/">Fernie page</a> covers mine pay, resort pay and second homes in the Elk Valley.</p>
@@ -135,7 +135,7 @@ ${cta({ title: "Talk to a broker who serves Invermere", text: "Book a 15-minute 
 export default {
   slug: "/mortgage-broker-invermere/",
   h1: "Mortgage broker in Invermere, BC: buying a home or moving to the Valley",
-  lede: "Buying a home in Invermere, or moving to Invermere? I'm Joshua Resvick, with Xeva Mortgage, and I serve the Columbia Valley from my Surrey office by phone and video. Vacation homes, short-term rentals, suites and rural properties, read the way an underwriter reads them.",
+  lede: "Buying a home in Invermere, or moving to Invermere? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the Columbia Valley from my Surrey office by phone and video. Vacation homes, short-term rentals, suites and rural properties, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Invermere", "/mortgage-broker-invermere/"]],
   nav: "/about-joshua-resvick/",
   body,

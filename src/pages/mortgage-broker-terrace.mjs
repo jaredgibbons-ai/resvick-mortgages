@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me when you arrive and how you are paid."
 })}
 <p>Terrace sits on the Skeena River where Highway 16 meets Highway 37. It is the hub for a wide stretch of the northwest. Kitimat is about 63 km south on Highway 37. (Wikipedia, Kitimat, read October 2026). That reach is why people move to Terrace for work, and why they often arrive in a hurry.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I've funded more than 1,000 mortgages. I work from my Surrey office and help Terrace clients by phone, video and secure document upload. There is no Terrace branch. You can <a href="/contact/">book a 15-minute call</a> before you pack a single box.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I've funded more than 1,000 mortgages. I work from my Surrey office and help Terrace clients by phone, video and secure document upload. There is no Terrace branch. You can <a href="/contact/">book a 15-minute call</a> before you pack a single box.</p>
 
 ${ratesStrip()}
 
@@ -130,7 +130,7 @@ ${cta({ title: "Talk to a broker who serves Terrace", text: "Book a 15-minute ca
 export default {
   slug: "/mortgage-broker-terrace/",
   h1: "Mortgage broker in Terrace, BC: buying a home or moving to Terrace",
-  lede: "Buying a home in Terrace, or moving to Terrace for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve Terrace from my Surrey office by phone and video. Project and contract pay, a tight rental market, older homes and suites, explained the way an underwriter reads them.",
+  lede: "Buying a home in Terrace, or moving to Terrace for work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Terrace from my Surrey office by phone and video. Project and contract pay, a tight rental market, older homes and suites, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Terrace", "/mortgage-broker-terrace/"]],
   nav: "/about-joshua-resvick/",
   body,

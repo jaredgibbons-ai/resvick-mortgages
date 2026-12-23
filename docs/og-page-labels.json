@@ -916,5 +916,47 @@
   "kicker": "BC mortgage guide",
   "name": "After you apply",
   "url": "/what-happens-after-you-apply/"
+ },
+ {
+  "key": "p-guides-mortgage-on-a-fixer-upper-bc",
+  "kicker": "Mortgage news and guides",
+  "name": "Mortgage on a fixer-upper",
+  "url": "/guides/mortgage-on-a-fixer-upper-bc/"
+ },
+ {
+  "key": "p-guides-bank-credit-union-or-monoline-lender",
+  "kicker": "Mortgage news and guides",
+  "name": "Bank, credit union or monoline",
+  "url": "/guides/bank-credit-union-or-monoline-lender/"
+ },
+ {
+  "key": "p-guides-bank-of-canada-december-2026",
+  "kicker": "Mortgage news and guides",
+  "name": "Bank of Canada, December 2026",
+  "url": "/guides/bank-of-canada-december-2026/"
+ },
+ {
+  "key": "p-guides-bank-of-canada-january-2027-preview",
+  "kicker": "Mortgage news and guides",
+  "name": "Bank of Canada, January 2027 preview",
+  "url": "/guides/bank-of-canada-january-2027-preview/"
+ },
+ {
+  "key": "p-guides-does-shopping-for-a-mortgage-hurt-your-credit",
+  "kicker": "Mortgage news and guides",
+  "name": "Does shopping around hurt your credit",
+  "url": "/guides/does-shopping-for-a-mortgage-hurt-your-credit/"
+ },
+ {
+  "key": "p-guides-questions-to-ask-before-you-sign-a-mortgage",
+  "kicker": "Mortgage news and guides",
+  "name": "Questions to ask before you sign",
+  "url": "/guides/questions-to-ask-before-you-sign-a-mortgage/"
+ },
+ {
+  "key": "p-bank-of-canada-rate-announcement-dates",
+  "kicker": "Mortgage rates, explained",
+  "name": "Bank of Canada rate dates",
+  "url": "/bank-of-canada-rate-announcement-dates/"
  }
 ]

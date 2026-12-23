@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and when you plan to move."
 })}
 <p>Campbell River sits on Discovery Passage, north of the Comox Valley on the Island Highway. It is a service centre for the North Island and for the islands across the passage. Fishing, forestry and mining built it. Aquaculture, tourism and remote work have joined them.</p>
-<p>I'm Joshua Resvick, and I broker mortgages with Xeva Mortgage. For five years before that, I was the underwriter deciding which files a lender approved. I work out of Surrey and serve Campbell River entirely by phone and video. There's no branch up the Island. You can <a href="/contact/">book a 15-minute call</a> from home, from the boat or from camp.</p>
+<p>I'm Joshua Resvick, and I broker mortgages with Xeva Mortgage LLP. For five years before that, I was the underwriter deciding which files a lender approved. I work out of Surrey and serve Campbell River entirely by phone and video. There's no branch up the Island. You can <a href="/contact/">book a 15-minute call</a> from home, from the boat or from camp.</p>
 
 ${ratesStrip()}
 
@@ -88,7 +88,7 @@ ${cta({ title: "Talk to a broker who serves Campbell River", text: "Book a 15-mi
 export default {
   slug: "/mortgage-broker-campbell-river/",
   h1: "Mortgage broker in Campbell River, BC: buying a home or moving to Campbell River",
-  lede: "Buying in Campbell River, or moving here for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the city by phone and video from my Surrey office. Industry pay, suites, the short-term rental ban and island lots, explained the way a lender reads them.",
+  lede: "Buying in Campbell River, or moving here for work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the city by phone and video from my Surrey office. Industry pay, suites, the short-term rental ban and island lots, explained the way a lender reads them.",
   crumbs: [["Home", "/"], ["Vancouver Island", "/mortgage-broker-vancouver-island/"], ["Serving Campbell River", "/mortgage-broker-campbell-river/"]],
   nav: "/about-joshua-resvick/",
   body,

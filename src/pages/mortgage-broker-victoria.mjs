@@ -9,7 +9,7 @@ const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-vic
 
 const body = `
 ${short({ answer: "You can get a mortgage in Victoria through a broker who isn't in town. I serve the Island from my Surrey office by phone and video. You sign with a local lawyer or notary.", who: "Greater Victoria buyers, public servants and military families, retirees moving to the Island, and anyone renewing.", next: "Book a 15-minute call, or work out your tax with the <a href=\"/bc-property-transfer-tax-calculator/\">BC property transfer tax calculator</a>." })}
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. My office is in Surrey. I serve Victoria and the rest of Vancouver Island by phone, video and secure document upload.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. My office is in Surrey. I serve Victoria and the rest of Vancouver Island by phone, video and secure document upload.</p>
 <p>There's no branch in Victoria, and you won't need one. Every step can be done from where you are, from the first chat to the lawyer's appointment. You get the same broker who has funded over 1,000 mortgages, working your file myself.</p>
 
 ${ratesStrip()}
@@ -100,7 +100,7 @@ ${cta({ title: "Talk to a broker who serves Victoria", text: "Book a 15-minute c
 export default {
   slug: "/mortgage-broker-victoria/",
   h1: "Mortgage broker serving Victoria, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Victoria and the Capital Region online and by phone from my Surrey office: first homes, government and military income, renewals and refinances.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Victoria and the Capital Region online and by phone from my Surrey office: first homes, government and military income, renewals and refinances.",
   crumbs: [["Home", "/"], ["Serving " + city, "/mortgage-broker-victoria/"]],
   nav: "/about-joshua-resvick/",
   body,

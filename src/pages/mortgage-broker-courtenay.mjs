@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and say which of those stories is yours."
 })}
 <p>The Comox Valley is one region with three municipal governments. Courtenay is the City, Comox is the Town and Cumberland is the Village. Around them sit rural electoral areas, including Baynes Sound-Denman/Hornby Islands, Lazo North and Puntledge-Black Creek. (CivicInfo BC, Comox Valley Regional District page, read October 2026.) That mix means one street address can fall under very different rules and services.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I spent five years as an underwriter before becoming a broker ten years ago. My office is in Surrey, so Comox Valley clients work with me by phone, video and secure uploads. There is no Comox Valley branch. More than 1,000 mortgages have been funded through me.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I spent five years as an underwriter before becoming a broker ten years ago. My office is in Surrey, so Comox Valley clients work with me by phone, video and secure uploads. There is no Comox Valley branch. More than 1,000 mortgages have been funded through me.</p>
 
 ${ratesStrip()}
 
@@ -82,7 +82,7 @@ ${cta({ title: "Talk to a broker who serves the Comox Valley", text: "Book a 15-
 export default {
   slug: "/mortgage-broker-courtenay/",
   h1: "Mortgage broker serving Courtenay, Comox and Cumberland, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve the Comox Valley from my Surrey office by phone and video. Relocations, retirement, base postings and second homes, each planned the way an underwriter would plan them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the Comox Valley from my Surrey office by phone and video. Relocations, retirement, base postings and second homes, each planned the way an underwriter would plan them.",
   crumbs: [["Home", "/"], ["Serving the Comox Valley", "/mortgage-broker-courtenay/"]],
   nav: "/about-joshua-resvick/",
   body,

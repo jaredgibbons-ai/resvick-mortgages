@@ -17,7 +17,7 @@ ${short({
 <p>A lender that takes applications through brokers pays the brokerage a fee when a mortgage funds. That fee comes out of the lender's own revenue. It isn't tacked onto your rate or your balance as a separate charge. If the mortgage doesn't fund, there's no payment at all.</p>
 <p>Two parts of the arrangement are worth knowing.</p>
 <ul>
-<li><strong>The payment goes to the brokerage.</strong> Under BCFSA's rules, the brokerage gets paid, not the individual broker. I work under Xeva Mortgage, brokerage licence #X300203. The brokerage is the licensed party that receives the payment.</li>
+<li><strong>The payment goes to the brokerage.</strong> Under BCFSA's rules, the brokerage gets paid, not the individual broker. I work under Xeva Mortgage LLP, brokerage licence #X300203. The brokerage is the licensed party that receives the payment.</li>
 <li><strong>It's disclosed.</strong> A BC mortgage broker must tell you in writing how the brokerage is paid. BCFSA's Form 1A lists the possible sources. Form 4 shows the expected pay on your deal, as an amount or an estimate of how it's worked out.</li>
 </ul>
 
@@ -87,6 +87,6 @@ export default {
     { q: "Do I pay a mortgage broker?", a: "Not on a mortgage placed with an A lender. You may pay a fee on some B-lender or private-lender mortgages, and you pay the broker's fee on a commercial mortgage. The disclosure forms will show you the amount or how it's calculated. Ask any broker to explain in writing before you proceed." },
     { q: "Are there mortgage broker fees in BC?", a: "There can be, but mostly on non-standard files. BCFSA's Form 1A lists three ways a brokerage can be paid: fees from the borrower, payment from the lender, and payment from third parties such as referral sources. Each must be disclosed to you." },
     { q: "Does the lender's payment affect which lender I am offered?", a: "It can create an incentive, which is exactly why disclosure and comparison matter. I give every client a written Lender Comparison Report, so rate, penalties and flexibility sit side by side, and you can judge the recommendation for yourself before you commit to anything." },
-    { q: "Where can I verify a broker's licence?", a: "BCFSA keeps a public Find a Mortgage Broker lookup on its website. I work under Xeva Mortgage, brokerage licence #X300203, and I encourage you to check the licence of any professional you're considering, so you know who regulates them and how to raise a concern if you ever need to." }
+    { q: "Where can I verify a broker's licence?", a: "BCFSA keeps a public Find a Mortgage Broker lookup on its website. I work under Xeva Mortgage LLP, brokerage licence #X300203, and I encourage you to check the licence of any professional you're considering, so you know who regulates them and how to raise a concern if you ever need to." }
   ]
 };

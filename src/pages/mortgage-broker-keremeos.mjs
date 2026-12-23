@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me where you are moving from and how you are paid."
 })}
 <p>Keremeos sits beside the Similkameen River, about 45 km south of Penticton. (The Canadian Encyclopedia, Keremeos, read October 2026). The Village calls itself the Orchard Village and says nearly a third of its area is orchards. (Village of Keremeos, Our Community, read October 2026). Fruit stands line the highway, and the valley floor is farmland. A mortgage here often comes with a farm, a farm paycheque, or a move from somewhere bigger.</p>
-<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage. For five years before brokering I was an underwriter, the person at the lender who reads a file and says yes or no. Orchard, acreage and Village homes in Keremeos all get that same read before they go out. My office is in Surrey, so Similkameen clients work with me by phone, video and secure upload. I don't have a Keremeos office. You can <a href="/contact/">book a 15-minute call</a> from your porch or your truck.</p>
+<p>My name is Joshua Resvick, and I'm a mortgage broker with Xeva Mortgage LLP. For five years before brokering I was an underwriter, the person at the lender who reads a file and says yes or no. Orchard, acreage and Village homes in Keremeos all get that same read before they go out. My office is in Surrey, so Similkameen clients work with me by phone, video and secure upload. I don't have a Keremeos office. You can <a href="/contact/">book a 15-minute call</a> from your porch or your truck.</p>
 
 ${ratesStrip()}
 
@@ -114,7 +114,7 @@ ${cta({ title: "Talk to a broker who serves Keremeos", text: "Book a 15-minute c
 export default {
   slug: "/mortgage-broker-keremeos/",
   h1: "Mortgage broker in Keremeos, BC: buying a home or moving to Keremeos",
-  lede: "Buying a home in Keremeos, or moving to Keremeos? I'm Joshua Resvick, with Xeva Mortgage, and I serve the Lower Similkameen from my Surrey office by phone and video. Orchard pay, retirees, suites and acreages, explained the way an underwriter reads them.",
+  lede: "Buying a home in Keremeos, or moving to Keremeos? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the Lower Similkameen from my Surrey office by phone and video. Orchard pay, retirees, suites and acreages, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Keremeos", "/mortgage-broker-keremeos/"]],
   nav: "/about-joshua-resvick/",
   body,

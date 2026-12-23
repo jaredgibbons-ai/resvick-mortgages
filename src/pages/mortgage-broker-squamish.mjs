@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me whether the home is a residence, a second home or a rental."
 })}
 <p>Highway 99 ties Squamish and Whistler to Vancouver, and the same road shapes who buys here. Some people commute south. Others work from a laptop and chose the trails and the water over a city postal code. Many own a business, and some buy a place in the mountains for weekends. Each of those paths leads to a different kind of mortgage file.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I worked as an underwriter for five years, then moved to brokering, and I have funded more than 1,000 mortgages. My office is in Surrey, so Sea-to-Sky clients work with me online and by phone. There is no branch up the highway. <a href="/contact/">Book a 15-minute call</a> to start.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I worked as an underwriter for five years, then moved to brokering, and I have funded more than 1,000 mortgages. My office is in Surrey, so Sea-to-Sky clients work with me online and by phone. There is no branch up the highway. <a href="/contact/">Book a 15-minute call</a> to start.</p>
 
 ${ratesStrip()}
 
@@ -93,7 +93,7 @@ ${cta({ title: "Talk to a broker who serves Squamish and Whistler", text: "Book 
 export default {
   slug: "/mortgage-broker-squamish/",
   h1: "Mortgage broker serving Squamish, Whistler and Sea-to-Sky, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Squamish, Whistler and the Sea-to-Sky corridor from my Surrey office by phone and video. Remote income, suites, second homes and resort property, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Squamish, Whistler and the Sea-to-Sky corridor from my Surrey office by phone and video. Remote income, suites, second homes and resort property, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Squamish and Whistler", "/mortgage-broker-squamish/"]],
   nav: "/about-joshua-resvick/",
   body,

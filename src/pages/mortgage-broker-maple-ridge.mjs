@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me which kind of home you have in mind."
 })}
 <p>Maple Ridge sits between the Fraser River and the Golden Ears mountains. It is one city, but it holds several separate housing markets. Haney is the downtown and the main bus hub. Albion and Silver Valley are growing neighbourhoods. Farther east, Whonnock and Ruskin have larger lots and country properties.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage, and a former underwriter. I work with Maple Ridge and Pitt Meadows buyers and owners from my Surrey office, by phone, video and secure uploads. There is no local branch. Over 1,000 mortgages have been funded through me. To start, <a href="/contact/">book a 15-minute call</a>.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP, and a former underwriter. I work with Maple Ridge and Pitt Meadows buyers and owners from my Surrey office, by phone, video and secure uploads. There is no local branch. Over 1,000 mortgages have been funded through me. To start, <a href="/contact/">book a 15-minute call</a>.</p>
 
 ${ratesStrip()}
 
@@ -80,7 +80,7 @@ ${cta({ title: "Talk to a broker who serves Maple Ridge", text: "Book a 15-minut
 export default {
   slug: "/mortgage-broker-maple-ridge/",
   h1: "Mortgage broker serving Maple Ridge and Pitt Meadows, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Maple Ridge and Pitt Meadows from my Surrey office by phone and video. Suites, acreage, new homes and commuter files, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Maple Ridge and Pitt Meadows from my Surrey office by phone and video. Suites, acreage, new homes and commuter files, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Maple Ridge", "/mortgage-broker-maple-ridge/"]],
   nav: "/about-joshua-resvick/",
   body,

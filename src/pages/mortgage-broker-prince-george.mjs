@@ -9,7 +9,7 @@ const schema = { ...businessSchema(), "@id": SITE.origin + "/mortgage-broker-pri
 const body = `
 ${short({ answer: "You don't need a local office to get a mortgage in Prince George. I serve the North from my Surrey office by phone and video, and I'm used to shift, camp and seasonal income.", who: "Prince George buyers, renewers and anyone with resource, rotation or contract pay.", next: "Book a 15-minute call, or start with the <a href=\"/self-employed-mortgage-bc/\">self-employed mortgage hub</a> if you work for yourself." })}
 <p>Prince George is the service centre of northern BC. It has a university, a college and a regional hospital. It has government offices, forestry and manufacturing, and a rail and highway hub. Plenty of smaller towns look to it for services.</p>
-<p>Mortgage brokering doesn't depend on where the broker sits. I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I serve Prince George and the North from my Surrey office. I work by phone, video and secure document upload.</p>
+<p>Mortgage brokering doesn't depend on where the broker sits. I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I serve Prince George and the North from my Surrey office. I work by phone, video and secure document upload.</p>
 <p>I have no branch in the city. What I do have is a process built for distance. I have funded over 1,000 mortgages with it. Before that, I spent five years as a mortgage underwriter.</p>
 
 ${ratesStrip()}
@@ -89,7 +89,7 @@ ${cta({ title: "Talk to a broker who serves Prince George", text: "Book a 15-min
 export default {
   slug: "/mortgage-broker-prince-george/",
   h1: "Mortgage broker serving Prince George and northern BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Prince George from my Surrey office by phone and video. Resource, shift and rotational income read the way an underwriter reads it, for purchases, renewals and refinances.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Prince George from my Surrey office by phone and video. Resource, shift and rotational income read the way an underwriter reads it, for purchases, renewals and refinances.",
   crumbs: [["Home", "/"], ["Serving Prince George", "/mortgage-broker-prince-george/"]],
   nav: "/about-joshua-resvick/",
   body,

@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and give me the property address you are looking at."
 })}
 <p>Start with a question that sounds simple. Which Vernon do you mean? The City of Vernon is only one of the local governments in the North Okanagan. Its neighbour, the District of Coldstream, is a separate municipality. Beyond both lie rural electoral areas, including Swan Lake and Commonage (Area B) and BX and SilverStar (Area C). (Regional District of North Okanagan, member and electoral area list, read October 2026).</p>
-<p>That matters for a mortgage, because each government has its own zoning, its own suite rules and its own services. I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. A decade of brokering and five years of underwriting before that taught me to check the property first. I work from Surrey by phone, video and secure uploads, with no North Okanagan branch.</p>
+<p>That matters for a mortgage, because each government has its own zoning, its own suite rules and its own services. I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. A decade of brokering and five years of underwriting before that taught me to check the property first. I work from Surrey by phone, video and secure uploads, with no North Okanagan branch.</p>
 
 ${ratesStrip()}
 
@@ -84,7 +84,7 @@ ${cta({ title: "Talk to a broker who serves the North Okanagan", text: "Book a 1
 export default {
   slug: "/mortgage-broker-vernon/",
   h1: "Mortgage broker serving Vernon, Coldstream and the North Okanagan",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve the North Okanagan from my Surrey office by phone and video. Lake homes, ALR land, suites and renewals, with the property checked before the offer is written.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the North Okanagan from my Surrey office by phone and video. Lake homes, ALR land, suites and renewals, with the property checked before the offer is written.",
   crumbs: [["Home", "/"], ["Serving Vernon", "/mortgage-broker-vernon/"]],
   nav: "/about-joshua-resvick/",
   body,

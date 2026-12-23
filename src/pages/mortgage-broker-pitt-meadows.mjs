@@ -96,7 +96,7 @@ ${callout("Paying for the service", "<p>If your Pitt Meadows file suits a bank o
 <p>Many Pitt Meadows buyers also look at <a href="/mortgage-broker-maple-ridge/">Maple Ridge</a>, next door to the east, and at <a href="/mortgage-broker-port-coquitlam/">Port Coquitlam</a>, across the Pitt River. I serve all three the same way. The <a href="/contact/">contact page</a> shows how to reach me.</p>
 
 <h2>Who writes this</h2>
-<p>I hold a mortgage broker licence through Xeva Mortgage. Before that, I worked as an underwriter, so I know what a lender looks for when it reads a file. I have helped fund more than 1,000 mortgages. I work with Pitt Meadows clients from an office in Surrey, with calls, video and secure uploads. I have no office in Pitt Meadows.</p>
+<p>I hold a mortgage broker licence through Xeva Mortgage LLP. Before that, I worked as an underwriter, so I know what a lender looks for when it reads a file. I have helped fund more than 1,000 mortgages. I work with Pitt Meadows clients from an office in Surrey, with calls, video and secure uploads. I have no office in Pitt Meadows.</p>
 
 
 ${cityFacts("pitt-meadows")}
@@ -108,7 +108,7 @@ ${cta({ title: "Talk to a broker who serves Pitt Meadows", text: "Book a 15-minu
 export default {
   slug: "/mortgage-broker-pitt-meadows/",
   h1: "Mortgage broker serving Pitt Meadows, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I help Pitt Meadows buyers and owners from my Surrey office by phone and video. ALR land, floodplain homes, registered suites and commuter incomes, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I help Pitt Meadows buyers and owners from my Surrey office by phone and video. ALR land, floodplain homes, registered suites and commuter incomes, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Pitt Meadows", "/mortgage-broker-pitt-meadows/"]],
   nav: "/about-joshua-resvick/",
   body,

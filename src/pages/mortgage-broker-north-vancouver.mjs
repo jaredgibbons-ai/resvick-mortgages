@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me the property and the price range."
 })}
 <p>North Vancouver is the part of the Lower Mainland where the price is often the first question. It's also where a lender's eye lands on the building, the strata and the suite. Those details move a file more than they do in most cities.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I work with North Vancouver and West Vancouver clients from my Surrey office, by phone and video, and there is no North Shore branch. I spent five years as an underwriter and have funded over 1,000 mortgages. You can <a href="/contact/">book a 15-minute call</a> to begin.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I work with North Vancouver and West Vancouver clients from my Surrey office, by phone and video, and there is no North Shore branch. I spent five years as an underwriter and have funded over 1,000 mortgages. You can <a href="/contact/">book a 15-minute call</a> to begin.</p>
 
 ${ratesStrip()}
 
@@ -94,7 +94,7 @@ ${cta({ title: "Talk to a broker who serves North Vancouver", text: "Book a 15-m
 export default {
   slug: "/mortgage-broker-north-vancouver/",
   h1: "Mortgage broker serving North Vancouver, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve the City and District of North Vancouver and West Vancouver from my Surrey office by phone and video. Condos, suites, high-priced homes and long-time equity, handled like an underwriter would.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the City and District of North Vancouver and West Vancouver from my Surrey office by phone and video. Condos, suites, high-priced homes and long-time equity, handled like an underwriter would.",
   crumbs: [["Home", "/"], ["Serving North Vancouver", "/mortgage-broker-north-vancouver/"]],
   nav: "/about-joshua-resvick/",
   body,

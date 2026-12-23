@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and tell me where you work and what kind of home you want."
 })}
 <p>Duncan is a small city in the middle of the Cowichan Valley, about an hour north of Victoria. Most of the valley's homes sit outside the City itself, in the Municipality of North Cowichan and the regional district around it. When people search for a mortgage broker in Duncan, they usually mean the whole valley. This page covers both.</p>
-<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage. Before brokering, I underwrote mortgages for a lender for five years, so I've sat on the other side of the desk. My office is in Surrey, and Cowichan Valley clients reach me by phone, video and secure upload. I don't have a Duncan office. A <a href="/contact/">15-minute call</a> is the easiest way to start.</p>
+<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage LLP. Before brokering, I underwrote mortgages for a lender for five years, so I've sat on the other side of the desk. My office is in Surrey, and Cowichan Valley clients reach me by phone, video and secure upload. I don't have a Duncan office. A <a href="/contact/">15-minute call</a> is the easiest way to start.</p>
 
 ${ratesStrip()}
 
@@ -79,7 +79,7 @@ ${cta({ title: "Talk to a broker who serves the Cowichan Valley", text: "Book a 
 export default {
   slug: "/mortgage-broker-duncan/",
   h1: "Mortgage broker in Duncan, BC: buying a home in the Cowichan Valley",
-  lede: "Buying in Duncan, North Cowichan or anywhere in the Cowichan Valley? I'm Joshua Resvick, with Xeva Mortgage, and I serve the valley by phone and video from my Surrey office. Prices, suites, floodplain and reserve land, explained the way a lender reads them.",
+  lede: "Buying in Duncan, North Cowichan or anywhere in the Cowichan Valley? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the valley by phone and video from my Surrey office. Prices, suites, floodplain and reserve land, explained the way a lender reads them.",
   crumbs: [["Home", "/"], ["Vancouver Island", "/mortgage-broker-vancouver-island/"], ["Serving Duncan", "/mortgage-broker-duncan/"]],
   nav: "/about-joshua-resvick/",
   body,
