@@ -49,7 +49,7 @@ ${callout("Do not assume the worst", "<p>A collateral charge is not a reason to 
 <p>For borrowers without such a plan, the flexibility has no value, and the cost of leaving is paid for nothing. That's the central point. The charge type should match your plans.</p>
 
 <h2>How I handle it</h2>
-<p>I check the charge type when I look at a renewal. I compare lenders through Xeva Mortgage, and I ask each one how they register their mortgages and what switching would cost. The answers appear in your written <a href="/lender-comparison-report/">Lender Comparison Report</a>, next to the rate and the penalty. A lower rate with a harder exit is visible as such. On a mortgage placed with a mainstream (A) lender, the lender pays the broker and you pay nothing for the service. The overall renewal process is in the <a href="/mortgage-renewal-bc/">mortgage renewal guide</a>.</p>
+<p>I check the charge type when I look at a renewal. I compare lenders through Xeva Mortgage LLP, and I ask each one how they register their mortgages and what switching would cost. The answers appear in your written <a href="/lender-comparison-report/">Lender Comparison Report</a>, next to the rate and the penalty. A lower rate with a harder exit is visible as such. On a mortgage placed with a mainstream (A) lender, the lender pays the broker and you pay nothing for the service. The overall renewal process is in the <a href="/mortgage-renewal-bc/">mortgage renewal guide</a>.</p>
 
 ${cta({ title: "Find out which charge you have", text: "Send me your mortgage documents or renewal letter and I'll tell you how the mortgage is registered and what leaving would involve.", href: "/contact/", label: "Contact me" })}
 `;

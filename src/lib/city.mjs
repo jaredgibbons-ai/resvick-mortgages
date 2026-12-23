@@ -1,5 +1,5 @@
 // City-page helpers (Phase 4, §7.12). Josh SERVES each city online from the Surrey office; never a local branch.
-import { SITE, personRef } from "./site.mjs";
+import { SITE, personRef, brokerageOrg } from "./site.mjs";
 
 /** Service schema for a city page: the business, its real Surrey address, and the city as areaServed. */
 export function cityServiceSchema(slug, city, extraAreas = []) {
@@ -10,7 +10,7 @@ export function cityServiceSchema(slug, city, extraAreas = []) {
     areaServed: [city, ...extraAreas].map((n) => ({ "@type": "City", name: n, containedInPlace: { "@type": "AdministrativeArea", name: "British Columbia" } })),
     availableChannel: { "@type": "ServiceChannel", serviceUrl: SITE.book, servicePhone: "+1-778-882-5674" },
     founder: personRef(),
-    parentOrganization: { "@type": "Organization", name: "Xeva Mortgage" }
+    parentOrganization: brokerageOrg()
   };
 }
 

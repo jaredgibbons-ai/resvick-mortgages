@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me the building, the zoning and how you are paid."
 })}
 <p>Whistler is one municipality, but it is not one housing market. Two condos a short walk apart can follow different rules. One lets the owner rent by the night. Another keeps the owner out for most of the year. A third can only be bought by someone who works in town. A lender wants to know which one you are buying before it looks at much else.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I serve Whistler clients online and by phone from my office in Surrey. There is no Whistler branch. You can <a href="/contact/">book a 15-minute call</a> to start.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I serve Whistler clients online and by phone from my office in Surrey. There is no Whistler branch. You can <a href="/contact/">book a 15-minute call</a> to start.</p>
 
 ${ratesStrip()}
 
@@ -119,7 +119,7 @@ ${callout("Who pays for what", "<p>When a Whistler file suits an A lender, that 
 <p>If you also look at the North Shore, the <a href="/mortgage-broker-north-vancouver/">North Vancouver page</a> covers that market. The <a href="/mortgage-broker-squamish/">Squamish page</a> covers the town on the way up the highway.</p>
 
 <h2>Who writes this</h2>
-<p>This page is a Resvick Mortgages guide for Whistler. I'm Joshua Resvick, a licensed BC broker with Xeva Mortgage, and I stand behind it. I spent five years as an underwriter before I became a broker, and I have funded over 1,000 mortgages. Each Whistler fact above names its source and was read in October 2026. Lender practice varies, so I confirm it on your file. This page is general information, not legal advice.</p>
+<p>This page is a Resvick Mortgages guide for Whistler. I'm Joshua Resvick, a licensed BC broker with Xeva Mortgage LLP, and I stand behind it. I spent five years as an underwriter before I became a broker, and I have funded over 1,000 mortgages. Each Whistler fact above names its source and was read in October 2026. Lender practice varies, so I confirm it on your file. This page is general information, not legal advice.</p>
 
 
 <p>For another resort market in the Interior, see <a href="/mortgage-broker-revelstoke/">Revelstoke</a>, where some homes carry resale price caps.</p>
@@ -133,7 +133,7 @@ ${cta({ title: "Talk to a broker who serves Whistler", text: "Book a 15-minute c
 export default {
   slug: "/mortgage-broker-whistler/",
   h1: "Mortgage broker serving Whistler, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Whistler from my Surrey office by phone and video. Seasonal pay, Phase 1 and Phase 2 condos and Whistler Housing Authority homes, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Whistler from my Surrey office by phone and video. Seasonal pay, Phase 1 and Phase 2 condos and Whistler Housing Authority homes, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Whistler", "/mortgage-broker-whistler/"]],
   nav: "/about-joshua-resvick/",
   body,

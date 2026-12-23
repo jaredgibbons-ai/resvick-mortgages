@@ -48,9 +48,9 @@ ${short({ answer: "Book a free 15-minute call, phone 778.882.5674, or send a not
 <div class="contact-grid">
 <div><strong>Phone</strong><a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a><br>Best for anything time-sensitive.<br>Or <a href="${SITE.smsHref}" data-evt="text_click">text me</a>.</div>
 <div><strong>Email</strong><a href="mailto:${SITE.email}">${SITE.email}</a><br>Best for questions that are not urgent.</div>
-<div><strong>Office</strong>#106, 2626 Croydon Drive<br>Surrey, BC V3Z 0S8<br>Xeva Mortgage head office</div>
+<div><strong>Office</strong>Xeva Mortgage LLP<br>#106, 2626 Croydon Drive<br>Surrey, BC V3Z 0S8</div>
 </div>
-<p>I'm a licensed mortgage broker with Xeva Mortgage. The brokerage holds BCFSA Brokerage Licence #X300203, and my individual broker licence is MB503619. There's more about me on the <a href="/about-joshua-resvick/">About page</a>.</p>
+<p>I'm a licensed mortgage broker with Xeva Mortgage LLP. The brokerage holds BCFSA Brokerage Licence #X300203, and my individual broker licence is MB503619. There's more about me on the <a href="/about-joshua-resvick/">About page</a>.</p>
 
 <h2>What happens on the call</h2>
 <p>Fifteen minutes goes quickly, so I keep the call to a simple agenda.</p>
