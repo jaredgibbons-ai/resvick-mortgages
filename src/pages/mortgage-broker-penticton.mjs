@@ -45,7 +45,7 @@ ${censusTable("penticton")}
 <h2>Reverse, construction, self-employed and private mortgages in Penticton</h2>
 <p>Retirees, downsizers and second-home buyers make up much of the Penticton market. These four services come up most often.</p>
 <h3>Reverse mortgages in Penticton</h3>
-<p>Many people move to Penticton to retire. If you're 55 or over and want to stay in your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> lets you borrow against it with no regular payments, repaid when you sell, move out or pass away. Interest builds up, so it suits some retirees and not others. I work through HomeEquity Bank. The <a href="/reverse-mortgage-calculator-bc/">calculator</a> gives a ballpark before we talk.</p>
+<p>Many people move to Penticton to retire. If you're 55 or over and want to stay in your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> lets you borrow against it with no regular payments. The loan is repaid when you sell, move out or pass away. Interest builds up, so it suits some retirees and not others. I work through HomeEquity Bank. The <a href="/reverse-mortgage-calculator-bc/">calculator</a> gives a ballpark before we talk.</p>
 <h3>Building a carriage house in Penticton</h3>
 <p>Penticton has allowed suites and carriage homes in most residential zones since 2010, with permits. Its 2025 carriage house rules allow them in the R4-L and R4-S zones and in the rural FG, A and RC zones. A construction loan releases funds in stages. For one suite, a refinance is often simpler. <a href="/construction-and-self-build-mortgages-bc/">How construction draws work</a> and <a href="/secondary-suite-refinance/">borrowing to add a suite</a> each have their own page.</p>
 <h3>Self-employed mortgages in Penticton</h3>
