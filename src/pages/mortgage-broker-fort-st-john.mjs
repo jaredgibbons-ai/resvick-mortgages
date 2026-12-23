@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and what kind of home or land you want."
 })}
 <p>Fort St. John is the largest city in BC's Peace River region. The City lists Shell Canada, PETRONAS Canada and NorthRiver Midstream among its largest employers, and says oil and gas, forestry, agriculture and mining drive the local economy (City of Fort St. John, Move Here, read October 2026). The median age is 34.1, against 43.1 for BC (City of Fort St. John, Move Here, read October 2026). It is a young, working city, and many files here involve shift, rotation or contract pay.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I work from my Surrey office and help Fort St. John clients by phone and video. There is no Fort St. John branch. You can <a href="/contact/">book a 15-minute call</a> from home, a camp or a truck cab.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I work from my Surrey office and help Fort St. John clients by phone and video. There is no Fort St. John branch. You can <a href="/contact/">book a 15-minute call</a> from home, a camp or a truck cab.</p>
 
 ${ratesStrip()}
 
@@ -107,7 +107,7 @@ ${cta({ title: "Talk to a broker who serves Fort St. John", text: "Book a 15-min
 export default {
   slug: "/mortgage-broker-fort-st-john/",
   h1: "Mortgage broker in Fort St. John, BC: buying a home in the Peace",
-  lede: "Buying a home in Fort St. John, Taylor or Charlie Lake, or moving to the Peace for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve the region from my Surrey office by phone and video. Energy and camp pay, manufactured homes, suites and acreage, explained the way an underwriter reads them.",
+  lede: "Buying a home in Fort St. John, Taylor or Charlie Lake, or moving to the Peace for work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the region from my Surrey office by phone and video. Energy and camp pay, manufactured homes, suites and acreage, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Fort St. John", "/mortgage-broker-fort-st-john/"]],
   nav: "/about-joshua-resvick/",
   body,

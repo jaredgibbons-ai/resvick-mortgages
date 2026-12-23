@@ -14,7 +14,7 @@ ${short({
   next: "Book a 15-minute call and tell me where you're coming from and what you're buying."
 })}
 <p>Mission is a Fraser Valley city on the north bank of the Fraser River, about 65 km from Vancouver. It has a town centre, newer subdivisions and a lot of rural land. Many buyers here are leaving a more expensive market. They want more space for the money.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage, with ten years in the business and five as an underwriter before that. I work with Mission, Hatzic and Silverdale clients from my Surrey office, by phone and video, and there is no Mission branch. Over 1,000 mortgages have been funded through me. <a href="/contact/">Book a 15-minute call</a> to start.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP, with ten years in the business and five as an underwriter before that. I work with Mission, Hatzic and Silverdale clients from my Surrey office, by phone and video, and there is no Mission branch. Over 1,000 mortgages have been funded through me. <a href="/contact/">Book a 15-minute call</a> to start.</p>
 
 ${ratesStrip()}
 
@@ -87,7 +87,7 @@ ${cta({ title: "Talk to a broker who serves Mission", text: "Book a 15-minute ca
 export default {
   slug: "/mortgage-broker-mission/",
   h1: "Mortgage broker in Mission, BC: moving up the valley, building and buying",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Mission from my Surrey office by phone and video. Buyers moving up the valley, new construction, rural land and suites, handled the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Mission from my Surrey office by phone and video. Buyers moving up the valley, new construction, rural land and suites, handled the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Mission", "/mortgage-broker-mission/"]],
   nav: "/about-joshua-resvick/",
   body,

@@ -5,7 +5,7 @@ const body = `
 ${short({ answer: "A bank can only offer its own mortgages. A broker can compare many lenders, and on most mortgages the broker costs you nothing. Sometimes the bank is still the best choice, and a comparison is how you find out.", who: "You're deciding between their bank and a mortgage broker, especially first-time buyers.", next: "Get your bank's offer in writing, then <a href=\"/contact/\">ask me</a> for a written comparison." })}
 <h2>The structural difference: one shelf or many</h2>
 <p>A bank sells its own mortgages. At the branch, you might talk to a mortgage specialist or a relationship manager. Either way, they can only offer the products on that bank's shelf. The bank sets the prices and the rules. They may be excellent people with excellent products. They still cannot show you what the bank across the street would do.</p>
-<p>A mortgage broker works differently. A broker is licensed to arrange mortgages and can place one with any of the lenders the brokerage works with. I'm Joshua Resvick, a broker with Xeva Mortgage, so I'm not tied to a single lender. I don't fit you to one product. I look for the lender whose rules and terms fit your situation. Then I put the options side by side so you can see them.</p>
+<p>A mortgage broker works differently. A broker is licensed to arrange mortgages and can place one with any of the lenders the brokerage works with. I'm Joshua Resvick, a broker with Xeva Mortgage LLP, so I'm not tied to a single lender. I don't fit you to one product. I look for the lender whose rules and terms fit your situation. Then I put the options side by side so you can see them.</p>
 <p>That structural difference is the heart of the choice. Everything else on this page follows from it.</p>
 
 <h2>Rate access</h2>

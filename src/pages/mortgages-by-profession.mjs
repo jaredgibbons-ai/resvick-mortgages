@@ -7,7 +7,7 @@ ${short({ answer: "Lenders don't have one rule for every job. Base salary usuall
 <h2>Why your profession changes a mortgage file</h2>
 <p>Two people can earn the same amount and get very different answers from a lender. Why? A lender isn't only asking how much you earn. It's asking how sure it can be that the income will keep coming, and whether it can prove that on paper.</p>
 <p>That proof looks different from job to job. Think of a nurse on a casual line, a trucker who owns the rig, a teacher on a ten-month contract or a doctor who bills through a corporation. Each lender also writes its own policy. One will count all of your overtime. Another will count half. A third will ignore it until you have two full years.</p>
-<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage. I spent five years as a mortgage underwriter before I became a broker. So I've read these files from the lender's side of the desk. This page explains the patterns. The page for your own job goes deeper.</p>
+<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage LLP. I spent five years as a mortgage underwriter before I became a broker. So I've read these files from the lender's side of the desk. This page explains the patterns. The page for your own job goes deeper.</p>
 
 <h2>Salary with extras: overtime, shift pay and allowances</h2>
 <p>If you're paid a salary or a steady hourly wage, the base usually counts in full. A lender confirms it with a letter from your employer and a recent pay stub.</p>

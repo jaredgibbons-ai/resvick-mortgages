@@ -139,7 +139,7 @@ export async function onRequestPost({ request, env }) {
     const first = lead.name.split(/\s+/)[0].replace(/[^\p{L}'-]/gu, "").slice(0, 40) || "there";
     try {
       await sendEmail(env, { to: lead.email, replyTo: env.LEAD_EMAIL_TO || "joshua@resvickmortgages.com", subject: "Your " + title + " from Resvick Mortgages",
-        text: "Hi " + first + ",\n\nHere's your " + title + ":\nhttps://www.resvickmortgages.com" + path + "\n\nIt prints on letter paper. If you'd like me to look over your numbers, reply to this email or book a free 15-minute call:\nhttps://cal.com/resvickmortgages/mortgage-advice\n\nJoshua Resvick\nMortgage Broker, Xeva Mortgage\n778.882.5674\n\nYou're getting this because you asked for this download on resvickmortgages.com." });
+        text: "Hi " + first + ",\n\nHere's your " + title + ":\nhttps://www.resvickmortgages.com" + path + "\n\nIt prints on letter paper. If you'd like me to look over your numbers, reply to this email or book a free 15-minute call:\nhttps://cal.com/resvickmortgages/mortgage-advice\n\nJoshua Resvick\nMortgage Broker, Xeva Mortgage LLP\n778.882.5674\n\nYou're getting this because you asked for this download on resvickmortgages.com." });
     } catch {}
   }
   return delivered ? new Response("ok", { status: 200 }) : new Response("Delivery failed", { status: 502 });
