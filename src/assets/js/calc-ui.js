@@ -292,7 +292,7 @@
     var pb = out.querySelector("[data-print]");
     if (pb) pb.addEventListener("click", function () {
       var tool = form.closest(".tool"); if (!tool) { try { window.print(); } catch (e) {} return; }
-      var meta = document.createElement("p"); meta.className = "print-meta"; meta.textContent = "Resvick Mortgages · " + document.title + " · printed " + new Date().toLocaleDateString("en-CA") + " · estimate only, not an approval";
+      var meta = document.createElement("p"); meta.className = "print-meta"; meta.textContent = "Joshua Resvick, Mortgage Broker, Xeva Mortgage LLP · " + document.title + " · printed " + new Date().toLocaleDateString("en-CA") + " · estimate only, not an approval";
       tool.insertBefore(meta, tool.firstChild); tool.classList.add("printing"); document.body.classList.add("printing-tool");
       var done = function () { tool.classList.remove("printing"); document.body.classList.remove("printing-tool"); if (meta.parentNode) meta.parentNode.removeChild(meta); window.removeEventListener("afterprint", done); };
       window.addEventListener("afterprint", done); setTimeout(done, 60000);

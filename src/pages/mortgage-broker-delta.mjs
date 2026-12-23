@@ -15,7 +15,7 @@ ${short({
 })}
 <p>Delta is really three places. North Delta is the largest community and the most suburban. Ladner, a former fishing village, and Tsawwassen make up South Delta. Delta is also the largest municipality in Metro Vancouver by area, and most of its land is farmland protected by the Agricultural Land Reserve.</p>
 <p>That mix matters for a mortgage. A detached house with a suite in North Delta, a farm lot in Ladner and a home on leased land in Tsawwassen are three different files. Lenders don't treat them the same way.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. My office is in Surrey, next door to North Delta, and I work with Ladner, Tsawwassen and North Delta clients by phone, video and secure uploads. There is no Delta branch. You get a former underwriter who has funded over 1,000 mortgages, and you can <a href="/contact/">book a 15-minute call</a> to start.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. My office is in Surrey, next door to North Delta, and I work with Ladner, Tsawwassen and North Delta clients by phone, video and secure uploads. There is no Delta branch. You get a former underwriter who has funded over 1,000 mortgages, and you can <a href="/contact/">book a 15-minute call</a> to start.</p>
 
 ${ratesStrip()}
 
@@ -102,7 +102,7 @@ ${cta({ title: "Talk to a broker who serves Delta", text: "Book a 15-minute call
 export default {
   slug: "/mortgage-broker-delta/",
   h1: "Mortgage broker in Delta, BC: North Delta, Ladner and Tsawwassen",
-  lede: "Buying your first home in Delta, moving within it, or renewing? I'm Joshua Resvick, with Xeva Mortgage, and I serve North Delta and South Delta from my Surrey office. Suites, farmland, flood plain and leased land, read the way a lender reads them.",
+  lede: "Buying your first home in Delta, moving within it, or renewing? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve North Delta and South Delta from my Surrey office. Suites, farmland, flood plain and leased land, read the way a lender reads them.",
   crumbs: [["Home", "/"], ["Serving Delta", "/mortgage-broker-delta/"]],
   nav: "/about-joshua-resvick/",
   body,

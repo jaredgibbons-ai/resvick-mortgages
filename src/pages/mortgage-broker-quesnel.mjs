@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid."
 })}
 <p>Quesnel sits where the Quesnel River meets the Fraser River, on Highway 97. It lies nearly evenly between Prince George and Williams Lake (Wikipedia, Quesnel, read October 2026). The 2021 census counted 9,889 people (North Cariboo Housing Needs Assessment, December 2024, read October 2026).</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as a lender's underwriter before I started brokering, and more than 1,000 mortgages have been funded through me. I work from my Surrey office and help Quesnel clients by phone and video. There is no Quesnel branch. You can <a href="/contact/">book a 15-minute call</a> from home, from the truck or on a break.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as a lender's underwriter before I started brokering, and more than 1,000 mortgages have been funded through me. I work from my Surrey office and help Quesnel clients by phone and video. There is no Quesnel branch. You can <a href="/contact/">book a 15-minute call</a> from home, from the truck or on a break.</p>
 
 ${ratesStrip()}
 
@@ -115,7 +115,7 @@ ${cta({ title: "Talk to a broker who serves Quesnel", text: "Book a 15-minute ca
 export default {
   slug: "/mortgage-broker-quesnel/",
   h1: "Mortgage broker in Quesnel, BC: buying a home or moving to Quesnel",
-  lede: "Buying a home in Quesnel, or moving to Quesnel for work? I'm Joshua Resvick, with Xeva Mortgage, and I serve Quesnel from my Surrey office by phone and video. Mill, mine and hospital pay, self-employed income, acreages and suites, explained the way an underwriter reads them.",
+  lede: "Buying a home in Quesnel, or moving to Quesnel for work? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Quesnel from my Surrey office by phone and video. Mill, mine and hospital pay, self-employed income, acreages and suites, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Quesnel", "/mortgage-broker-quesnel/"]],
   nav: "/about-joshua-resvick/",
   body,

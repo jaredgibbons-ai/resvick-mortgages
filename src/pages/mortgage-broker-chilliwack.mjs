@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and describe the property you have in mind."
 })}
 <p>Chilliwack draws a few kinds of buyers. Some are first-time buyers who want a home they can afford. Some are Lower Mainland owners selling at a high price and buying with room to spare. Others want land, animals or a lake cabin. Each of those needs a different mortgage file.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage. I work with Chilliwack, Sardis and Vedder clients from my Surrey office, by phone and video, and have no Chilliwack branch. I was an underwriter for five years and have funded over 1,000 mortgages. <a href="/contact/">Book a 15-minute call</a> to start.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP. I work with Chilliwack, Sardis and Vedder clients from my Surrey office, by phone and video, and have no Chilliwack branch. I was an underwriter for five years and have funded over 1,000 mortgages. <a href="/contact/">Book a 15-minute call</a> to start.</p>
 
 ${ratesStrip()}
 
@@ -75,7 +75,7 @@ ${cta({ title: "Talk to a broker who serves Chilliwack", text: "Book a 15-minute
 export default {
   slug: "/mortgage-broker-chilliwack/",
   h1: "Mortgage broker serving Chilliwack, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve Chilliwack and the eastern Fraser Valley from my Surrey office by phone and video. Moving-up buyers, acreages, suites, manufactured homes and Cultus Lake leases, handled like an underwriter would.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve Chilliwack and the eastern Fraser Valley from my Surrey office by phone and video. Moving-up buyers, acreages, suites, manufactured homes and Cultus Lake leases, handled like an underwriter would.",
   crumbs: [["Home", "/"], ["Serving Chilliwack", "/mortgage-broker-chilliwack/"]],
   nav: "/about-joshua-resvick/",
   body,

@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call, and bring the strata documents if you already have them."
 })}
 <p>White Rock is a small city on Semiahmoo Bay, surrounded on three sides by Surrey. Buyers here come with different stories. Some are selling a larger house nearby and moving to the water. Some are retiring into a condo. Others are younger buyers who want the beach and a short drive to work.</p>
-<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage, and a former underwriter. My office is in Surrey, a short drive from White Rock, and I work with clients by phone, video and secure uploads. There is no White Rock branch. More than 1,000 mortgages have been funded through me, and you can <a href="/contact/">book a 15-minute call</a> to start.</p>
+<p>I'm Joshua Resvick, a licensed mortgage broker with Xeva Mortgage LLP, and a former underwriter. My office is in Surrey, a short drive from White Rock, and I work with clients by phone, video and secure uploads. There is no White Rock branch. More than 1,000 mortgages have been funded through me, and you can <a href="/contact/">book a 15-minute call</a> to start.</p>
 
 ${ratesStrip()}
 
@@ -84,7 +84,7 @@ ${cta({ title: "Talk to a broker who serves White Rock", text: "Book a 15-minute
 export default {
   slug: "/mortgage-broker-white-rock/",
   h1: "Mortgage broker serving White Rock, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve White Rock from my Surrey office. Strata documents, downsizing and retirement income read the way a lender reads them, for purchases, renewals and refinances.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve White Rock from my Surrey office. Strata documents, downsizing and retirement income read the way a lender reads them, for purchases, renewals and refinances.",
   crumbs: [["Home", "/"], ["Serving White Rock", "/mortgage-broker-white-rock/"]],
   nav: "/about-joshua-resvick/",
   body,

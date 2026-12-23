@@ -5,17 +5,17 @@ export const SPECS = {
   "/": {
     exempt: true,
     title: "Resvick Mortgages | BC Mortgage Broker — Renewals & First-Time Buyers",
-    meta: "Joshua Resvick is a BC mortgage broker with Xeva Mortgage. 1,000+ mortgages funded, an underwriter's eye, and a plan for your mortgage long after it funds.",
+    meta: "Joshua Resvick is a BC mortgage broker with Xeva Mortgage LLP. 1,000+ mortgages funded, an underwriter's eye, and a plan for your mortgage long after it funds.",
     links: ["/mortgage-rates-bc/", "/first-time-home-buyer-bc/", "/mortgage-renewal-bc/", "/refinance-mortgage-bc/", "/self-employed-mortgage-bc/", "/mortgage-aftercare-program/", "/lender-comparison-report/", "/mortgage-calculators/", "/about-joshua-resvick/"]
   },
   "/about-joshua-resvick/": {
     title: "About Joshua Resvick | Mortgage Broker in Surrey, BC",
-    meta: "Meet Joshua Resvick of Resvick Mortgages (Xeva Mortgage). An underwriting background, 1,000+ mortgages funded, and clear advice for buyers across BC.",
+    meta: "Meet Joshua Resvick of Resvick Mortgages (Xeva Mortgage LLP). An underwriting background, 1,000+ mortgages funded, and clear advice for buyers across BC.",
     links: ["/mortgage-aftercare-program/", "/lender-comparison-report/", "/how-mortgage-brokers-get-paid/", "/first-time-home-buyer-bc/", "/mortgage-renewal-bc/", "/mortgage-broker-surrey/", "/contact/"]
   },
   "/contact/": {
     title: "Contact Resvick Mortgages | Book a 15-Minute Call",
-    meta: "Book a 15-minute call with Joshua Resvick, BC mortgage broker at Xeva Mortgage in Surrey. Call 778.882.5674 or email joshua@resvickmortgages.com.",
+    meta: "Book a 15-minute call with Joshua Resvick, BC mortgage broker at Xeva Mortgage LLP in Surrey. Call 778.882.5674 or email joshua@resvickmortgages.com.",
     links: ["/mortgage-application-checklist/", "/mortgage-calculators/#affordability", "/first-time-home-buyer-bc/", "/mortgage-renewal-bc/", "/mortgage-aftercare-program/", "/about-joshua-resvick/"]
   },
   "/mortgage-calculators/": {

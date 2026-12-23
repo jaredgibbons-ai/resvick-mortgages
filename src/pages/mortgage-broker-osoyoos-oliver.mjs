@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me how you are paid and whether the home is on freehold or leased land."
 })}
 <p>Osoyoos and Oliver sit in the South Okanagan desert, about 30 km apart on Highway 97. Osoyoos is on the Canada-US border. Oliver bills itself as wine country. Destination Osoyoos says more than 40 wineries lie within a 20-minute drive (Destination Osoyoos, Road Tripping to Osoyoos, read October 2026). Both are small towns with their own rules for suites, rentals and farm land. A mortgage here often comes with a question about the land, the season or the lease.</p>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I work from my Surrey office and help Osoyoos and Oliver clients by phone and video. There is no branch in either town. You can <a href="/contact/">book a 15-minute call</a> from your porch or your truck.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. I spent five years as a lender's underwriter before I started brokering, so I know what a lender's desk looks for in a file. I work from my Surrey office and help Osoyoos and Oliver clients by phone and video. There is no branch in either town. You can <a href="/contact/">book a 15-minute call</a> from your porch or your truck.</p>
 
 ${ratesStrip()}
 
@@ -105,7 +105,7 @@ ${cta({ title: "Talk to a broker who serves Osoyoos and Oliver", text: "Book a 1
 export default {
   slug: "/mortgage-broker-osoyoos-oliver/",
   h1: "Mortgage broker in Osoyoos and Oliver, BC: buying in the South Okanagan",
-  lede: "Buying a home in Osoyoos or Oliver, or moving to the South Okanagan? I'm Joshua Resvick, with Xeva Mortgage, and I serve wine country from my Surrey office by phone and video. Retirees, vineyard pay, leasehold homes on band land and farm lots, explained the way an underwriter reads them.",
+  lede: "Buying a home in Osoyoos or Oliver, or moving to the South Okanagan? I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve wine country from my Surrey office by phone and video. Retirees, vineyard pay, leasehold homes on band land and farm lots, explained the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Osoyoos and Oliver", "/mortgage-broker-osoyoos-oliver/"]],
   nav: "/about-joshua-resvick/",
   body,

@@ -7,7 +7,7 @@ ${short({ answer: "Your base salary counts in full. Overtime, court time and eve
 <p>A lender reads a police file a little differently depending on who signs your paycheque. So it helps to start there.</p>
 <p>Most of BC is policed by the RCMP. The Province lists 11 independent municipal departments: Abbotsford, Central Saanich, Delta, Nelson, New Westminster, Oak Bay, Port Moody, Saanich, Vancouver, Victoria/Esquimalt and West Vancouver (Province of BC, Municipal policing, read December 2026). Surrey Police Service became Surrey's police of jurisdiction on November 29, 2024 (BC Gov News, November 29, 2024).</p>
 <p>Why does that matter? An RCMP member works for a federal employer and can be posted anywhere in Canada. A municipal officer works for a police board and usually stays in one city. Both are strong employers in a lender's eyes. But the risks an underwriter thinks about are different, and so are the mortgage features you should care about.</p>
-<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage. I spent five years as an underwriter before I became a broker, and police income is one of the files where that background earns its keep.</p>
+<p>I'm Joshua Resvick, a mortgage broker with Xeva Mortgage LLP. I spent five years as an underwriter before I became a broker, and police income is one of the files where that background earns its keep.</p>
 
 <h2>Overtime: the part that decides your number</h2>
 <p>Police pay rarely matches the base salary on your offer letter. Your T4 picks up extended shifts, call-outs, standby, court on your days off and planned event work.</p>

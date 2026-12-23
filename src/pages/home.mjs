@@ -6,6 +6,7 @@ const photo = fs.existsSync("src/assets/img/josh-hero.webp")
   : "";
 
 const hero = `<div class="hero-copy"><h1>Joshua Resvick<span class="sr-only">, </span><span class="h1-sub">Your BC mortgage broker</span></h1>
+<p class="hero-brokerage">Licensed with <strong>${SITE.brokerage}</strong></p>
 <p class="lede">I compare lenders for you, explain every step in plain English and stay with you after closing. On most mortgages, the lender pays me and you pay nothing.</p>
 ${actionCards()}<p class="hero-phone">Not sure where to start? <a href="/mortgage-check/" data-evt="checkup_click">Take the two-minute quiz</a>, or call <a href="${SITE.phoneHref}" data-evt="phone_click">${SITE.phone}</a>.</p></div>${photo}`;
 
@@ -31,7 +32,7 @@ ${ratesStrip()}
 
 <h2>What it costs</h2>
 <p>On a mortgage with a mainstream (A) lender, the lender pays me. You pay nothing. Fees only come up on some B-lender, private and commercial files, and BC rules say you see them in writing first. Here is <a href="/how-mortgage-brokers-get-paid/">how brokers get paid</a>.</p>
-<p>I'm licensed by the BC Financial Services Authority (BCFSA), licence MB503619, through Xeva Mortgage, brokerage licence #X300203. You can look me up in BCFSA's public lookup any time.</p>
+<p>I'm licensed by the BC Financial Services Authority (BCFSA), licence MB503619, through Xeva Mortgage LLP, brokerage licence #X300203. You can look me up in BCFSA's public lookup any time.</p>
 
 <h2>Why me</h2>
 <p>I spent five years as a mortgage underwriter before I became a broker. So I read your file the way a lender will, and fix the problems before it gets sent. That means fewer surprises late in the process. More on the <a href="/about-joshua-resvick/">About page</a>.</p>
@@ -56,11 +57,11 @@ export default {
   nav: "/",
   body,
   faqs: [
-    { q: "Is a mortgage broker the same as a mortgage company?", a: "Not quite. A bank or mortgage company lends its own money. A mortgage broker compares many lenders and places your mortgage with the one that fits. I'm licensed with Xeva Mortgage, a BC brokerage. On most mortgages the lender pays me, so you pay nothing for the comparison." },
+    { q: "Is a mortgage broker the same as a mortgage company?", a: "Not quite. A bank or mortgage company lends its own money. A mortgage broker compares many lenders and places your mortgage with the one that fits. I'm licensed with Xeva Mortgage LLP, a BC brokerage. On most mortgages the lender pays me, so you pay nothing for the comparison." },
     { q: "How do I choose a mortgage broker in BC?", a: "Check their licence on BCFSA's Find a Mortgage Broker search. Then ask how many lenders they compare, how they're paid, and whether you'll get the options in writing. Ask who will actually work on your file. A good broker answers all four without hesitating." },
     { q: "How much does a mortgage broker cost?", a: "On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees only come up on some B-lender, private and commercial files, and BC rules require written disclosure before you commit. I explain the whole thing on my <a href=\"/how-mortgage-brokers-get-paid/\">page about how brokers get paid</a>." },
     { q: "Why use a broker instead of going to my bank?", a: "Your bank can only offer its own products. A broker can compare several lenders and pick the one whose rules, penalties and flexibility fit your file, not just the one with a nice posted rate. The comparison is the whole point. Read the full answer on <a href=\"/mortgage-broker-vs-bank/\">broker versus bank</a>." },
     { q: "How fast can a mortgage be arranged?", a: "Mostly it depends on how quickly your documents arrive and how soon the lender can appraise the property. A clean, complete file moves fastest, which is why I review it like an underwriter first. Tell me your deadline on the first call and I'll plan backwards from it." },
-    { q: "Where do you work, and who do you serve?", a: "My office is at #106, 2626 Croydon Drive in Surrey, and the brokerage is Xeva Mortgage. Everything can be done online or by phone, so I work with clients across British Columbia, not just near Surrey, and you never need to visit the office unless you'd like to. <a href=\"/contact/\">Get in touch</a> to start." }
+    { q: "Where do you work, and who do you serve?", a: "My office is at #106, 2626 Croydon Drive in Surrey, and the brokerage is Xeva Mortgage LLP. Everything can be done online or by phone, so I work with clients across British Columbia, not just near Surrey, and you never need to visit the office unless you'd like to. <a href=\"/contact/\">Get in touch</a> to start." }
   ]
 };

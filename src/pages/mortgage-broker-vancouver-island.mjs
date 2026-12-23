@@ -33,7 +33,7 @@ ${short({
 })}
 
 <h2>One broker for the whole Island</h2>
-<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage. My office is in Surrey, and I serve Island clients by phone, video and secure upload. There is no Island branch, and you don't need one. The lender, the appraiser and your lawyer or notary all do their parts where the home is.</p>
+<p>I'm Joshua Resvick, a BC mortgage broker with Xeva Mortgage LLP. My office is in Surrey, and I serve Island clients by phone, video and secure upload. There is no Island branch, and you don't need one. The lender, the appraiser and your lawyer or notary all do their parts where the home is.</p>
 <p>Before I started brokering, I spent five years as a lender's underwriter. That's the desk that says yes or no. On the Island, the questions that desk asks change a lot from one town to the next. A condo in Langford, a heritage house in Victoria, and an older home near the water in Port Alberni are three different files.</p>
 
 <h2>What homes are worth across the Island</h2>
@@ -95,7 +95,7 @@ ${cta({ title: "Talk to a broker who serves the whole Island", text: "Book a 15-
 export default {
   slug: "/mortgage-broker-vancouver-island/",
   h1: "Mortgage broker on Vancouver Island: comparing towns from Victoria to Campbell River",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I serve the whole Island by phone and video from my Surrey office. Assessed values, the empty-home tax, rental rules and suites, town by town, with a page for each.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I serve the whole Island by phone and video from my Surrey office. Assessed values, the empty-home tax, rental rules and suites, town by town, with a page for each.",
   crumbs: [["Home", "/"], ["Cities", "/bc-mortgage-broker-service-areas/"], ["Vancouver Island", "/mortgage-broker-vancouver-island/"]],
   nav: "/about-joshua-resvick/",
   body,

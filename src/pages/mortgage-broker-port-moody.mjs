@@ -13,7 +13,7 @@ ${short({
   next: "Book a 15-minute call and tell me whether you are looking at a strata home or a house."
 })}
 <p>Port Moody is at the east end of Burrard Inlet. Burnaby is to the west, Coquitlam to the east and south, and the small villages of Belcarra and Anmore lie to the northwest and north. Mountains rise to the north, and the highest point in the city is 712 metres (Wikipedia, Port Moody, read October 2026).</p>
-<p>I'm Joshua Resvick, a mortgage broker licensed through Xeva Mortgage, and a former underwriter. I spent five years assessing files for a lender, then ten years as a broker, with more than 1,000 mortgages funded. I serve Port Moody from my Surrey office. There is no office in the city, and you work with me directly.</p>
+<p>I'm Joshua Resvick, a mortgage broker licensed through Xeva Mortgage LLP, and a former underwriter. I spent five years assessing files for a lender, then ten years as a broker, with more than 1,000 mortgages funded. I serve Port Moody from my Surrey office. There is no office in the city, and you work with me directly.</p>
 
 ${ratesStrip()}
 
@@ -80,7 +80,7 @@ ${cta({ title: "Talk to a broker who serves Port Moody", text: "Book a 15-minute
 export default {
   slug: "/mortgage-broker-port-moody/",
   h1: "Mortgage broker serving Port Moody, BC",
-  lede: "I'm Joshua Resvick, with Xeva Mortgage, and I help Port Moody buyers and owners from my Surrey office by phone and video. Strata homes, presales, larger purchase prices and suites, read the way an underwriter reads them.",
+  lede: "I'm Joshua Resvick, with Xeva Mortgage LLP, and I help Port Moody buyers and owners from my Surrey office by phone and video. Strata homes, presales, larger purchase prices and suites, read the way an underwriter reads them.",
   crumbs: [["Home", "/"], ["Serving Port Moody", "/mortgage-broker-port-moody/"]],
   nav: "/about-joshua-resvick/",
   body,

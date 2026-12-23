@@ -27,7 +27,7 @@ Accounts stay in Josh's or Xeva's name; Jared and the builder get access, never 
 ## 4. Search Console and GBP
 - [ ] Verify the domain in Search Console under Josh's account; submit `https://www.resvickmortgages.com/sitemap.xml`; watch coverage for the old URLs for 60 days.
 - [ ] Google Business Profile per docs/GBP-SETUP.md (claim, categories, 20 service areas, services = site architecture, Q&A, photos, booking link, UTM website link).
-- [ ] Directories per docs/DIRECTORY-LISTINGS.md (Birdeye, WOWA, ThreeBestRated, Bing, Apple, Yelp, Xeva profile), then the Surrey and White Rock boards of trade and the BC mortgage-broker directories. Use one NAP block everywhere: Resvick Mortgages · Joshua Resvick, Mortgage Broker · Xeva Mortgage · #106, 2626 Croydon Drive, Surrey, BC V3Z 0S8 · 778.882.5674 · https://www.resvickmortgages.com/. Ask Xeva compliance to approve third-party listings first.
+- [ ] Directories per docs/DIRECTORY-LISTINGS.md (Birdeye, WOWA, ThreeBestRated, Bing, Apple, Yelp, Xeva profile), then the Surrey and White Rock boards of trade and the BC mortgage-broker directories. Use one NAP block everywhere: Resvick Mortgages · Joshua Resvick, Mortgage Broker · Xeva Mortgage LLP · #106, 2626 Croydon Drive, Surrey, BC V3Z 0S8 · 778.882.5674 · https://www.resvickmortgages.com/. Ask Xeva compliance to approve third-party listings first.
 - [ ] City pages: local facts (src/lib/city-facts/) were read from official pages in October 2026. Re-check short-term rental and suite rules every six months. Jared's own Fraser Valley notes still to add.
 
 ## 5. Pre-launch QA (run on the production preview)
