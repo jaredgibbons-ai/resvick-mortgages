@@ -60,7 +60,7 @@ ${callout("Get the pre-approval conversation right", "<p>A pre-approval for a ne
 <h2>How I approach a young business</h2>
 <p>I spent five years as an underwriter. I learned what an underwriter needs to say yes to a file with no history. There's a clear line from the old job to the new business. The deposits match the story. And nothing is left unexplained.</p>
 <p>He builds your file in that order and finds the lenders interested in your case. Then he tells you what's best: buy now with a B lender, bring in a co-signer, or wait a year. Every client gets a written comparison before deciding.</p>
-<p>The fees are simple. On an A-lender mortgage, the lender pays the broker and you pay nothing. On B or private files, any fee is disclosed in writing on BCFSA Form 1A before you commit.</p>
+<p>The fees are simple. On an A-lender mortgage, the lender pays the broker and you pay nothing. On B or private files, any fee is disclosed in writing before you commit.</p>
 <p><a href="/contact/">Contact me</a> and bring your start date, your former role and any contracts you hold. That's enough for a first answer.</p>
 
 ${cta({ title: "Less than two years in business?", text: "Book a 15-minute call. I'll tell you which lenders can look at your file today, what a co-signer or larger down payment would change, and whether waiting is the smarter move." })}
@@ -78,6 +78,6 @@ export default {
     { q: "Does it help if my new business is in the same industry as my old job?", a: "Yes, a great deal. Lenders call it continuity. An employee who becomes self-employed doing the same work has not changed careers, and many lenders will consider the file with less than two years of history. A complete change of field usually needs the full two years." },
     { q: "Should I wait until I have two years of tax returns?", a: "Sometimes that is the best advice, and I'll say so. Waiting avoids B-lender pricing and gives you a standard file. Buying now can make sense when you have a co-signer, a large down payment or a market reason not to wait. The decision deserves real numbers." },
     { q: "What documents prove a new business is real?", a: "Registration or incorporation papers, GST registration, business bank statements since the first day, signed contracts, paid invoices, a year-to-date profit and loss statement, and your previous T4s with an employer letter showing your old role in the same field." },
-    { q: "Will I pay a fee to arrange a mortgage as a new business owner?", a: "Not on an A-lender mortgage, where the lender pays the broker. If your file is placed with a B or private lender, a fee can apply, and it must be disclosed to you in writing under BCFSA Form 1A before you commit." }
+    { q: "Will I pay a fee to arrange a mortgage as a new business owner?", a: "Not on an A-lender mortgage, where the lender pays the broker. If your file is placed with a B or private lender, a fee can apply, and it must be disclosed to you in writing before you commit." }
   ]
 };

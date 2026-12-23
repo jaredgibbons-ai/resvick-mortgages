@@ -47,7 +47,7 @@ ${censusTable("new-westminster")}
 <h3>Building a laneway home or infill in New Westminster</h3>
 <p>A New Westminster house can have one secondary suite, and most single detached lots can also hold a laneway or carriage house. The City's infill program allows up to six units, such as suites, laneway homes, triplexes and quadplexes. Lenders fund a build in stages as the work is done, and a smaller job can be a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction guide</a> covers the draws, and the <a href="/secondary-suite-refinance/">suite refinance page</a> covers adding a unit.</p>
 <h3>Private mortgages in New Westminster</h3>
-<p>Private lending here usually comes up in three cases. An older strata building has a large special levy, a buyer closes before a sale completes, or income is too new to document. It's short and costs more, and the plan back to a regular lender matters most. You see any fee on BCFSA's Form 1A before you commit. Read <a href="/private-mortgage-lending-bc/">how private mortgages work</a> before you sign one.</p>
+<p>Private lending here usually comes up in three cases. An older strata building has a large special levy, a buyer closes before a sale completes, or income is too new to document. It's short and costs more, and the plan back to a regular lender matters most. You see any fee in writing before you commit. Read <a href="/private-mortgage-lending-bc/">how private mortgages work</a> before you sign one.</p>
 
 <h2>How I work with New Westminster clients</h2>
 <ol>
@@ -57,7 +57,7 @@ ${censusTable("new-westminster")}
 <li><strong>I keep an eye on your renewal.</strong> Under <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, you get a yearly review and a nudge well ahead of your maturity date.</li>
 </ol>
 
-${callout("What it costs you", "<p>For most New Westminster purchases and renewals, an A lender pays me for the work, and the bill to you is zero. A few files, such as a self-employed buyer with thin tax returns, may call for a B or private lender. If so, BC rules require written disclosure of any fee on BCFSA's Form 1A before you commit to anything.</p>")}
+${callout("What it costs you", "<p>For most New Westminster purchases and renewals, an A lender pays me for the work, and the bill to you is zero. A few files, such as a self-employed buyer with thin tax returns, may call for a B or private lender. If so, BC rules require written disclosure of any fee before you commit to anything.</p>")}
 
 <h2>Buying, renewing and refinancing here</h2>
 <p><strong>First-time buyers</strong> in New Westminster often start with a condo near transit. The BC transfer tax exemption, the First Home Savings Account, the Home Buyers' Plan and the new-home GST rebate can all play a part. Each has its own test. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> shows how to line them up, and the <a href="/first-time-buyer-programs-bc/">programs page</a> explains each one.</p>

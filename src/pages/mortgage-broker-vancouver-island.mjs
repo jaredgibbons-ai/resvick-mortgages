@@ -85,7 +85,7 @@ ${table}
 <li><strong>Retiring here?</strong> Lenders commonly count pensions and registered income. The <a href="/mortgages-for-retirees-and-seniors/">retirees page</a> and the <a href="/downsizing-and-your-mortgage/">downsizing page</a> explain how.</li>
 </ol>
 
-${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some files, such as new self-employment or recent credit trouble, may need a B or private lender. If a fee applies, you will see it in writing on BCFSA's Form 1A before you agree to anything.</p>")}
+${callout("What a mortgage broker costs", "<p>When the deal goes through an A lender, the lender pays me and you pay nothing for my work. Some files, such as new self-employment or recent credit trouble, may need a B or private lender. If a fee applies, you will see it in writing before you agree to anything.</p>")}
 
 <p class="more-links"><strong>Where to go next.</strong> First-time buyers can start with the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a>, and self-employed buyers with the <a href="/self-employed-mortgage-bc/">self-employed hub</a>. Owners coming up for renewal can read the <a href="/mortgage-renewal-bc/">renewal guide</a>. Check today's benchmarks on the <a href="/mortgage-rates-bc/">BC rates hub</a>, test your numbers in the <a href="/mortgage-calculators/">mortgage calculators</a>, and learn about <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>. The full list of towns is on the <a href="/bc-mortgage-broker-service-areas/">cities served page</a>.</p>
 

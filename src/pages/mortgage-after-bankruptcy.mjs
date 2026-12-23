@@ -50,7 +50,7 @@ ${callout("Documents to gather", "<p>Start with the standard items on the <a hre
 <p>Want or need to buy before an A lender will look at the file? There are two interim routes.</p>
 <p>Depending on the lender and product, a B lender may fund a purchase or refinance within a year of discharge, and sometimes sooner. You need rebuilt credit and at least 20 percent down. The rate is higher and a lender fee applies. But the terms are short, and the move to an A lender is planned from the start.</p>
 <p>A private lender will fund sooner still, based on equity instead of credit. The cost only makes sense for a short time, with a set exit date.</p>
-<p>On either route, a broker fee can apply. BC rules require it to be disclosed to you in writing under BCFSA Form 1A before you commit. On an A-lender mortgage, the lender pays the broker and you pay nothing for the service. I show you every cost before you decide.</p>
+<p>On either route, a broker fee can apply. BC rules require it to be disclosed to you in writing before you commit. On an A-lender mortgage, the lender pays the broker and you pay nothing for the service. I show you every cost before you decide.</p>
 
 <h2>If you had a consumer proposal instead</h2>
 <p>A consumer proposal is a different legal process. It has a different reporting period, and lenders treat it a little differently. If you had a proposal, not a bankruptcy, read the page on <a href="/mortgage-after-consumer-proposal/">getting a mortgage after a consumer proposal</a>. For a wider look at how lenders weigh credit, the page on <a href="/bad-credit-mortgage-bc/">bad credit mortgages</a> covers the full range.</p>
@@ -74,6 +74,6 @@ export default {
     { q: "Does a bankruptcy have to be off my credit report first?", a: "No. Equifax Canada keeps a first bankruptcy on the report for six years after discharge, but lenders approve mortgages well before that, provided the time since discharge and the re-established credit meet their expectations. The entry is read alongside the clean history that follows it, not on its own." },
     { q: "What is the 2/2/2 rule?", a: "An industry rule of thumb for rebuilt credit: two active accounts, each open about two years, with limits around $2,000 or more, all paid on time. It is not a regulation, and lenders apply it flexibly, but it describes what an underwriter wants to see after a bankruptcy." },
     { q: "Can I buy with 5 percent down after a bankruptcy?", a: "Sometimes. A purchase with less than 20 percent down must be insured, and the insurer applies its own standards on time since discharge and re-established credit. Where the file meets both the insurer's and the lender's rules, 5 percent down at A-lender pricing is possible." },
-    { q: "Will I pay a broker fee because of my bankruptcy?", a: "Not if the mortgage is placed with an A lender, where the lender pays the broker and you pay nothing. If your file needs a B or private lender in the interim, a fee can apply and must be disclosed to you in writing under BCFSA Form 1A before you commit." }
+    { q: "Will I pay a broker fee because of my bankruptcy?", a: "Not if the mortgage is placed with an A lender, where the lender pays the broker and you pay nothing. If your file needs a B or private lender in the interim, a fee can apply and must be disclosed to you in writing before you commit." }
   ]
 };

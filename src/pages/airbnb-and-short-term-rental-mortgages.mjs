@@ -49,7 +49,7 @@ ${cta({ title: "Planning to buy a property with rental income in mind?", text: "
 </ul>
 <p>Whatever the route, the lender will want two things. The property must be insured for its actual use. And that use must be legal where the property sits. The <a href="/investment-property-mortgages-bc/">investment property mortgage guide</a> covers the wider rules for rental financing, including down payments and door limits.</p>
 
-${callout("Fees, and who pays the broker", "<p>On a mortgage with an A lender, the lender pays the broker. You pay nothing for the service. Short-term rental files end up at B lenders more often than most. On those files, lender fees are normal and a broker fee may apply. In BC, both are disclosed in writing on BCFSA's Form 1A before you commit. My written comparison shows each option's total cost, fees included. <a href=\"/contact/\">Contact me</a> with the property and the plan.</p>")}
+${callout("Fees, and who pays the broker", "<p>On a mortgage with an A lender, the lender pays the broker. You pay nothing for the service. Short-term rental files end up at B lenders more often than most. On those files, lender fees are normal and a broker fee may apply. In BC, both are disclosed in writing before you commit. My written comparison shows each option's total cost, fees included. <a href=\"/contact/\">Contact me</a> with the property and the plan.</p>")}
 `;
 
 export default {

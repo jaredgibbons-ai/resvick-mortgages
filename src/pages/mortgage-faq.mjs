@@ -12,7 +12,7 @@ ${short({
 <p>Rules and figures were checked against the sources named on each linked page. Where lenders differ, the answer says so. Where a rule has a date, the linked page shows it.</p>
 
 <h2>Working with a broker</h2>
-<p>Start here if you're wondering who I'm and what it costs. The short version: on an A-lender mortgage the lender pays the broker. Any borrower fee on other files must be shown to you in writing first. The <a href="/how-mortgage-brokers-get-paid/">page on how brokers get paid</a> has the full picture, and <a href="/mortgage-broker-vs-bank/">broker versus bank</a> compares the two routes side by side.</p>
+<p>Start here if you're wondering who I am and what it costs. The short version: on an A-lender mortgage the lender pays the broker. Any borrower fee on other files must be shown to you in writing first. The <a href="/how-mortgage-brokers-get-paid/">page on how brokers get paid</a> has the full picture, and <a href="/mortgage-broker-vs-bank/">broker versus bank</a> compares the two routes side by side.</p>
 
 <h2>Buying a home</h2>
 <p>Buyers usually have the same first questions: how much cash, what a pre-approval really is, and which programs stack. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> walks the whole path in order. The <a href="/down-payment-guide-bc/">down payment guide</a> and the <a href="/closing-costs-bc/">closing costs page</a> turn the rules into your own numbers.</p>
@@ -37,7 +37,7 @@ export default {
   nav: "/resources/",
   body,
   faqs: [
-    { q: "How much does a mortgage broker cost in BC?", a: "Nothing on a mortgage placed with an A lender, because the lender pays the broker. Fees can apply on some B-lender and private files. If one does, BC rules require you to see the amount in writing, on BCFSA's Form 1A, before you commit. See <a href=\"/how-mortgage-brokers-get-paid/\">how brokers get paid</a>." },
+    { q: "How much does a mortgage broker cost in BC?", a: "Nothing on a mortgage placed with an A lender, because the lender pays the broker. Fees can apply on some B-lender and private files. If one does, BC rules require you to see the amount in writing before you commit. See <a href=\"/how-mortgage-brokers-get-paid/\">how brokers get paid</a>." },
     { q: "Can a broker get a better rate than my bank?", a: "No broker can promise that. A broker can price your file with several lenders. The results sit next to your bank's offer, with the penalty method and prepayment terms. Then you choose with the facts in front of you. The <a href=\"/mortgage-broker-vs-bank/\">broker versus bank page</a> compares the two." },
     { q: "How do I check that you are licensed?", a: "Use the BCFSA public lookup for mortgage brokers. My broker licence is MB503619, and Xeva Mortgage LLP's brokerage licence is X300203. It takes a minute, and it's worth doing for any broker you meet. More on the <a href=\"/about-joshua-resvick/\">about page</a>." },
     { q: "Do I have to visit the Surrey office?", a: "No. Most clients work with me by phone, email, video and secure document links from anywhere in BC. If you'd like to meet in person, that can be arranged by appointment at the Surrey office. The <a href=\"/contact/\">contact page</a> has the details." },

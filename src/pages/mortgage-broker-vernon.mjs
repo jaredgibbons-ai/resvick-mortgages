@@ -52,7 +52,7 @@ ${censusTable("vernon")}
 </ol>
 <p>Afterwards, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> adds a yearly review and a nudge ahead of maturity, so your renewal gets compared.</p>
 
-${callout("What you pay", "<p>On most North Okanagan files the lender pays me, and you pay me nothing. Land-heavy or unusual-income files can end up with a B or private lender instead. When that happens, any fee to you is written out on BCFSA's Form 1A before you agree.</p>")}
+${callout("What you pay", "<p>On most North Okanagan files the lender pays me, and you pay me nothing. Land-heavy or unusual-income files can end up with a B or private lender instead. When that happens, any fee to you is written out before you agree.</p>")}
 
 <h2>Construction, self-employed, commercial and reverse mortgages in Vernon</h2>
 <p>Lake property, hobby farms and suites already make Vernon files varied. These four services come up most after a plain purchase.</p>
@@ -63,7 +63,7 @@ ${callout("What you pay", "<p>On most North Okanagan files the lender pays me, a
 <h3>Commercial mortgages in Vernon</h3>
 <p>If you want to buy the building your business runs from, a shop with a suite above, or a small mixed-use property, I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a>. The lender reads the business and the property as well as you. A working orchard or farm is agricultural lending instead, and the <a href="/farm-and-alr-mortgages-bc/">farm and ALR page</a> covers it. On a commercial file the borrower pays my fee, and it's written down before you sign.</p>
 <h3>Reverse mortgages in Vernon</h3>
-<p>Retirees are one of the main groups buying in the North Okanagan. Homeowners 55 and up can tap equity through a <a href="/reverse-mortgage-bc/">reverse mortgage</a>, with no payments until the home is sold. Interest builds up, so the equity left shrinks over time. My reverse mortgages are with HomeEquity Bank. Start with the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<p>Retirees are one of the main groups buying in the North Okanagan. Homeowners 55 and up can tap equity through a <a href="/reverse-mortgage-bc/">reverse mortgage</a>, with no payments due until you sell, move out or pass away. Interest builds up, so the equity left shrinks over time. My reverse mortgages are with HomeEquity Bank. Start with the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
 
 <h2>Buying, renewing and borrowing against equity</h2>
 <p>First-time buyers in Vernon use the same programs as the rest of BC. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> lays out the order, and the <a href="/mortgage-rates-bc/">BC mortgage rates hub</a> explains how a rate is set.</p>

@@ -54,7 +54,7 @@ ${costToBuy("Mission", [["Typical house", 993000]], "Lower Mainland")}
 <h3>Self-employed trades</h3>
 <p>One Mission worker in six was self-employed in 2021, many of them in the trades. Expect a lender to ask for two years of returns, plus financial statements for an incorporated business. When write-offs shrink your taxable income, a B lender may read your business another way, for a higher rate. Start with the <a href="/mortgage-for-contractors/">contractor page</a>.</p>
 <h3>Private mortgages in Mission</h3>
-<p>Private money is short-term lending secured mostly by equity. In Mission it tends to bridge a move, when the new home closes before the old one sells. It can also cover a rural property no bank will take as it stands. The cost is higher, and fees appear on BCFSA's Form 1A before you commit. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>, and compare it with a regular <a href="/bridge-financing/">bridge loan</a>.</p>
+<p>Private money is short-term lending secured mostly by equity. In Mission it tends to bridge a move, when the new home closes before the old one sells. It can also cover a rural property no bank will take as it stands. The cost is higher, and fees are put in writing before you commit. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>, and compare it with a regular <a href="/bridge-financing/">bridge loan</a>.</p>
 <h3>Commercial property in Mission</h3>
 <p>Trades owners often want their own shop or yard instead of renting one. I arrange <a href="/commercial-mortgages-bc/">commercial mortgages</a> to buy or refinance a shop, a yard or a mixed-use building. The lender reviews the property and the business behind it. On commercial work the borrower pays my fee, which I disclose in writing before you sign.</p>
 
@@ -66,7 +66,7 @@ ${costToBuy("Mission", [["Typical house", 993000]], "Lower Mainland")}
 <li><strong>Follows through later.</strong> <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> brings a yearly review and a check-in around six months before maturity, so the renewal gets compared.</li>
 </ol>
 
-${callout("What you pay", "<p>Most Mission files go to an A lender. The lender pays me and you pay nothing for my work. Some rural or self-employed deals need a B or private lender instead, and then BCFSA's Form 1A shows any fee to you in writing before you commit.</p>")}
+${callout("What you pay", "<p>Most Mission files go to an A lender. The lender pays me and you pay nothing for my work. Some rural or self-employed deals need a B or private lender instead, and then any fee is shown to you in writing before you commit.</p>")}
 
 <h2>Buying, renewing and refinancing in Mission</h2>
 <p><strong>First-time buyers</strong> in Mission can use the BC programs: the transfer tax exemption, the First Home Savings Account and the Home Buyers' Plan. The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> shows how to combine them.</p>

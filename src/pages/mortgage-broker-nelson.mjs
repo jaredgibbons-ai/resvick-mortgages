@@ -64,7 +64,7 @@ ${costToBuy("Nelson", [["Typical house", 699000], ["Typical strata home", 560000
 <p>Income is the first thing I sort out. A remote salary, a small business, a term contract at the college and a pension each suit different lenders. Next comes the home. A century-old house, a steep lot, a laneway house or plans for rental income all change which lender fits.</p>
 <p>I put the choices on paper in a <a href="/lender-comparison-report/">Lender Comparison Report</a>, with term, penalty method and portability side by side. After you close, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> brings an annual review and a call about six months before renewal. The <a href="/mortgage-renewal-bc/">renewal guide</a> explains the timing.</p>
 
-${callout("Paying for broker help", "<p>On most files you don't. When an A lender funds the mortgage, it pays the broker. A file that needs a B or private lender, such as one with new self-employment income, may carry a fee. Any fee is set out in writing on BCFSA's Form 1A before you sign.</p>")}
+${callout("Paying for broker help", "<p>On most files you don't. When an A lender funds the mortgage, it pays the broker. A file that needs a B or private lender, such as one with new self-employment income, may carry a fee. Any fee is set out in writing before you sign.</p>")}
 
 
 <p>Before we talk, it can help to read the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a>, <a href="/mortgage-rates-bc/">how BC mortgage rates are set</a>, the <a href="/closing-costs-bc/">closing costs guide</a> and the <a href="/down-payment-guide-bc/">down payment guide</a>.</p>

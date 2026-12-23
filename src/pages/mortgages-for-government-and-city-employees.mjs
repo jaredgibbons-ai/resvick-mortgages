@@ -125,7 +125,7 @@ ${short({ answer: "Steady pay on a published grid helps a file. Lenders still lo
 
 <h2>Rates and what the service costs</h2>
 <p>Your rate depends on your down payment, credit, property and lender. The <a href="/mortgage-rates-bc/">mortgage rates page</a> explains how rates are set, and a call gets you current figures.</p>
-<p>Most public-sector files with steady income go to a mainstream A lender. On those, the lender pays the broker and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files, and they're shown to you in writing on BCFSA's Form 1A before you commit.</p>
+<p>Most public-sector files with steady income go to a mainstream A lender. On those, the lender pays the broker and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files, and they're shown to you in writing before you commit.</p>
 
 ${callout("Why an underwriting background helps here", "<p>An underwriter asks one question about a public-sector file. How much of this income will still be there in two years? I build your application to answer that before it is asked. I show the grid, the status and the history, and I explain anything that looks unusual.</p>")}
 
@@ -147,6 +147,6 @@ export default {
     { q: "Does my government pension count as income for a mortgage?", a: "Pension contributions come off your pay, and lenders qualify you on gross pay. A pension you aren't yet receiving isn't income for qualifying. Once you retire and receive pension payments, lenders can count that as income. Ask your plan for an estimate before you plan around it." },
     { q: "Will a lender count overtime, standby and shift premiums?", a: "Many lenders count them when you have a two-year history on your T4s, often using the lower of last year or the average. Some cap them, and some count none. A letter from your employer saying the extra pay is regular can help. Lenders vary quite a bit." },
     { q: "Can I buy if I'm moving to BC or within BC for a government job?", a: "Often, yes. A pre-approval gives you a number to shop with, and bridge financing may help if you must buy before selling. Lenders set the terms and costs. I work with clients across BC by phone and video, so you can plan the move before you arrive." },
-    { q: "Does it cost me anything to use a mortgage broker?", a: "On a mortgage placed with a mainstream A lender, where most steady public-sector files land, the lender pays the broker and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files, and BC rules require written disclosure on Form 1A before you commit." }
+    { q: "Does it cost me anything to use a mortgage broker?", a: "On a mortgage placed with a mainstream A lender, where most steady public-sector files land, the lender pays the broker and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files, and BC rules require written disclosure before you commit." }
   ]
 };

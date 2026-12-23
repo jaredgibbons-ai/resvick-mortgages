@@ -20,7 +20,7 @@ ${short({
 <li><strong>First Nation land.</strong> Some Nations lease land for homes that are sold to the public. Leases are often long, and many are prepaid. See the notes for <a href="/mortgage-broker-west-kelowna/">West Kelowna</a> and <a href="/mortgage-broker-delta/">Delta</a>.</li>
 <li><strong>University land.</strong> SFU Community Trust says it prepares sites at UniverCity in Burnaby for developers on a prepaid, 99-year leasehold basis (SFU Community Trust, UniverCity for developers, read October 2026). Other university lands in the Vancouver area also use leases.</li>
 <li><strong>Manufactured home parks.</strong> You buy the home and lease the pad. My page on <a href="/mobile-home-mortgages-bc/">mobile and manufactured home mortgages</a> covers these. Parks in <a href="/mortgage-broker-langley/">Langley</a>, <a href="/mortgage-broker-kelowna/">Kelowna</a> and <a href="/mortgage-broker-chilliwack/">Chilliwack</a> are examples.</li>
-<li><strong>Older leasehold neighbourhoods.</strong> Some land near Vancouver's waterfront and its universities is leasehold, as our <a href="/mortgage-broker-vancouver/">Vancouver page</a> notes.</li>
+<li><strong>Older leasehold neighbourhoods.</strong> Some land near Vancouver's waterfront and its universities is leasehold, as my <a href="/mortgage-broker-vancouver/">Vancouver page</a> notes.</li>
 <li><strong>Retirement and resort communities.</strong> MLS® listings in Kelowna show 55-plus and golf communities sold as leasehold, some with a monthly lease charge and some with strata fees too (Realtor.ca MLS® listings, read October 2026).</li>
 </ul>
 <p>Be careful with the word "leasehold" in a listing. It covers many different arrangements. Ask for the actual lease and read the term, the price and the rules on transfer.</p>
@@ -44,7 +44,7 @@ ${short({
 
 <h2>Costs and taxes can differ</h2>
 <p>Closing costs on leased land can be different from a normal purchase. Taxes may differ too. For example, Westbank First Nation says most properties on its land carry no PST, GST, property transfer tax or speculation tax (Westbank First Nation, Benefits to purchasing on leasehold land, August 21, 2019, read October 2026). That is one Nation's statement about its own land. Other leasehold land follows different rules. Ask your lawyer to confirm the taxes for your exact property.</p>
-<p>You can check the standard property transfer tax with our <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a>, and see the other costs in our <a href="/closing-costs-bc/">closing costs guide</a>. Then ask your lawyer how the lease changes the numbers.</p>
+<p>You can check the standard property transfer tax with my <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a>, and see the other costs in my <a href="/closing-costs-bc/">closing costs guide</a>. Then ask your lawyer how the lease changes the numbers.</p>
 
 <h2>Resale and renewal</h2>
 <p>Leasehold homes can be harder to resell. The group of buyers who can get financing is smaller, and the number gets smaller as the lease runs down. Think about the exit before you buy. How many years will be left in ten years? Would a buyer still find a lender?</p>
@@ -59,7 +59,7 @@ ${callout("Check these before you make an offer", "<ul><li>Get a full copy of th
 <li><strong>The right lender.</strong> Not every lender works on leased land. I place your file with a specific lender that does, and show you the terms in writing. Which lender fits depends on the lease and on your timing, so I confirm it once I have seen both. Banks and credit unions that have financed leased land in BC include Scotiabank, Vancity, Coast Capital Savings, Prospera Credit Union and BlueShore Financial. Each keeps its own list of lessors and developments it will accept, and those lists change.</li>
 <li><strong>Conditions that fit the lease.</strong> I help you set a financing condition with enough time for the lender to review the lease.</li>
 </ol>
-<p>Most files go to a mainstream lender, which pays me. In that case you pay nothing for my work. A leasehold file that needs a B lender or private lender can carry a fee. If so, it appears in writing on BCFSA's Form 1A before you commit. See <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
+<p>Most files go to a mainstream lender, which pays me. In that case you pay nothing for my work. A leasehold file that needs a B lender or private lender can carry a fee. If so, it appears in writing before you commit. See <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
 
 ${cta({ title: "Looking at a leasehold home?", text: "Send the lease or the listing before you write an offer. I'll tell you what lenders are likely to ask, so the financing condition fits the property." })}
 `;

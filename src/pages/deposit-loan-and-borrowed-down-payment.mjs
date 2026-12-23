@@ -49,7 +49,7 @@ ${cta({ title: "Find out if borrowing the down payment makes sense for you", tex
 <li><strong>Anyone who could save it within a year or two.</strong> Waiting avoids all three costs above. The programs on the <a href="/first-time-home-buyer-bc/">first-time home buyer page</a> help too. The First Home Savings Account, in particular, makes saving faster than it used to be.</li>
 <li><strong>Anyone being told it is simple.</strong> It isn't. The product exists and it's legitimate. It has three costs that must be counted honestly.</li>
 </ul>
-<p>On a mortgage placed with a prime lender under a flex-down program, the lender pays the broker and you pay nothing for the arrangement. Fees arise only on B-lender, private and commercial files. You get written disclosure on a Form 1A first. If you want the numbers run for your own situation, <a href="/contact/">contact me</a> or book a call.</p>
+<p>On a mortgage placed with a prime lender under a flex-down program, the lender pays the broker and you pay nothing for the arrangement. Fees arise only on B-lender, private and commercial files. You get written disclosure first. If you want the numbers run for your own situation, <a href="/contact/">contact me</a> or book a call.</p>
 
 ${callout("A borrowed down payment is still a down payment", "<p>The money has to be real, in your account, and traceable to a loan you are responsible for. Lenders verify the source. The program is a way to fund a five percent down payment from credit, not a way around having one.</p>")}
 `;

@@ -63,7 +63,7 @@ ${costToBuy("Port Alberni", [["Typical house", 485000]], "Vancouver Island")}
 <h3>Building a suite or extra units</h3>
 <p>Under the 2024 zoning, most residential lots in the City can hold 3 to 4 units. Lots without City water or sewer, or larger than about an acre, are limited to a house and a suite. Lenders fund a build in stages after inspections, so set money aside to keep the job moving between payments. The <a href="/construction-and-self-build-mortgages-bc/">construction and self-build guide</a> has the steps.</p>
 <h3>Private mortgages in the valley</h3>
-<p>Private lenders make short loans that rest mostly on your equity. Here a private loan can carry a house that needs major work before a bank will lend on it, or give time to rebuild credit. Expect a higher rate. Any fee must be listed on BCFSA's Form 1A before you sign. Plan the move back to a regular lender before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
+<p>Private lenders make short loans that rest mostly on your equity. Here a private loan can carry a house that needs major work before a bank will lend on it, or give time to rebuild credit. Expect a higher rate. Any fee must be shown to you in writing before you sign. Plan the move back to a regular lender before you sign. See <a href="/private-mortgage-lending-bc/">private mortgage lending</a>.</p>
 <h3>Commercial property</h3>
 <p>As the gateway to Tofino and Ucluelet, the valley has plenty of marine, tourism and trades businesses that own their buildings. I can arrange a <a href="/commercial-mortgages-bc/">commercial mortgage</a> to buy or refinance one. Tourism income can be seasonal, so lenders look closely at the business's statements and the property. You pay my fee on a commercial file, and you have it in writing before you sign.</p>
 
@@ -71,7 +71,7 @@ ${costToBuy("Port Alberni", [["Typical house", 485000]], "Vancouver Island")}
 <p>I start with your income, because it decides which lenders even look at the file. A pension is read one way, a union wage with overtime another, and a fishing or contracting business another again. Then I look at the house. Its age, its distance from the water, a suite, a well or reserve land can each change the lender.</p>
 <p>When the choices are clear, I put them side by side in a <a href="/lender-comparison-report/">Lender Comparison Report</a>, with term, penalty method and portability for each. After closing, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> includes a check-in each year and a call about six months before your term ends. The <a href="/mortgage-renewal-bc/">renewal guide</a> covers what happens then.</p>
 
-${callout("Do you pay me?", "<p>Not on an ordinary file. When an A lender takes the mortgage, the lender pays the broker. A few Alberni Valley files, such as a home needing major work or recent credit problems, go to a B or private lender, and those can carry a fee. You see any fee in writing on BCFSA's Form 1A first.</p>")}
+${callout("Do you pay me?", "<p>Not on an ordinary file. When an A lender takes the mortgage, the lender pays the broker. A few Alberni Valley files, such as a home needing major work or recent credit problems, go to a B or private lender, and those can carry a fee. You see any fee in writing first.</p>")}
 
 
 <p>Before we talk, it can help to read the <a href="/mortgage-pre-approval-bc/">pre-approval guide</a>, the <a href="/mortgage-calculators/">mortgage calculators</a>, <a href="/mortgage-rates-bc/">how BC mortgage rates are set</a> and the <a href="/mortgage-broker-vancouver-island/">Vancouver Island overview</a>.</p>
@@ -95,7 +95,7 @@ export default {
     { q: "Can a retiree get a mortgage in Port Alberni?", a: "Often, yes. Lenders commonly count pensions, CPP, OAS and registered income from statements. A larger down payment from the sale of a past home helps. I check which lenders fit your income before you make an offer." },
     { q: "Will insurance be harder on a home near the water?", a: "It can be. Port Alberni has tsunami evacuation zones, and some insurers price low-lying homes higher. Get a quote before you remove conditions, because a lender won't fund without proof of insurance." },
     { q: "Can I refinance an older Port Alberni home to pay for repairs?", a: "Often, yes. Most lenders refinance up to 80 percent of what the home is worth, minus your balance. That can cover a roof, an oil tank removal or a suite. Get contractor quotes first, and price any penalty on your current term." },
-    { q: "Do you arrange private mortgages in Port Alberni?", a: "Sometimes. A short private loan secured by equity can carry a home that needs major work, or give you time to rebuild credit. It costs more than a bank mortgage, and BCFSA's Form 1A lists any fee before you agree." },
+    { q: "Do you arrange private mortgages in Port Alberni?", a: "Sometimes. A short private loan secured by equity can carry a home that needs major work, or give you time to rebuild credit. It costs more than a bank mortgage, and you see any fee in writing before you agree." },
     { q: "Can I add a suite to a Port Alberni home?", a: "Often. The City's 2024 zoning allows 3 to 4 units on most residential lots, with limits on lots without City water or sewer. Get permits, since lenders usually count rent only from a legal suite." }
   ]
 };

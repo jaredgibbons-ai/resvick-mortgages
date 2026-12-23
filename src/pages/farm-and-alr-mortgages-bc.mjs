@@ -70,7 +70,7 @@ ${cta({ title: "Looking at an acreage or farm property?", text: "Send me the lis
 </ul>
 <p>Private lending on acreage is most often a bridge. It might help complete a purchase while an ALC decision is pending. It might finish a house that a residential lender will then refinance. Or it might buy time to document farm income. It should have an exit plan from the first day.</p>
 
-${callout("Fees, and who pays the broker", "<p>On an acreage financed with a residential A lender, the lender pays the broker and you pay nothing for the service. Agricultural lenders have their own fee structures. B-lender and private files can carry lender fees and sometimes a broker fee, disclosed on BCFSA's Form 1A before you commit. I'll tell you which kind of file a property is before anything is submitted. <a href=\"/contact/\">Contact me</a> with the listing and the ALR status.</p>")}
+${callout("Fees, and who pays the broker", "<p>On an acreage financed with a residential A lender, the lender pays the broker and you pay nothing for the service. Agricultural lenders have their own fee structures. B-lender and private files can carry lender fees and sometimes a broker fee, disclosed in writing before you commit. I'll tell you which kind of file a property is before anything is submitted. <a href=\"/contact/\">Contact me</a> with the listing and the ALR status.</p>")}
 `;
 
 export default {

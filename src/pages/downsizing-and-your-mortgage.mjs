@@ -62,7 +62,7 @@ ${short({
 <li><strong>Mortgage-free or a small mortgage</strong>, laid out side by side in a written Lender Comparison Report, with the costs of each.</li>
 <li><strong>Aftercare.</strong> After the move, the <a href="/mortgage-aftercare-program/">aftercare program</a> reviews the mortgage each year, if there is one. That matters more as your income changes in retirement.</li>
 </ol>
-<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>On a mortgage placed with an A lender, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files. They are disclosed in writing before you commit.</p>
 
 <h2>The traps</h2>
 <ul>

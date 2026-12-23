@@ -49,21 +49,21 @@ ${censusTable("squamish")}
 <p>Three rules differ between Squamish and Whistler, so do not assume they match.</p>
 <ul>
 <li><strong>Speculation and vacancy tax.</strong> Squamish is on the Province's list of taxable areas. Whistler is not. (Province of British Columbia, Taxable areas for the speculation and vacancy tax, updated December 8, 2025, read October 2026).</li>
-<li><strong>Federal ban on non-Canadian buyers.</strong> It applies inside census areas, and Squamish is in one. (Prohibition on the Purchase of Residential Property by Non-Canadians Regulations, SOR/2022-250, read October 2026). Under current law the ban ends on January 1, 2027. The November 2026 federal budget proposes extending it to 2029 for existing homes and exempting new homes, which still needs legislation.</li>
+<li><strong>Federal ban on non-Canadian buyers.</strong> It applies inside census areas, and Squamish is in one (Prohibition on the Purchase of Residential Property by Non-Canadians Regulations, SOR/2022-250, read October 2026). The ban runs to January 1, 2029, after Parliament extended it in December 2026 (Bill C-42, Statutes of Canada 2026, chapter 31). An exemption for newly built homes has been proposed but is not in force. My <a href="/foreign-buyers-bc/">foreign buyers page</a> has the details.</li>
 <li><strong>BC additional property transfer tax.</strong> The 20% tax applies only in named regions, and Squamish is not one. (Property Transfer Tax Regulation, B.C. Reg. 74/88, read October 2026).</li>
 </ul>
-<p>Our <a href="/foreign-buyers-bc/">foreign buyers page</a> has more. A lawyer should confirm the rules for your own purchase.</p>
+<p>My <a href="/foreign-buyers-bc/">foreign buyers page</a> has more. A lawyer should confirm the rules for your own purchase.</p>
 
 <h2>Self-employed, construction, refinance and private mortgages in Squamish</h2>
 <p>How you're paid matters most on a Squamish file. These four services come up once that's sorted.</p>
 <h3>Self-employed mortgages in Squamish</h3>
-<p>About 20.7 percent of Squamish workers were self-employed in the 2021 Census, one of the highest shares on this site. A lender reads two years of tax returns, after expenses, and averages a big season with a slow one. If you've been on your own less than two years, the <a href="/newly-self-employed-mortgage/">newly self-employed page</a> covers the shorter track record. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains the rest.</p>
+<p>About 20.7 percent of Squamish workers were self-employed in the 2021 Census, one of the highest shares of the towns I cover. A lender reads two years of tax returns, after expenses, and averages a big season with a slow one. If you've been on your own less than two years, the <a href="/newly-self-employed-mortgage/">newly self-employed page</a> covers the shorter track record. The <a href="/self-employed-mortgage-bc/">self-employed hub</a> explains the rest.</p>
 <h3>Building a coach house in Squamish</h3>
 <p>The District allows a secondary suite in a single-unit or two-unit home. Single-unit zones can also have one accessory dwelling, such as a coach house, with a building permit. Short-term rental isn't allowed in a suite or coach house. Money for a build comes in draws tied to progress on site. Two pages cover the details: <a href="/construction-and-self-build-mortgages-bc/">construction and self-build</a> and <a href="/secondary-suite-refinance/">secondary suite refinancing</a>.</p>
 <h3>Refinancing a Squamish home</h3>
 <p>If you already own in Squamish, a refinance can fund a coach house, clear debt or release equity toward a move. Expect a cap of about 80 percent of the appraised value. Mid-term refinances start with a penalty quote from your lender. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it.</p>
 <h3>Private mortgages in Squamish</h3>
-<p>Private lending here usually comes up in three cases. A buyer closes before a sale completes, a recreational property doesn't suit most lenders, or income is too new to document. It's a bridge, not a home for the mortgage, so the exit matters most. Any fee is disclosed on BCFSA's Form 1A first. <a href="/private-mortgage-lending-bc/">Private mortgage lending</a> covers the details.</p>
+<p>Private lending here usually comes up in three cases. A buyer closes before a sale completes, a recreational property doesn't suit most lenders, or income is too new to document. It's a bridge, not a home for the mortgage, so the exit matters most. Any fee is disclosed to you in writing first. <a href="/private-mortgage-lending-bc/">Private mortgage lending</a> covers the details.</p>
 
 <h2>What I do for Sea-to-Sky clients</h2>
 <ol>
@@ -73,7 +73,7 @@ ${censusTable("squamish")}
 <li><strong>Follows up later.</strong> With <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage each year and check in ahead of maturity.</li>
 </ol>
 
-${callout("What you pay", "<p>On most Squamish and Whistler files, an A lender pays me, and the cost to you is zero. Contract-income files and some resort properties can end up with a B or private lender. In that case, BC rules require any fee to you to be shown in writing on BCFSA's Form 1A before you agree.</p>")}
+${callout("What you pay", "<p>On most Squamish and Whistler files, an A lender pays me, and the cost to you is zero. Contract-income files and some resort properties can end up with a B or private lender. In that case, BC rules require any fee to you to be shown in writing before you agree.</p>")}
 
 <h2>Buying, renewing and refinancing up the highway</h2>
 <p><strong>First-time buyers</strong> here can claim the same help as buyers anywhere in BC, including the First Home Savings Account and the Home Buyers' Plan. The <a href="/first-time-home-buyer-bc/">first-time buyer guide</a> explains how the pieces fit, and the <a href="/guides/fhsa-and-home-buyers-plan-together/">guide on using both accounts</a> covers the withdrawal rules.</p>

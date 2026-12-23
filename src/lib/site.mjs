@@ -505,7 +505,7 @@ const BYLINE_SKIP = new Set(["/", "/apply/", "/contact/", "/about-joshua-resvick
 function byline(page) {
   if (page.noindex || page.home || page.quiz || page.hero || BYLINE_SKIP.has(page.slug)) return "";
   const when = page.updated && /^\d{4}-\d{2}-\d{2}$/.test(page.updated) && !String(page.slug).startsWith("/guides/") ? ` Updated ${longDate(page.updated)}.` : "";
-  return `<p class="byline" data-nocount>By <a href="/about-joshua-resvick/">${esc(SITE.person)}</a>, mortgage broker, BCFSA licence ${esc(SITE.brokerLicence)}.${when}</p>`;
+  return `<p class="byline" data-nocount>By <a href="/about-joshua-resvick/">${esc(SITE.person)}</a>, mortgage broker with ${esc(SITE.brokerage)}, BCFSA licence ${esc(SITE.brokerLicence)}.${when}</p>`;
 }
 /** page: {slug,title,meta,h1,lede,body,faqs,crumbs,schema:[...],home,closing,updated,assets:{calc:bool}} */
 export function render(page) {

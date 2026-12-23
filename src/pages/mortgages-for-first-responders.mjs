@@ -24,7 +24,7 @@ ${short({ answer: "Every lender counts your base pay in full. Overtime, premiums
 <p>Either way, a lender sees a government employer, a set pay scale and 24-hour shift work. That's a strong file. The questions are about timing and the extras.</p>
 <ul>
 <li><strong>Training and probation.</strong> Some lenders will lend once you're on the job with a letter of employment. Others want probation or the training period finished first. Tell me where you are in it.</li>
-<li><strong>Overtime and shift premiums.</strong> As for police and nurses, these usually count once two years of them show on your T4s. Lenders average them or use the lower year.</li>
+<li><strong>Overtime and shift premiums.</strong> As with police and nurses, these usually count once two years of them show on your T4s. Lenders average them or use the lower year.</li>
 <li><strong>Not yet permanent.</strong> If you're on a call-in list, lenders look at your hours history and how long you've been with the employer.</li>
 <li><strong>Transfers.</strong> A federal officer can move between institutions. If a move is likely, pick a mortgage you can take with you. My page on <a href="/porting-your-mortgage/">porting your mortgage</a> explains how that works.</li>
 </ul>
@@ -70,7 +70,7 @@ ${short({ answer: "Every lender counts your base pay in full. Overtime, premiums
 
 <h2>Rates and what you pay for the service</h2>
 <p>Your rate depends on your down payment, credit, property and lender. The <a href="/mortgage-rates-bc/">mortgage rates page</a> explains how rates are set, and a call gets you current figures.</p>
-<p>With a mainstream A lender, the lender pays the broker, and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files. In BC, they're shown to you in writing on BCFSA's Form 1A before you commit. A first-responder file with steady base pay is almost always an A-lender file.</p>
+<p>With a mainstream A lender, the lender pays the broker, and you pay nothing for the service. Fees apply only on some B-lender, private and commercial files. In BC, they're shown to you in writing before you commit. A first-responder file with steady base pay is almost always an A-lender file.</p>
 <p>Buying for the first time? The <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> walks through the programs and the order of steps.</p>
 
 ${callout("Why an underwriting background matters here", "<p>An underwriter reads a shift-work file by asking one question. How much of this income will still be there in two years? I build your application to answer that before it's asked. I lay out the base pay on the grid and the variable pay with its two-year history. I explain anything that looks unusual.</p>")}
@@ -92,7 +92,7 @@ export default {
     { q: "Is there a special mortgage program for first responders in Canada?", a: "No government or insurer program exists specifically for first responders. Some lenders or brokers advertise first-responder offers, which are ordinary mortgages with marketing attached. The real advantage is a lender that reads shift income correctly and counts your variable pay, which is a matter of lender policy, not a program." },
     { q: "Can I get a mortgage while on probation with my department?", a: "Often, yes. Many lenders accept a probationary officer, firefighter or paramedic with a strong offer letter from a municipal or provincial employer, because the base pay is on a published grid. Others require probation to be complete. Tell your broker your status so the file goes to a lender that accepts it." },
     { q: "Does paid-duty or off-duty business income count?", a: "It can, if it has a history. Paid-duty income with two years on your T4s is treated like other variable pay. Income from a side business run through a corporation is self-employment income and needs two years of tax returns, and lenders use the net figure after expenses rather than the gross." },
-    { q: "What does a broker cost a first responder?", a: "On a mortgage placed with an A lender, which is where most first-responder files land, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files, and BC rules require written disclosure on Form 1A before you commit to anything." },
+    { q: "What does a broker cost a first responder?", a: "On a mortgage placed with an A lender, which is where most first-responder files land, the lender pays the broker and you pay nothing for the service. Fees arise only on some B-lender, private and commercial files, and BC rules require written disclosure before you commit to anything." },
     { q: "Can a corrections officer get a mortgage while still in training?", a: "Often, once you're working with a letter of employment, but lenders differ. Some lend during probation or the training period with BC Corrections or Correctional Service Canada, and others want it finished. Overtime usually counts only after two years of it shows on your T4s." }
   ]
 };

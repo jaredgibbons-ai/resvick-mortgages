@@ -70,7 +70,7 @@ ${censusTable("abbotsford")}
 ${cityFacts("abbotsford")}
 ${callout("Nearby", `<p>I also serve <a href="/mortgage-broker-langley/">Langley</a> and <a href="/mortgage-broker-surrey/">Surrey</a>, where my office is. I also serve Mission, Chilliwack and the rest of the Fraser Valley. The Google Business Profile for Resvick Mortgages shows the Surrey office and the BC-wide service area. A review from an Abbotsford client helps the next family find me.</p>`)}
 
-<p>Farm families and small business owners here sometimes want to buy a shop, a packing building or a small commercial unit. I can arrange that kind of file too, and our <a href="/commercial-mortgages-bc/">commercial mortgage page</a> sets out the down payment, the income tests and the costs.</p>
+<p>Farm families and small business owners here sometimes want to buy a shop, a packing building or a small commercial unit. I can arrange that kind of file too, and my <a href="/commercial-mortgages-bc/">commercial mortgage page</a> sets out the down payment, the income tests and the costs.</p>
 
 
 ${cta({ title: "Buying a suite home, an acreage or a first townhouse in Abbotsford?", text: "Book a 15-minute call. You'll leave knowing what's realistic for the property you want, including what a lender will value." })}

@@ -3,7 +3,7 @@ import { cta, callout } from "../lib/site.mjs";
 
 const body = `
 ${short({
-  answer: "Two separate rules can apply to a non-resident buying in BC. Ottawa's ban on foreign buyers now runs to January 1, 2029. Parliament extended it in December 2026. The new-home exemption that the 2026 budget talked about is not part of that law. BC's own foreign buyer tax is 20 percent of the value, and it applies in five regional districts.",
+  answer: "Two separate rules can apply to a non-resident buying in BC. Ottawa's ban on foreign buyers now runs to January 1, 2029. Parliament extended it in December 2026. The new-home exemption proposed in the 2026 budget is not part of that law. BC's own foreign buyer tax is 20 percent of the value, and it applies in five regional districts.",
   who: "Non-residents and temporary residents thinking of a BC purchase, and Canadians whose partner, relative or investor is not a citizen or permanent resident.",
   next: "Find your city in the list below, then <a href=\"/contact/\">book a call</a> before you write an offer. Your lawyer must confirm your status."
 })}
@@ -22,7 +22,7 @@ ${short({
 <p>The regulations list exceptions. Some are about the deal itself, such as a gift, an inheritance, a divorce settlement or buying land to develop. Others are about the person, such as diplomats and certain refugees. Some work permit holders and international students can also qualify if they meet set conditions. Property outside a census metropolitan area or census agglomeration is excluded too. That can include some rural land (Government of Canada, Non-Canadians Regulations, current to September 30, 2026, read October 2026).</p>
 <p>The ban was due to end on January 1, 2027. It now runs two years longer. Bill C-42, the Grocery and Housing Affordability Act, received Royal Assent on December 16, 2026, and it moves the end date to January 1, 2029 (Parliament of Canada, LEGISinfo, Bill C-42, Statutes of Canada 2026, chapter 31, read December 2026).</p>
 <p>Budget 2026, released on November 5, 2026, also proposed exempting newly built homes, so non-Canadians could buy them (Fasken, Budget 2026 bulletin, November 2026, read November 2026). That exemption is not in the Act that passed. It would need a further step from Ottawa, and nobody has defined a "new" home or set a start date. Until that happens, a presale, a finished new unit and a resale home are all treated the same way under the ban.</p>
-${callout("Check before you plan around a new-home exemption", "<p>The ban did not end on January 1, 2027. It is law until January 1, 2029. An exemption for newly built homes has been proposed but is not in force, so don't sign a presale contract counting on it. I'll tell you what applies on the day you buy, not what might apply later.</p>")}
+${callout("Check before you plan around a new-home exemption", "<p>The ban no longer ends on January 1, 2027. It is law until January 1, 2029. An exemption for newly built homes has been proposed but is not in force, so don't sign a presale contract counting on it. I'll tell you what applies on the day you buy, not what might apply later.</p>")}
 
 <h2>BC's foreign buyer tax: what it costs</h2>
 <p>BC charges an additional property transfer tax of 20 percent of a home's fair market value. If the foreign buyer owns only a share, the tax applies to that share. It applies to foreign nationals, foreign corporations and taxable trustees. It is on top of the regular property transfer tax (Province of BC, Additional property transfer tax, last updated June 20, 2025, read October 2026).</p>
@@ -33,7 +33,7 @@ ${callout("Check before you plan around a new-home exemption", "<p>The ban did n
 <li>$1,000,000 home: $200,000.</li>
 <li>$1,500,000 home: $300,000.</li>
 </ul>
-<p>Our <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a> shows the regular tax. The foreign buyer tax comes on top of that, and it is due when the transfer is registered.</p>
+<p>My <a href="/bc-property-transfer-tax-calculator/">property transfer tax calculator</a> shows the regular tax. The foreign buyer tax comes on top of that, and it is due when the transfer is registered.</p>
 <p>A work permit or a student visa does not exempt a buyer. The Province does allow an exemption for a confirmed BC Provincial Nominee who buys a principal residence, and the rules for that are strict. Family members are not covered by it. (Province of BC, same page.)</p>
 
 <h2>Where the BC tax applies</h2>
@@ -55,7 +55,7 @@ ${callout("Check before you plan around a new-home exemption", "<p>The ban did n
 <li><strong>The tax is cash.</strong> A 20 percent tax is paid in cash at closing. It cannot normally be rolled into the mortgage, so plan for it on top of your down payment and <a href="/closing-costs-bc/">closing costs</a>.</li>
 <li><strong>Status changes the file.</strong> A work permit holder, a permanent resident and a non-resident each face a different lender list. If you are new here, the <a href="/new-to-canada-mortgage/">newcomer mortgage guide</a> explains the insured programs.</li>
 </ul>
-<p>I start with your status, because it decides which rules and lenders apply. I then build the file the way an underwriter would. The <a href="/mortgage-application-checklist/">application checklist</a> lists what to gather, and the <a href="/mortgage-calculators/#affordability">affordability calculator</a> gives a first look at the numbers. On most A-lender files the lender pays me and the service costs you nothing. If a file needs a B or private lender, any fee to you is shown in writing first, on BCFSA's Form 1A.</p>
+<p>I start with your status, because it decides which rules and lenders apply. I then build the file the way an underwriter would. The <a href="/mortgage-application-checklist/">application checklist</a> lists what to gather, and the <a href="/mortgage-calculators/#affordability">affordability calculator</a> gives a first look at the numbers. On most A-lender files the lender pays me and the service costs you nothing. If a file needs a B or private lender, any fee to you is shown in writing first.</p>
 
 <h2>A simple order to follow</h2>
 <ol>

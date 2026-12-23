@@ -48,9 +48,9 @@ ${censusTable("victoria")}
 <h3>Building a garden suite in Victoria</h3>
 <p>The City of Victoria allows secondary suites and detached garden suites as long-term rentals. Under the zoning bylaw as amended October 2, 2025, a garden suite and a secondary suite can both be on one lot. On land you already own, it's a staged construction loan or a refinance. The <a href="/construction-and-self-build-mortgages-bc/">construction guide</a> covers the draws, and the <a href="/secondary-suite-refinance/">suite refinance page</a> covers adding a unit.</p>
 <h3>Reverse mortgages in Victoria</h3>
-<p>Many retirees move to Victoria from across the country. From age 55, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> turns home equity into cash with no monthly payments. It's repaid when the home sells. Interest builds up over time, so it suits some households and not others. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<p>Many retirees move to Victoria from across the country. From age 55, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> turns home equity into cash with no monthly payments. It's repaid when you sell, move out or pass away. Interest builds up over time, so it suits some households and not others. I place these with HomeEquity Bank. For a first number, try the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
 <h3>Private mortgages in Victoria</h3>
-<p>Private lending here usually comes up for a leasehold or co-op home few lenders take, a buyer closing before a sale completes, or income too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. Any fee is in writing, on BCFSA's Form 1A, before you sign. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
+<p>Private lending here usually comes up for a leasehold or co-op home few lenders take, a buyer closing before a sale completes, or income too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. Any fee is in writing before you sign. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
 
 <h2>Who I work with in Victoria</h2>
 <ul>
@@ -71,7 +71,7 @@ ${censusTable("victoria")}
 <li><strong>Aftercare.</strong> After funding, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> keeps your mortgage under review. You get a yearly check, rate watching and a call about six months before your term ends.</li>
 </ol>
 
-${callout("What it costs you", "<p>On a mortgage placed with an A lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender, private and commercial files. In BC those fees must be shown in writing, on BCFSA's Form 1A, before you commit. I'll tell you which kind of file yours is on the first call.</p>")}
+${callout("What it costs you", "<p>On a mortgage placed with an A lender, the lender pays the broker. You pay nothing for the service. Fees come up only on some B-lender, private and commercial files. In BC those fees must be shown in writing before you commit. I'll tell you which kind of file yours is on the first call.</p>")}
 
 <h2>Calculators for Victoria buyers and renewers</h2>
 <p>Every tool on this site shows the full result right away. None of them ask for your email. For a Victoria purchase, most people start with three.</p>

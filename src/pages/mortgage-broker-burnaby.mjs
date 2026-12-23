@@ -65,7 +65,7 @@ ${censusTable("burnaby")}
 <h3>Refinancing a Burnaby home</h3>
 <p>A refinance can fund a laneway home, clear debt or help with a multigenerational purchase. Lenders usually stop at 80 percent of the home's value. Breaking a term early costs a penalty, so that's the first number I check. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
 <h3>Private mortgages in Burnaby</h3>
-<p>Private lending in Burnaby usually comes up for a presale that completes before the old home sells, newcomer income too new to document, or debts to clear while credit recovers. Expect a higher rate and a term of a year or two, with an exit planned from day one. You see any fee on BCFSA's Form 1A before you commit. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
+<p>Private lending in Burnaby usually comes up for a presale that completes before the old home sells, newcomer income too new to document, or debts to clear while credit recovers. Expect a higher rate and a term of a year or two, with an exit planned from day one. You see any fee in writing before you commit. The <a href="/private-mortgage-lending-bc/">private lending page</a> explains how these loans work.</p>
 
 <h2>Working with me from Burnaby</h2>
 <ol>

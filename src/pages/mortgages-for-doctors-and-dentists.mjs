@@ -19,7 +19,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 <li><strong>Clean credit.</strong> Residents often have a long list of accounts, from loans to credit cards. Late payments on any of them cost you options.</li>
 <li><strong>A realistic purchase.</strong> You may move again in two to five years for a fellowship or a first job. A home that is easy to sell or rent out gives you room.</li>
 </ul>
-<p>If you want a plan to build toward, our <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> covers the tax exemptions and savings accounts that can help. Many residents also use a <a href="/mortgage-pre-approval-bc/">pre-approval</a> to know their number before a move.</p>
+<p>If you want a plan to build toward, my <a href="/first-time-home-buyer-bc/">first-time home buyer guide</a> covers the tax exemptions and savings accounts that can help. Many residents also use a <a href="/mortgage-pre-approval-bc/">pre-approval</a> to know their number before a move.</p>
 
 <h2>Student debt and professional lines of credit</h2>
 <p>This is the part that surprises most new graduates. Lenders count your debt payments when they work out how much you can borrow. Student loans count. So does a professional line of credit, even when you aren't paying much on it yet.</p>
@@ -53,7 +53,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 <li><strong>Dividends.</strong> Dividends show up on your personal return. Many lenders count them on a two-year average. Some will add a gross-up amount, and some won't. Lenders vary.</li>
 <li><strong>Retained earnings.</strong> Money left in the corporation doesn't appear on your personal return. Some lenders will look at corporate financial statements and the notice of assessment to add some of it back. Others will not.</li>
 </ul>
-<p>The result can change your approval by a wide margin. This is why the right lender matters more for a corporation owner than almost anyone. Our <a href="/self-employed-mortgage-bc/">self-employed mortgage page</a> goes deeper on how lenders read business income. If you are in your first or second year of incorporation, the <a href="/newly-self-employed-mortgage/">newly self-employed page</a> is the better start.</p>
+<p>The result can change your approval by a wide margin. This is why the right lender matters more for a corporation owner than almost anyone. My <a href="/self-employed-mortgage-bc/">self-employed mortgage page</a> goes deeper on how lenders read business income. If you are in your first or second year of incorporation, the <a href="/newly-self-employed-mortgage/">newly self-employed page</a> is the better start.</p>
 <p>A practical tip: talk to your accountant before you change how you pay yourself. Raising your salary this year may cost you tax. It may also lift your mortgage approval. I can tell you what a lender would count, and your accountant can tell you what it costs. You decide with both answers in hand.</p>
 
 <h2>Buying a practice</h2>
@@ -72,7 +72,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 <p>A few other points matter for your cash plan.</p>
 <ul>
 <li>The First Home Savings Account lets you save $8,000 a year, up to $40,000 in total (Canada Revenue Agency, 2025, read October 2026). A first-time buyer who starts early in residency can build a good start.</li>
-<li>Closing costs are separate from your down payment. Our <a href="/closing-costs-bc/">closing costs guide</a> lists them.</li>
+<li>Closing costs are separate from your down payment. My <a href="/closing-costs-bc/">closing costs guide</a> lists them.</li>
 <li>Gifts from family are common for new graduates. They need a gift letter, and some rules apply. See the <a href="/down-payment-guide-bc/">down payment guide</a>.</li>
 <li>If your down payment is under 20%, the loan is insured, and the insurance premium is added to the mortgage.</li>
 </ul>
@@ -117,7 +117,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 </ol>
 
 <h2>What it costs</h2>
-<p>For most health professionals buying a home, the mortgage comes from a mainstream A lender. On those mortgages the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files, and they are disclosed in writing on BCFSA Form 1A before you commit. Commercial files are different, as noted above. You can read more in <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
+<p>For most health professionals buying a home, the mortgage comes from a mainstream A lender. On those mortgages the lender pays the broker, and you pay nothing for the service. Fees only come up on certain B-lender, private and commercial files, and they are disclosed in writing before you commit. Commercial files are different, as noted above. You can read more in <a href="/how-mortgage-brokers-get-paid/">how mortgage brokers get paid</a>.</p>
 
 ${callout("Bring these to the first call", "<p>Have a rough idea of your pay or your contract, your student loan and line of credit balances, and your target move date. If you have a corporation, bring last year's financial statements and your accountant's name. That is enough for me to give you a clear first read.</p>")}
 

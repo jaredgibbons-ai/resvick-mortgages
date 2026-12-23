@@ -23,7 +23,7 @@ ${short({ answer: "Lenders don't have one rule for every job. Base salary usuall
 <p>Real estate agents, owner-operators, contractors and many trades are paid by the job, not by the hour. Lenders usually treat that as self-employment. They ask for two years of tax returns and notices of assessment, and they work from the income you declared after expenses.</p>
 <p>That creates a gap. Good write-offs lower your tax bill, and they lower the income a lender sees too. Some lenders add certain expenses back. Others have stated-income programs for people whose real earnings are higher than the tax return shows. These cost more and need a larger down payment, so they aren't the first stop. My <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a> explains each route.</p>
 <p>Doctors, dentists, lawyers, accountants and engineers often work through a professional corporation. Then a lender may read two sets of papers: your personal returns and the company's financial statements. Money left in the company doesn't always count as your income, and lenders differ on that point.</p>
-${callout("Is there a special mortgage for my profession?", "<p>There is no government mortgage program for any profession. A few lenders do have policies for certain licensed professionals, such as new doctors. These are ordinary mortgages with different income rules. They are worth comparing, not assuming.</p>")}
+${callout("Is there a special mortgage for my profession?", "<p>There is no government mortgage program for any profession. A few lenders do have policies for certain licensed professionals, such as new doctors. These are ordinary mortgages with different income rules. Compare one with a regular mortgage before you assume it's the better deal.</p>")}
 
 <h2>Find your profession</h2>
 <p>Each page below covers how lenders read that kind of pay, the documents to gather and the mistakes I see most often.</p>
@@ -54,7 +54,7 @@ ${callout("Is there a special mortgage for my profession?", "<p>There is no gove
 <li><strong>Proof of your down payment.</strong> Lenders want 90 days of statements for the account it sits in.</li>
 </ul>
 <p>The <a href="/mortgage-application-checklist/">mortgage application checklist</a> covers the full list and the problems that stop applications.</p>
-<p>What does this cost you? On a mortgage with a mainstream lender, the lender pays me and you pay nothing. If your file needs a B lender or a private lender, any fee is shown to you in writing first, on BCFSA's Form 1A, before you sign anything.</p>
+<p>What does this cost you? On a mortgage with a mainstream lender, the lender pays me and you pay nothing. If your file needs a B lender or a private lender, any fee is shown to you in writing before you sign anything.</p>
 
 ${cta({ title: "Not sure how a lender will read your pay?", text: "Book a 15-minute call. Tell me your job and how you're paid, and I'll tell you which documents matter and which kind of lender fits. It's free, and there's no obligation." })}
 `;

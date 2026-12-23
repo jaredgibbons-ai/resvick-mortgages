@@ -20,7 +20,7 @@ ${short({ answer: "Answer two quick questions and you'll go to the check that fi
 </ul>
 <p>The sixth, <a href="/lender-match/">lender match</a>, isn't scored at all. It asks what matters to you in a mortgage. Then it tells you which kind of lender and rate tends to fit.</p>
 
-<h2>Why you see your result before you give us anything</h2>
+<h2>Why you see your result before you give me anything</h2>
 <p>Here's how most online mortgage quizzes work. You answer twelve questions. Then a form pops up asking for your email before it tells you anything. That's not a fair trade, because you've already done the work.</p>
 <p>So these checks work the other way round. You answer. You see your score, your band and your numbers right there on the page. Nothing gets sent anywhere. The math happens in your browser.</p>
 <p>After the result, there's one more button. It offers a written version of the same result, with my notes on what to do next. That one does ask for your name and email, so I can send it. It's optional. Plenty of people take the number and go. If you want the written version, you tick a box that says exactly what you're agreeing to. Nothing is pre-ticked for you. A call afterwards is a separate box, and it starts unticked too.</p>

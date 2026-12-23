@@ -61,7 +61,7 @@ ${costToBuy("Powell River", [["Typical house", 580000]], "Vancouver Island")}
 <p>I begin with how you earn. A salary paid from Vancouver, a pension, a new consulting business and a local job all suit different lenders. Then I look at the property: a registered suite, a Texada well, Tla'amin treaty land or a lot with few nearby sales will each steer the choice.</p>
 <p>You'll get your options written out in a <a href="/lender-comparison-report/">Lender Comparison Report</a>, comparing term, penalty method and portability. After you move in, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> means a yearly review and a call around six months before renewal. The <a href="/mortgage-renewal-bc/">renewal guide</a> walks through it.</p>
 
-${callout("What you pay for the advice", "<p>Usually nothing. With an A lender, the lender pays the broker. A unique rural home or brand-new self-employment can mean a B or private lender, and that may carry a fee. If it does, BCFSA's Form 1A shows it to you in writing before you agree.</p>")}
+${callout("What you pay for the advice", "<p>Usually nothing. With an A lender, the lender pays the broker. A unique rural home or brand-new self-employment can mean a B or private lender, and that may carry a fee. If it does, you see it in writing before you agree.</p>")}
 
 
 <p>Before we talk, it can help to read the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a>, the <a href="/mortgage-calculators/">mortgage calculators</a> and <a href="/mortgage-rates-bc/">how BC mortgage rates are set</a>.</p>

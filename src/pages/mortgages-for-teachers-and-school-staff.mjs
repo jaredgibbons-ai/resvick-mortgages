@@ -125,7 +125,7 @@ ${short({ answer: "Lenders turn a teacher's contract into a yearly salary, so te
 </ol>
 
 <h2>What the service costs</h2>
-<p>A teacher file with documented income usually lands with a mainstream A lender. On those mortgages, the lender pays the broker, so you pay nothing. Fees come up only on some B-lender, private and commercial files, and they're disclosed in writing on BCFSA's Form 1A before you commit.</p>
+<p>A teacher file with documented income usually lands with a mainstream A lender. On those mortgages, the lender pays the broker, so you pay nothing. Fees come up only on some B-lender, private and commercial files, and they're disclosed in writing before you commit.</p>
 
 ${callout("One request before the call", "<p>Find your last two T4s and one recent pay stub. Add your contract or letter of employment. With those three items, I can usually tell you in one call how a lender will read your school income.</p>")}
 

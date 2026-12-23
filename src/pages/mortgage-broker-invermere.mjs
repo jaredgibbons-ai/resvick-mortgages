@@ -101,11 +101,11 @@ ${censusTable("invermere")}
 <h3>Self-employed mortgages in Invermere</h3>
 <p>About 21.0 percent of Invermere workers were self-employed in the 2021 Census, or 425 of 2,025. Construction and hospitality were among the top industries. A lender reads two years of tax returns, after expenses, and averages a busy summer with a quiet winter. Some lenders add back certain expenses, and others offer programs that cost more. See <a href="/self-employed-mortgage-bc/">self-employed mortgages in BC</a> for the details.</p>
 <h3>Private mortgages in Invermere</h3>
-<p>Private lending here usually comes up in three cases. A recreational or acreage property isn't valued fully, seasonal income is too new to document, or a purchase closes before a sale elsewhere. Short terms and higher rates mean the exit plan comes first. Any fee is disclosed on BCFSA's Form 1A first. <a href="/private-mortgage-lending-bc/">How private mortgages work</a> is worth a read first.</p>
+<p>Private lending here usually comes up in three cases. A recreational or acreage property isn't valued fully, seasonal income is too new to document, or a purchase closes before a sale elsewhere. Short terms and higher rates mean the exit plan comes first. Any fee is disclosed to you in writing first. <a href="/private-mortgage-lending-bc/">How private mortgages work</a> is worth a read before you decide.</p>
 <h3>Adding a secondary suite in Invermere</h3>
 <p>Invermere's 2026 zoning change allows one secondary suite per lot. A permitted suite with documented rent can help a local buyer carry a mortgage. Building one on a home you own usually means a refinance, or a construction mortgage paid out in stages for a bigger project. For a whole build, read the <a href="/construction-and-self-build-mortgages-bc/">self-build guide</a>. For one unit, the <a href="/secondary-suite-refinance/">suite refinance program</a> may fit.</p>
 <h3>Reverse mortgages in Invermere</h3>
-<p>Some buyers come to Invermere to retire near the lake. If you're 55 or over and own your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when the home is sold. Interest builds up over time, so it isn't right for everyone. My reverse mortgages are with HomeEquity Bank. Start with the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
+<p>Some buyers come to Invermere to retire near the lake. If you're 55 or over and own your home, a <a href="/reverse-mortgage-bc/">reverse mortgage</a> releases equity with no regular payments, repaid when you sell, move out or pass away. Interest builds up over time, so it isn't right for everyone. My reverse mortgages are with HomeEquity Bank. Start with the <a href="/reverse-mortgage-calculator-bc/">reverse mortgage calculator</a>.</p>
 
 <h2>What I do for Columbia Valley clients</h2>
 <ol>
@@ -115,7 +115,7 @@ ${censusTable("invermere")}
 <li><strong>Stays in touch.</strong> Through <a href="/mortgage-aftercare-program/">Resvick Aftercare</a>, I review your mortgage every year and call before it matures.</li>
 </ol>
 
-${callout("Who pays for what", "<p>When a Columbia Valley file suits an A lender, that lender pays me and my help costs you nothing. Some second-home, rental or unusual-income files need a B or private lender. In that case BC rules require any fee to you to appear in writing on BCFSA Form 1A before you agree to it.</p>")}
+${callout("Who pays for what", "<p>When a Columbia Valley file suits an A lender, that lender pays me and my help costs you nothing. Some second-home, rental or unusual-income files need a B or private lender. In that case BC rules require any fee to you to appear in writing before you agree to it.</p>")}
 
 <h2>Buying, renewing and refinancing</h2>
 <p>If you already own in the valley, plan your renewal early. The <a href="/mortgage-renewal-bc/">renewal guide</a> sets out a timeline. You can test your numbers with the <a href="/mortgage-calculators/">mortgage calculators</a>. To see how a rate is set, read the <a href="/mortgage-rates-bc/">BC mortgage rates hub</a>.</p>

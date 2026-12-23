@@ -58,7 +58,7 @@ ${costToBuy("Cranbrook", [["Cranbrook house", 517000], ["Cranbrook strata home",
 <p>Manufactured homes are common in the region, both on owned land and in parks. Owning the land under it makes the biggest difference. On a rented pad, fewer lenders will help, terms are shorter and older homes may not qualify. The <a href="/mobile-home-mortgages-bc/">manufactured home page</a> explains both setups.</p>
 
 <h2>Construction, self-employed, refinance and private mortgages in Cranbrook</h2>
-<p>Hospital, college, rail, mine and trades pay drive most Cranbrook files. Here are the four that follow.</p>
+<p>Hospital, college, rail, mine and trades pay drive most Cranbrook files. These four services cover much of the rest.</p>
 <h3>Building a suite or accessory unit in Cranbrook</h3>
 <p>Cranbrook's June 2024 zoning lets a parcel have one secondary suite plus one accessory dwelling unit. A legal suite with documented rent can help you qualify. Money for a build comes in draws tied to progress on site. <a href="/construction-and-self-build-mortgages-bc/">How construction draws work</a> and <a href="/secondary-suite-refinance/">borrowing to add a suite</a> each have their own page.</p>
 <h3>Self-employed mortgages in Cranbrook</h3>
@@ -66,13 +66,13 @@ ${costToBuy("Cranbrook", [["Cranbrook house", 517000], ["Cranbrook strata home",
 <h3>Refinancing a Cranbrook home</h3>
 <p>A refinance can fund a suite or accessory unit, clear debt or pay for repairs. Expect a cap of about 80 percent of the appraised value. A penalty can wipe out the gain, so I work it out first. The <a href="/refinance-mortgage-bc/">refinancing guide</a> walks through it, and the <a href="/home-equity-estimator/">home equity estimator</a> shows roughly how much room you have.</p>
 <h3>Private mortgages in Cranbrook</h3>
-<p>Private lending here usually comes up in three cases. A buyer closes before a sale completes, a rural property doesn't suit most lenders, or income is too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. The BCFSA Form 1A lists any fee before you agree. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
+<p>Private lending here usually comes up in three cases. A buyer closes before a sale completes, a rural property doesn't suit most lenders, or income is too new to document. It costs more and runs short, so we plan the move back to a regular lender up front. You see any fee in writing before you agree. The details are on my <a href="/private-mortgage-lending-bc/">private lending page</a>.</p>
 
 <h2>How I handle East Kootenay files</h2>
 <p>First, your income. A nurse's salary, rail shifts with overtime, a mine rotation, a pension or a contracting business all point to different lenders. Second, the property. A pad home, a suite, farmland or a rural well can narrow the list quickly, so I check before you make an offer.</p>
 <p>Then I write it up. The <a href="/lender-comparison-report/">Lender Comparison Report</a> compares terms, penalty methods and portability. After closing, <a href="/mortgage-aftercare-program/">Resvick Aftercare</a> covers a yearly review and a call about six months ahead of renewal, as the <a href="/mortgage-renewal-bc/">renewal guide</a> explains.</p>
 
-${callout("Is there a fee?", "<p>Not when an A lender takes the mortgage. The lender pays the broker. Pad homes, new self-employment or credit trouble can push a file to a B or private lender, and those may carry a fee. You see any fee in writing on BCFSA's Form 1A before you commit.</p>")}
+${callout("Is there a fee?", "<p>Not when an A lender takes the mortgage. The lender pays the broker. Pad homes, new self-employment or credit trouble can push a file to a B or private lender, and those may carry a fee. You see any fee in writing before you commit.</p>")}
 
 
 <p>Before we talk, it can help to read the <a href="/first-time-home-buyer-bc/">first-time buyer guide</a>, the <a href="/mortgage-calculators/">mortgage calculators</a>, <a href="/mortgage-rates-bc/">how BC mortgage rates are set</a> and the <a href="/self-employed-mortgage-bc/">self-employed mortgage guide</a>.</p>

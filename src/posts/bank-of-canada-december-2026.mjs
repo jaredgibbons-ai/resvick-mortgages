@@ -24,9 +24,9 @@ ${short({
 <p>If your variable mortgage is priced as prime minus a discount, your rate rises by 0.25 points on the day your lender's prime changes.</p>
 
 <h2>If you hold a variable-rate mortgage</h2>
-<p>Canada has two kinds of variable mortgage. The December decision affects them differently. The <a href="/variable-rate-mortgage/">variable rate mortgage guide</a> explains both in full. Here's the short version, applied to this week.</p>
+<p>Canada has two kinds of variable mortgage. The December decision affects them differently. The <a href="/variable-rate-mortgage/">variable rate mortgage guide</a> explains both in full. Here's the short version, applied to this decision.</p>
 <p><strong>Adjustable-rate mortgages</strong> have a payment that changes when prime changes. They'll see a higher payment on the next payment date after the lender reprices.</p>
-<p>On a $500,000 balance with 22 years of amortization left, a 0.25-point increase adds roughly $65 to $70 a month. The exact number depends on the lender's compounding and amortization. That figure is an example, worked out with the site's payment engine. Your lender's statement is what counts.</p>
+<p>On a $500,000 balance with 22 years of amortization left, a 0.25-point increase adds roughly $65 to $70 a month. The exact number depends on the lender's compounding and amortization. That figure is an example, worked out with my payment calculator. Your lender's statement is what counts.</p>
 <p><strong>Variable mortgages with a static payment</strong> keep the same payment. What shifts is the split between interest and principal. These won't see a payment change. What changes is how much of each payment lowers the balance.</p>
 <p>Less principal gets paid each month, and the amortization quietly gets longer. For most people, that feels less alarming in the short run. Over time, it costs more.</p>
 <p>The thing to watch is the trigger rate. That's the rate where your fixed payment no longer covers the interest. With two increases since October, the policy rate is now half a point higher than it was in September.</p>
@@ -39,7 +39,7 @@ ${short({
 <p>If your current term was set in 2021 or early 2022, you're coming off an unusually low rate. The rate you're offered will be higher, whatever the Bank does before your maturity date. If your term was set in 2023 or 2024, the comparison is closer. It could go either way.</p>
 <p>The Bank's own research in 2025 found that most borrowers renewing in 2025 and 2026 face a higher payment. The biggest increases are for people coming off a five-year fixed (Bank of Canada, 2025).</p>
 <p>The useful response is the same in every case. Start early. Get your lender's offer in writing. Compare it with what other lenders would offer for the same balance and amortization.</p>
-<p>Since late 2024, many borrowers can move an uninsured mortgage to a different federally regulated lender at renewal without a new stress test. The balance and amortization can't go up. That rule didn't change this week.</p>
+<p>Since late 2024, many borrowers can move an uninsured mortgage to a different federally regulated lender at renewal without a new stress test. The balance and amortization can't go up. This decision doesn't change that rule.</p>
 <p>It's the most useful thing to know about a renewal when rates are rising. Your options aren't limited to the lender you already have. The <a href="/stress-test-exemption-switching-lenders/">stress-test exemption guide</a> explains who qualifies and the traps. The <a href="/mortgage-renewal-bc/">renewal guide</a> covers the process.</p>
 <p>A renewal letter arrives at least 21 days before maturity. Most lenders will hold a renewal rate 120 days out, and some earlier. When rates have been rising, a rate hold has real value. The <a href="/early-mortgage-renewal/">early renewal guide</a> explains when locking in early helps and when it costs you.</p>
 
