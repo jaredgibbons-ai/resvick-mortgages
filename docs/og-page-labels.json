@@ -958,5 +958,17 @@
   "kicker": "Mortgage rates, explained",
   "name": "Bank of Canada rate dates",
   "url": "/bank-of-canada-rate-announcement-dates/"
+ },
+ {
+  "key": "p-mortgages-by-profession",
+  "kicker": "Mortgages by job",
+  "name": "Mortgages by profession",
+  "url": "/mortgages-by-profession/"
+ },
+ {
+  "key": "p-mortgage-renewal-calculator",
+  "kicker": "Free calculator",
+  "name": "Mortgage renewal calculator",
+  "url": "/mortgage-renewal-calculator/"
  }
 ]
