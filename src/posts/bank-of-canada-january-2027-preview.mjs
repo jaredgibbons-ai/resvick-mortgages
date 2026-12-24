@@ -81,7 +81,7 @@ export default {
   slug: "/guides/bank-of-canada-january-2027-preview/",
   date: "2026-12-15",
   series: "boc",
-  title: "Bank of Canada January 27, 2027 Decision | What to Watch",
+  title: "Bank of Canada Rate Decision Jan 27, 2027 | What to Expect",
   meta: "The next Bank of Canada rate decision is January 27, 2027. Where the rate stands at 2.75%, the data to watch, and what a hold or a hike means for you.",
   h1: "Bank of Canada January 27, 2027 rate decision: what to watch and how to prepare",
   crumb: "Bank of Canada, January 2027 preview",

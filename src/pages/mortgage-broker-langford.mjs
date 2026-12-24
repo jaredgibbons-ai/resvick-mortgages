@@ -52,7 +52,7 @@ ${censusTable("langford")}
 <p>For a lender, the points are practical. Is the suite legal and permitted? Is there a lease or a rental history? A permitted suite often lets a lender count part of the rent. An unpermitted one usually can't be counted. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> explains the two methods. If you own a home and want to build one, the <a href="/secondary-suite-refinance/">secondary suite refinance page</a> covers the borrowing side.</p>
 
 <h2>Military and government households</h2>
-<p>Some Westshore households are tied to CFB Esquimalt, the provincial government or the health authority. These are steady, documented incomes, which lenders usually like. The difference is in the details. A posting can mean a move on short notice. A contract role is not a permanent one.</p>
+<p>Some Westshore households are tied to CFB Esquimalt, the provincial government or the health authority. These are steady, documented incomes, which lenders usually like. The difference is in the details. A posting can mean a move on short notice. A contract role is not a permanent one. If you work in fire, ambulance or police services, see how <a href="/mortgages-for-first-responders/">first responder mortgages</a> treat overtime and shift pay.</p>
 <p>If you are in the Forces, the <a href="/mortgages-for-military-and-veterans/">military and veterans page</a> explains how lenders read service pay and allowances. If a posting could move you in a few years, ask about <a href="/porting-your-mortgage/">porting</a> before you choose a term. Porting lets you take your rate to the next home, though you still have to qualify again.</p>
 
 <h2>Larger lots in the neighbouring districts</h2>

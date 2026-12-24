@@ -53,7 +53,7 @@ ${short({
 <ul>
 <li>Homes on rented land, like many <a href="/mobile-home-mortgages-bc/">mobile and manufactured homes</a> in parks.</li>
 <li>Homes with an unpermitted suite or addition.</li>
-<li>Rural properties, acreages and homes with unusual water or septic systems.</li>
+<li>Rural properties, acreages and homes with unusual water or septic systems. See the <a href="/farm-and-alr-mortgages-bc/">acreage mortgage guide</a>.</li>
 <li>Condos with known building problems in the strata documents.</li>
 </ul>
 <p>This is a place where a broker earns their keep. Lenders differ on which properties they'll take. I know which ones tend to lend on certain property types, and which usually don't. Matching both you and the house to the right lender is the whole job.</p>

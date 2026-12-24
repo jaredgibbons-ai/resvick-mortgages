@@ -54,7 +54,7 @@ ${ratesStrip()}
 
 <h2>Renewal rates in Vancouver</h2>
 <p>Many Vancouver owners renewing a first term now hold an uninsured mortgage. The price was above the insured cap, or the amortization was extended.</p>
-<p>Since late 2024, a straight switch to a new lender at maturity usually doesn't need a new stress test. The balance and amortization can't go up. That opened up the market for uninsured renewals in a way it hadn't been for years. So compare your current lender's renewal letter before you sign it.</p>
+<p>Since late 2024, a straight switch to a new lender at maturity usually doesn't need a new stress test. The balance and amortization can't go up. That opened up the market for uninsured renewals in a way it hadn't been for years. So <a href="/mortgage-renewal-calculator/">test your renewal letter</a> against at least one other offer before you sign it.</p>
 <p>The <a href="/mortgage-renewal-rates-bc/">renewal rates page</a> explains how renewal pricing is set and what a switch usually involves.</p>
 
 ${callout("Why no rate is printed here", `<p>A rate on a page goes out of date within days. A rate that ignores your down payment, credit, home type, amortization and purpose isn't your rate. I confirm pricing with lenders on the day you ask. A call gets you the number that applies to you.</p>`)}
