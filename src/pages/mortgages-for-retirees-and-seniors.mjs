@@ -22,7 +22,7 @@ ${short({
 <li><strong>Rental income.</strong> Counted at a share of the rent, and the share varies. See the <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a>.</li>
 <li><strong>Part-time or contract work.</strong> Usually counts after a track record. Self-employed income has its own rules, covered on the <a href="/self-employed-mortgage-bc/">self-employed page</a>.</li>
 </ul>
-<p>Some lenders also offer programs that turn savings and investments into qualifying income. A retiree with a modest pension and a large portfolio may qualify this way. The details differ by lender, so ask before you assume that your savings do not count.</p>
+<p>Some lenders also offer programs that turn savings and investments into qualifying income. A retiree with a modest pension and a large portfolio may qualify this way. The details differ by lender, so ask before you assume that your savings do not count. If you have a lot of equity and good credit but little provable income, a <a href="/no-income-verification-mortgage-bc/">no income verification mortgage</a> is another route, at a higher cost.</p>
 
 <h2>Does age matter?</h2>
 <p>A lender should judge your file on income, credit and the property, and not on your age alone. What does matter is how the mortgage fits your income over time. A lender wants to see that you can make the payment now and that the plan still works if your income changes. A shorter amortization raises the payment, and a longer one lowers it. Choosing the right length is a real decision, and it deserves a real conversation.</p>

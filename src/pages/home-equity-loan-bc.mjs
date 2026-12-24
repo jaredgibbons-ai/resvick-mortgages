@@ -56,7 +56,7 @@ ${short({
 ${callout("What it costs to arrange", "<p>On a refinance or HELOC with a mainstream (A) lender, the lender pays the broker, so you pay nothing for the advice. Second mortgages and some reverse mortgages carry lender fees, and some files carry a broker fee. Any fee is shown to you in writing before you sign. See <a href='/how-mortgage-brokers-get-paid/'>how mortgage brokers get paid</a>.</p>")}
 
 <h2>What lenders check</h2>
-<p>Every option except a reverse mortgage needs you to qualify. The lender looks at your income, your credit, your other debts and the home's value. For a refinance or HELOC with a federally regulated lender, you also need to pass the stress test. A reverse mortgage looks mostly at your age, the home and where it is.</p>
+<p>Every option except a reverse mortgage needs you to qualify. The lender looks at your income, your credit, your other debts and the home's value. For a refinance or HELOC with a federally regulated lender, you also need to pass the stress test. A reverse mortgage looks mostly at your age, the home and where it is. A few lenders also offer <a href="/no-income-verification-mortgage-bc/">equity-based mortgages with no income check</a>, at a higher cost.</p>
 <p>An appraisal is almost always part of it. If your estimate of the value is high, the amount you can borrow drops with it. The equity estimator below shows what happens if the appraisal comes in 5% or 10% lower.</p>
 
 ${cta({ title: "Not sure which one fits?", text: "Book a 15-minute call. I'll check your penalty, your equity and your numbers, and show you which option costs least in total." })}
