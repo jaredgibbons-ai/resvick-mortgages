@@ -22,7 +22,7 @@ ${short({ answer: "Most BC homeowners can borrow up to 80% of their home's value
 <p>The third and fourth rows show how fast usable room disappears for a recent buyer with a small down payment. A homeowner with $220,000 in equity may have only $20,000 to borrow, and one who is already above 80 percent has none.</p>
 
 <h2>Three ways to use the equity, and their limits</h2>
-<p>The money can come through different products. They share the 80 percent ceiling and differ in everything else.</p>
+<p>The money can come through different products. These three share the 80 percent ceiling and differ in everything else. Homeowners 55 and older can also compare a <a href="/reverse-mortgage-bc/">reverse mortgage in BC</a>, which follows its own limits.</p>
 <ul>
 <li><strong>A cash-out refinance</strong> replaces your mortgage with a larger one. Your rate and terms reset, and breaking an existing mortgage may trigger a penalty. The <a href="/cash-out-refinance-bc/">cash-out refinance guide</a> explains the steps and the costs.</li>
 <li><strong>A home equity line of credit</strong> is a revolving line you borrow from as needed. On its own it is limited to 65 percent of the home's value, within the 80 percent combined with your mortgage, and it is usually interest-only. See the <a href="/heloc-bc/">HELOC guide</a> for how it works.</li>

@@ -43,7 +43,7 @@ ${censusTable("kamloops")}
 <p>Kamloops housing ranges from established neighbourhoods on both sides of the river to newer subdivisions. There are townhouses and a growing supply of condos too. Detached homes with basement suites are common.</p>
 <p>The City recognizes three suite types: secondary suites, garden suites and carriage suites. Each has size limits and parking requirements, and needs a building permit under the BC Building Code. A suite is legal only after final inspection. Suites that aren't owner-occupied need a business licence (City of Kamloops, Residential Suites Guide, read October 2026).</p>
 <p>For a lender, a legal, documented suite means a share of the rent can count toward qualifying. An unpermitted suite usually can't. The <a href="/how-much-suite-income-will-a-lender-count/">suite income page</a> explains the offset and add-back methods.</p>
-<p>Outside the city, acreages and ranch properties in the Thompson-Nicola are financed differently from a city lot. Many residential lenders limit the land value they'll count. They won't lend where the property is mainly a business.</p>
+<p>Outside the city, acreages and ranch properties in the Thompson-Nicola are financed differently from a city lot. Many residential lenders limit the land value they'll count. They won't lend where the property is mainly a business. My guide to <a href="/farm-and-alr-mortgages-bc/">farm and acreage mortgages</a> explains where that line sits.</p>
 <p>Properties at Sun Peaks are often second homes or rentals, with their own rules. In both cases, the property type needs to be identified before the offer is written.</p>
 
 <h2>Refinance, construction, private and self-employed mortgages in Kamloops</h2>

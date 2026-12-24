@@ -14,7 +14,7 @@ export default {
     links: city("/mortgage-rates-vancouver/", "/mortgage-broker-burnaby/", "/mortgage-broker-richmond/")
   },
   "/mortgage-broker-surrey/": {
-    title: "Surrey Mortgage Broker | South Surrey, White Rock & More",
+    title: "Mortgage Broker in Surrey, BC | Office on Croydon Drive",
     meta: "Surrey mortgage broker Joshua Resvick (Xeva Mortgage LLP): suite homes, first-time buyers, City Centre presales and renewals across all of Surrey.",
     specTitle: "Mortgage Broker in Surrey | Resvick Mortgages",
     specMeta: "Surrey mortgage broker Joshua Resvick of Resvick Mortgages (Xeva Mortgage LLP) — first-time buyers, renewals, suite homes and refinances across Surrey, BC.",

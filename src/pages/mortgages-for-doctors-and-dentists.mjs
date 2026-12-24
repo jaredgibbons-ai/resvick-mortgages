@@ -37,7 +37,7 @@ ${short({ answer: "Lenders look at where your income is heading, not just last y
 <h2>Locum, contract or health authority job?</h2>
 <p>How you are paid matters as much as how much. Lenders sort health professionals into a few groups, and each group gets read differently.</p>
 <ul>
-<li><strong>Salaried employee.</strong> You work for a health authority, a hospital or a large clinic group. You get a letter of employment and pay stubs, and the lender reads your income as employment income. This is the simplest file.</li>
+<li><strong>Salaried employee.</strong> You work for a health authority, a hospital or a large clinic group. You get a letter of employment and pay stubs, and the lender reads your income as employment income. This is the simplest file. Nurses and other hospital staff can use my page for <a href="/mortgages-for-nurses-and-healthcare-workers/">nurses and healthcare workers</a>.</li>
 <li><strong>Locum.</strong> You fill in for other doctors and bill for your own time. Your income may be paid by invoice or a statement, not a pay stub. Lenders usually treat locum income as self-employment income. That means they want tax returns and often a history of more than a year. A new locum with a few months of billing may need a different lender than a locum with three years of returns.</li>
 <li><strong>Fee-for-service or independent contractor.</strong> You bill the province or patients directly. Again, the lender looks at your tax returns, not a single month's deposits.</li>
 <li><strong>Mix of the above.</strong> Many people hold a part-time hospital role and a clinic contract. Each income stream is documented and added up. Some lenders count all of it. Others count only the salaried part until the rest has a track record.</li>

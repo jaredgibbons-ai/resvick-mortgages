@@ -5,7 +5,7 @@ const body = `
 ${short({ answer: "Steady pay on a published grid helps a file. Lenders still look at your status, your start date and any pay that varies. Permanent base pay counts in full at most lenders. Term, auxiliary and acting pay usually need a history. Lenders vary.", who: "City, provincial, federal, health authority, school district, Crown corporation, transit and police civilian staff in BC.", next: "Check your numbers on the <a href=\"/mortgage-calculators/#affordability\">affordability calculator</a>, then <a href=\"/contact/\">book a call</a>." })}
 
 <h2>Your situation</h2>
-<p>You work for a public employer in BC. Maybe it's a city hall, a ministry, a federal office or a health authority. Maybe it's a school district office, a Crown corporation, a transit agency or a police department, in a civilian role.</p>
+<p>You work for a public employer in BC. Maybe it's a city hall, a ministry, a federal office or a health authority. Maybe it's a school district office, a Crown corporation, a transit agency or a police department, in a civilian role. Sworn members can start with my page on <a href="/mortgages-for-police-officers/">police officer mortgages</a>.</p>
 <p>Your pay follows a grid in a collective agreement or a set of terms of employment. Your raises are scheduled. You may have a pension plan and extended benefits. On paper, that looks like the kind of income a lender likes.</p>
 <p>Then you apply, and the answer is more complicated. Maybe you just started a new role. Maybe you're on a term contract, or you're on the auxiliary list. Maybe you picked up acting pay last year. This page explains how a mortgage for government employees in BC is really read, so you know what to gather before you ask.</p>
 

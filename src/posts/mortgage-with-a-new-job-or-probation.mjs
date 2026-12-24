@@ -29,7 +29,7 @@ ${short({
 <h2>What helps your file</h2>
 <p>Lenders tend to look kindly on a few things. None of them is a promise, but each one makes the file easier.</p>
 <ul>
-<li><strong>The same line of work.</strong> A nurse who moves to a different hospital is easy to explain. A move to a new industry takes more explaining.</li>
+<li><strong>The same line of work.</strong> A nurse who moves to a different hospital is easy to explain. My page on <a href="/mortgages-for-nurses-and-healthcare-workers/">nurse and healthcare mortgages</a> covers casual lines and overtime. A move to a new industry takes more explaining.</li>
 <li><strong>Permanent, full-time status.</strong> Contract and part-time roles are not ruled out, but they need more proof.</li>
 <li><strong>A raise or the same pay.</strong> A move that raises your income helps.</li>
 <li><strong>A gap-free work history.</strong> No time between the old job and the new one is the easiest case.</li>

@@ -5,7 +5,7 @@ const body = `
 ${short({
   answer: "Moving your mortgage to a new lender at maturity is a transfer, not a fresh start. There's no penalty, the new lender often covers some or all of the costs, and since late 2024 you may not need to re-pass the <a href='/mortgage-stress-test-canada/'>stress test</a>. Borrowing more turns it into a refinance.",
   who: "Homeowners whose term ends in the next few months and who want a better rate or better terms than their renewal letter.",
-  next: "Start about 120 days before maturity. Compare offers in the <a href=\"/mortgage-calculators/#renewal\">renewal calculator</a>, then <a href=\"/contact/\">book a 15-minute call</a>."
+  next: "Start about 120 days before maturity. Compare offers in the <a href=\"/mortgage-renewal-calculator/\">renewal calculator</a>, then <a href=\"/contact/\">book a 15-minute call</a>."
 })}
 <h2>A switch is a transfer, not a new purchase</h2>
 <p>When people hear "switching lenders," they often picture starting over. A full application, a new stress test, penalties and legal fees. At renewal, none of that is quite right.</p>

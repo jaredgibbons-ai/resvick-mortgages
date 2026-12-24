@@ -43,7 +43,7 @@ ${short({
 <li><strong>Okanagan Indian Band land on Westside Road.</strong> Listings for Coyote Crossing Villas mention a head lease to 2047, and listings for Parker Cove often mention 2043. Those are two different developments, and even within one, individual leases can differ. Always read the lease for the home in front of you.</li>
 <li><strong>Penticton.</strong> The Skaha Hills developer says it offers a registered, deeded title to a 99-year prepaid Crown lease on Penticton Indian Band land, and says most financial institutions will lend (Skaha Hills, Current phases, read October 2026). That is the developer's claim. A lender decides for itself.</li>
 <li><strong>Tsawwassen.</strong> Homes on Tsawwassen First Nation land are commonly on long leases. See the <a href="/mortgage-broker-delta/">Delta page</a>.</li>
-<li><strong>Chilliwack.</strong> Some manufactured home parks sit on First Nation land. Listings show leases that run to 2072 at one park. See the <a href="/mortgage-broker-chilliwack/">Chilliwack page</a>.</li>
+<li><strong>Chilliwack.</strong> Some manufactured home parks sit on First Nation land. A home on a leased pad needs different <a href="/mobile-home-mortgages-bc/">manufactured home financing</a>. Listings show leases that run to 2072 at one park. See the <a href="/mortgage-broker-chilliwack/">Chilliwack page</a>.</li>
 <li><strong>Nanaimo.</strong> I found no First Nation leasehold homes for sale in the city today.</li>
 </ul>
 

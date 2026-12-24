@@ -53,7 +53,17 @@ ${censusTable("langley")}
 <li><strong>Wells, septic and access.</strong> Lenders and insurers ask about water, septic and road access on rural properties. An appraiser will comment on them too. Have the inspection and the well and septic reports before subject removal.</li>
 <li><strong>Short-term rental and second homes on the land.</strong> The ALR and the Township have their own rules on extra homes on farm land. Don't assume a second home on the property can be rented out or counted as income.</li>
 </ul>
-<p>None of this makes an acreage impossible to finance. It means the lender has to be chosen for the property. Your down payment and timeline have to be planned around what that lender will value.</p>
+<p>None of this makes an acreage impossible to finance. It means the lender has to be chosen for the property. Your down payment and timeline have to be planned around what that lender will value. My guide to <a href="/farm-and-alr-mortgages-bc/">acreage and ALR mortgages</a> goes deeper.</p>
+
+<h2>Aldergrove: the east side of the Township</h2>
+<p>Aldergrove is part of the Township of Langley, out at the Abbotsford border. The core has a mix of single detached homes, duplexes, townhouses and apartments. The Township's 2010 plan for the core describes most of its residential buildings as 30 to 60 years old at the time. (Township of Langley, Aldergrove Core Area Plan, read December 2026).</p>
+<p>Three kinds of Aldergrove file need a different approach:</p>
+<ul>
+<li><strong>An older home near the core.</strong> The lender will want an appraisal it can rely on, and an insurer may ask about the roof, wiring and plumbing. If the home needs work, read about <a href="/guides/mortgage-on-a-fixer-upper-bc/">financing a fixer-upper</a> before you offer.</li>
+<li><strong>A newer condo.</strong> The old Aldergrove Mall site was planned as a town centre with 194 homes. (RENX, October 2022, read December 2026). In any building with many investor-owned units, ask how many are rented. Some lenders care. The <a href="/condo-and-townhouse-mortgages/">condo and townhouse page</a> lists what they check.</li>
+<li><strong>An acreage outside the core.</strong> The rules in the section above apply here too, including how many acres a lender will count.</li>
+</ul>
+<p>Shopping on both sides of the border? BC Assessment doesn't publish a separate figure for Aldergrove. Its typical 2026 house value is $1,406,000 for the Township as a whole and $1,082,000 for Abbotsford. (BC Assessment, Lower Mainland 2026 Property Assessments, January 2, 2026, read December 2026). My <a href="/mortgage-broker-abbotsford/">Abbotsford page</a> covers that side.</p>
 
 <h2>Renewals in Langley</h2>
 <p>Many Langley homeowners bought or renewed on five-year fixed terms, and renewal letters arrive all year. A letter is one lender's opening offer.</p>
@@ -92,6 +102,7 @@ export default {
     { q: "Can I get a regular mortgage on a Langley acreage?", a: "Often, but the lender has to be chosen for the property. Many conventional lenders value the house and a limited number of acres and give little value to extra land, barns or arenas, so the mortgage can be a smaller share of the price than on a city lot. Farm status, wells and septic also matter. Plan the down payment around what the lender will value." },
     { q: "Is there a difference between financing in Langley City and Langley Township?", a: "Not in the lending rules, which are the same lender rules everywhere in BC. The difference is in the housing stock. The City is mostly condos, townhouses and small lots; the Township ranges from Willoughby presales to rural acreages inside the Agricultural Land Reserve, and each property type is read differently by lenders." },
     { q: "How does a presale in Willoughby get financed?", a: "At completion, which can be years after you sign. Your deposits are paid from your own funds along the way, and the approval that counts is the one you get close to completion day, under the rules and rates in force then. I plan for that date from the start and review the file as it approaches." },
+    { q: "Do you arrange mortgages in Aldergrove?", a: "Yes. Aldergrove is part of the Township of Langley, and I serve it by phone, video and secure document upload. Older homes near the core, newer condos and acreages outside it each suit different lenders. Tell me which one you are looking at, and I can say what a lender will ask about before you write the offer." },
     { q: "Do you have a Langley office?", a: "No. My office is in Surrey, and I serve Langley by phone, video and secure document upload, which is how most clients prefer to work anyway. Your lawyer or notary handles the signing in Langley. If you want to meet in person, the Surrey office is a short drive down the Fraser Highway." },
     { q: "Will a lender count the rent from a suite in Brookswood or Walnut Grove?", a: "Usually some of it, if the suite is permitted and the rent is documented. Lenders either add a share of the rent to your income or subtract it from your housing costs, and the share varies by lender. Choosing the lender whose method suits your file can be the difference between an approval and a decline." }
   ]

@@ -2,8 +2,8 @@
 const common = ["/mortgage-rates-bc/", "/first-time-home-buyer-bc/", "/mortgage-renewal-bc/", "/self-employed-mortgage-bc/", "/mortgage-calculators/", "/mortgage-aftercare-program/", "/contact/"];
 export default {
   "/mortgage-broker-white-rock/": {
-    title: "Mortgage Broker in White Rock, BC | Condos & Downsizing",
-    meta: "White Rock mortgage broker service from Joshua Resvick (Xeva Mortgage LLP): condo and strata purchases, downsizing, retirement income and renewals.",
+    title: "White Rock & South Surrey Mortgage Broker | Resvick",
+    meta: "Mortgage broker for White Rock and South Surrey: Joshua Resvick, Xeva Mortgage LLP. Downsizing, condos, retirement income and renewals. South Surrey office.",
     links: [...common, "/mortgage-broker-surrey/", "/mortgage-broker-langley/"]
   },
   "/mortgage-broker-delta/": {
